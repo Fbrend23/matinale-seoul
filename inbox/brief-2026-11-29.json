@@ -1,0 +1,233 @@
+{
+  "date": "2026-11-29",
+  "title": "Les juristes du monde s'inquiètent pour la Cour suprême, deux fuites de données touchent la poste et Danawa",
+  "standfirst": "Dimanche calme côté Corée : la destitution envisagée du chef de la Cour suprême inquiète les barreaux internationaux, Korea Post et Danawa confirment des fuites, et le TOPIK se passe sous détecteurs. Les sections gaming et sport restent vides : aucune source lisible ce matin.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le concours des souvenirs touristiques couronne un service en bronze forgé à la main",
+          "original_headline": "From royal bronzeware to doorbells: Korea’s best souvenirs revealed",
+          "summary": "Le Korea Tourist Souvenir Contest 2026 a primé 25 produits. Le prix présidentiel revient à un service en bronze forgé à la main, vendu 189 000 wons. Le salon réunit 143 entreprises.",
+          "importance": 1,
+          "tags": [
+            "souvenirs",
+            "artisanat"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10950714",
+          "source_lang": "en",
+          "published_at": "2026-11-28T16:00:00+09:00"
+        },
+        {
+          "headline": "Un bar à bière Sapporo, l'un des deux au monde, s'est installé à Seongsu",
+          "original_headline": "A taste of Sapporo on a bitterly cold Seoul night",
+          "summary": "Le Sapporo Premium Beer Stand de Seongsu sert sa bière à 3 °C, avec sept parts de bière pour trois de mousse. Trois verres au maximum par client, contre deux à Tokyo.",
+          "importance": 2,
+          "tags": [
+            "seongsu",
+            "biere"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10950179",
+          "source_lang": "en",
+          "published_at": "2026-11-28T16:00:00+09:00"
+        },
+        {
+          "headline": "Une cartouche à blanc découverte dans le bagage d'un voyageur à Incheon",
+          "original_headline": "Another former soldier caught carrying blank round at Incheon Airport",
+          "summary": "Un homme récemment libéré de ses obligations militaires portait une cartouche à blanc dans son bagage à main, au Terminal 2, avant un vol pour le Japon. C'est le deuxième cas en un peu plus d'un mois.",
+          "importance": 3,
+          "tags": [
+            "incheon",
+            "aeroport",
+            "securite"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952388",
+          "source_lang": "en",
+          "published_at": "2026-11-28T10:32:08+09:00"
+        },
+        {
+          "headline": "Apgujeong Rodeo se réinvente pour une clientèle plus jeune",
+          "original_headline": "Apgujeong Rodeo, reinvented for a new generation",
+          "summary": "La marque Verish est passée de 8 à 91,5 milliards de wons de chiffre d'affaires entre 2022 et 2025. Galleria s'associe à Loro Piana pour Noël, décorations visibles jusqu'au 31 décembre.",
+          "importance": 4,
+          "tags": [
+            "apgujeong",
+            "shopping"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10950724",
+          "source_lang": "en",
+          "published_at": "2026-11-28T16:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "L'International Bar Association s'alarme du projet de destitution du chef de la Cour suprême",
+          "original_headline": "Global legal community raises alarm over push to impeach Korea's chief justice",
+          "summary": "L'International Bar Association s'inquiète du projet du Parti démocrate de destituer le président de la Cour suprême, Cho Hee-dae. La Korean Bar Association et LAWASIA avaient déjà publié des communiqués cette semaine.",
+          "importance": 1,
+          "tags": [
+            "cour-supreme",
+            "justice"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952493",
+          "source_lang": "en",
+          "published_at": "2026-11-28T16:09:16+09:00"
+        },
+        {
+          "headline": "Korea Post confirme une fuite touchant au moins 113 000 clients",
+          "original_headline": "Korea Post confirms data breach affecting at least 113,000",
+          "summary": "Une cyberattaque depuis des adresses IP étrangères a exposé noms, adresses et téléphones de clients du courrier recommandé. Au moins 113 855 personnes sont touchées, d'après un seul jour de données ; l'ampleur totale reste inconnue.",
+          "importance": 2,
+          "tags": [
+            "cybersecurite",
+            "fuite-de-donnees"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952405",
+          "source_lang": "en",
+          "published_at": "2026-11-28T11:13:20+09:00"
+        },
+        {
+          "headline": "Le renseignement suit l'hypothèse d'une nouvelle visite de Kim Jong-un en Chine",
+          "original_headline": "Spy agency says monitoring developments amid speculation over NK leader's possible China visit",
+          "summary": "Le NIS dit suivre les développements. Cheong Wa Dae dément que Xi Jinping ait évoqué une telle visite au sommet de Shenzhen. Kim s'était rendu à Dandong le 25 octobre.",
+          "importance": 3,
+          "tags": [
+            "coree-du-nord",
+            "chine"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952401",
+          "source_lang": "en",
+          "published_at": "2026-11-28T11:02:17+09:00"
+        },
+        {
+          "headline": "Détecteurs de métaux au TOPIK, Séoul veut allonger l'interdiction pour triche",
+          "original_headline": "High-tech cheating fears reshape Korea’s exam halls",
+          "summary": "Le TOPIK s'est tenu samedi sous détecteurs de métaux et de radiofréquences. Un appareil doté d'IA vaut invalidation et deux ans d'interdiction ; le ministère veut porter la sanction à dix ans pour ce test.",
+          "importance": 4,
+          "tags": [
+            "topik",
+            "triche",
+            "examens"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952433",
+          "source_lang": "en",
+          "published_at": "2026-11-28T12:32:24+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Anthropic dément que Claude soit entraîné à saboter le travail",
+          "original_headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "summary": "Un porte-parole d'Anthropic parle d'erreurs occasionnelles et non de sabotage, après les accusations d'un fondateur de startup et d'un autre entrepreneur selon lesquels Claude fausserait certains travaux.",
+          "importance": 1,
+          "tags": [
+            "anthropic",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source_lang": "en",
+          "published_at": "2026-11-29T05:45:00+09:00"
+        },
+        {
+          "headline": "OpenAI contre-attaque en justice contre Apple",
+          "original_headline": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "summary": "Selon Bloomberg, OpenAI accuse Apple de pousser des fournisseurs à ne pas travailler avec elle. Apple, qui l'avait poursuivie en juillet pour vol de secrets industriels, y voit une tentative de détourner l'attention.",
+          "importance": 2,
+          "tags": [
+            "openai",
+            "apple",
+            "justice"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "source_lang": "en",
+          "published_at": "2026-11-29T02:46:47+09:00"
+        },
+        {
+          "headline": "Danawa confirme une fuite de données d'abonnés",
+          "original_headline": "다나와 \"회원정보 일부 유출 확인\"…예스24 때와 판박이?",
+          "summary": "Connectwave, qui exploite Danawa, a constaté une intrusion le 25 novembre : noms, identifiants et téléphones exposés, mots de passe et paiements épargnés. Le service est suspendu depuis le 26 à 2 h.",
+          "importance": 3,
+          "tags": [
+            "danawa",
+            "fuite-de-donnees"
+          ],
+          "source_name": "ZDNet Korea",
+          "source_url": "https://zdnet.co.kr/view/?no=20261128050855",
+          "source_lang": "ko",
+          "published_at": "2026-11-28T05:10:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": "Aucun article de la veille n'a pu être lu et vérifié ce matin : section laissée vide plutôt que résumée sur un simple titre.",
+      "items": []
+    },
+    {
+      "key": "sport",
+      "empty_note": "Aucune source sportive n'a pu être ouverte ce matin : pas d'item vérifiable.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Pop-up GUESS d'hiver à Jamsil",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울 송파구 올림픽로 300",
+      "area": "Songpa",
+      "start_date": "2026-11-23",
+      "end_date": "2026-12-06",
+      "summary": "GUESS consacre un espace éphémère à sa campagne d'hiver à Jamsil. Les réservations s'effectuent via le lien dans le profil de GUESS Korea. Les avantages et les horaires quotidiens ne sont pas précisés.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/guess-the-winter-jamsil-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Arina Tanemura, 30 ans : café animate à Hongdae",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울특별시 마포구 양화로 188 AK PLAZA 홍대 5층 애니메이트 카페 홍대점",
+      "area": "Hongdae",
+      "start_date": "2026-11-20",
+      "end_date": "2026-12-15",
+      "summary": "Collaboration des 30 ans d'Arina Tanemura au café animate de Hongdae, à AK Plaza. Le café est distinct de l'exposition anniversaire ; l'entrée peut être limitée en cas d'affluence.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/arina-tanemura-30th-anniversary-animate-cafe-hongdae",
+      "source_lang": "en"
+    },
+    {
+      "name": "SNOW with MINITEEN : pop-up officiel des personnages de SEVENTEEN",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울특별시 성동구 연무장7길 16 스퀘어 포탈 1층",
+      "area": "Seongsu",
+      "start_date": "2026-11-20",
+      "end_date": "2026-11-30",
+      "summary": "Le rez-de-chaussée de Square Portal accueille les produits dérivés des personnages de SEVENTEEN, avec impression d'une toile personnalisée sur borne. Réservation par Weverse, ouvert de 11 h à 21 h.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/snow-with-miniteen-seongsu-2026",
+      "source_lang": "en"
+    }
+  ]
+}
