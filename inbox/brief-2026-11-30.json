@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-30",
+  "title": "Un fonds pour soutenir la Bourse, un plateau de tournage en travaux et la 5G autonome de LG Uplus",
+  "standfirst": "Les grands groupes financiers étudient un fonds de stabilisation élargi, discuté lundi avec les autorités. Lee Jae Myung refuse d'opposer alliance et autonomie. Côté technologie, GS lance un campus d'IA en Gangwon et LG Uplus démarre sa 5G autonome. Journée mince pour le tourisme et le jeu vidéo.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "À Nonsan, le plateau de Sunshine Land recrée le Gyeongseong des années 1930 et va s'agrandir",
+          "summary": "Le Sunshine Studio, d'environ 20 000 m², sert de décor à la série « 100 Days of Deception ». La ville prévoit une gare plus détaillée, un jeu d'évasion et un théâtre participatif ; certaines zones sont en travaux.",
+          "importance": 1,
+          "tags": [
+            "nonsan",
+            "tournage",
+            "k-drama"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952986",
+          "source_lang": "en",
+          "published_at": "2026-11-29T17:09:51+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les cinq grands groupes financiers envisagent de gonfler le fonds de stabilisation de la Bourse",
+          "summary": "KB, Shinhan, Hana, Woori et NH étudient des engagements jusqu'à 2 000 milliards de wons chacun, contre 4 700 milliards au total. Le fonds passerait de 10,76 à 16,06 billions de wons. Discussion lundi.",
+          "importance": 1,
+          "tags": [
+            "fonds-de-stabilisation",
+            "bourse",
+            "banques"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952883",
+          "source_lang": "en",
+          "published_at": "2026-11-29T15:06:08+09:00"
+        },
+        {
+          "headline": "Lee refuse d'opposer alliance américaine et autonomie après son remaniement sécuritaire",
+          "summary": "En randonnée sur le Bugaksan, le président se dit partisan de l'alliance comme de l'autonomie. Il juge la dépendance économique envers les États-Unis trop élevée et veut un transfert anticipé du contrôle opérationnel en temps de guerre.",
+          "importance": 2,
+          "tags": [
+            "alliance",
+            "lee-jae-myung",
+            "defense"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10953012",
+          "source_lang": "en",
+          "published_at": "2026-11-29T18:13:44+09:00"
+        },
+        {
+          "headline": "Le Fonds national de croissance approuve 4,3 billions de wons, dont 2,2 pour un centre d'IA de Hyundai",
+          "summary": "Cinq projets reçoivent 4,3 billions de wons. HMG AI Factory, de Hyundai, obtient 2,2 billions pour acheter environ 20 000 GPU et bâtir un centre de données à Saemangeum. Korean Air reçoit 1,1 billion de prêts.",
+          "importance": 3,
+          "tags": [
+            "fonds-national-de-croissance",
+            "hyundai",
+            "ia"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10953011",
+          "source_lang": "en",
+          "published_at": "2026-11-29T18:07:35+09:00"
+        },
+        {
+          "headline": "Lee Yong-cheol nommé ministre de la Justice, après le retrait du premier candidat",
+          "summary": "Le président a approuvé la nomination, effective lundi, de Lee Yong-cheol, ancien chef de l'agence des acquisitions de défense. Kim Seung-won, d'abord désigné, s'était retiré après des accusations de faveurs liées à des essais cliniques.",
+          "importance": 4,
+          "tags": [
+            "justice",
+            "nomination",
+            "gouvernement"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10953009",
+          "source_lang": "en",
+          "published_at": "2026-11-29T18:05:08+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "GS lance à Donghae un campus de centres de données d'IA, annoncé comme le plus grand d'Asie",
+          "summary": "GS Group a lancé samedi le chantier d'un campus de 2,4 gigawatts à Donghae, en présence du président Lee. La phase 1 coûte 15 billions de wons ; le premier centre de 100 MW ouvrira au 2e trimestre 2028.",
+          "importance": 1,
+          "tags": [
+            "centres-de-donnees",
+            "ia",
+            "gs"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952880",
+          "source_lang": "en",
+          "published_at": "2026-11-29T15:03:16+09:00"
+        },
+        {
+          "headline": "LG Uplus lance sa 5G autonome à l'échelle nationale",
+          "summary": "Le réseau 5G autonome, qui ne dépend plus du LTE, démarre lundi. Il prend d'abord en charge les iPhone 17 et 18, les Galaxy S26, Z Fold7 et Z Flip7. L'opérateur y voit une étape vers la 6G.",
+          "importance": 2,
+          "tags": [
+            "5g",
+            "lg-uplus",
+            "telecoms"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10952852",
+          "source_lang": "en",
+          "published_at": "2026-11-29T13:58:20+09:00"
+        },
+        {
+          "headline": "SpaceX dément que l'armée iranienne ait utilisé Starlink contre les États-Unis",
+          "summary": "Le Washington Post affirme qu'un rapport classifié remis à Pete Hegseth décrit un usage de Starlink par l'Iran pour superviser des drones d'attaque. SpaceX dément, le Pentagone dit ignorer l'existence de ce rapport.",
+          "importance": 3,
+          "tags": [
+            "spacex",
+            "starlink",
+            "iran"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "source_lang": "en",
+          "published_at": "2026-11-30T04:46:59+09:00"
+        },
+        {
+          "headline": "La start-up indienne Rocket, rivale de Lovable et Replit, ferme le 31 décembre",
+          "summary": "Les investisseurs ont annulé un tour de table après un grave problème de santé du PDG, laissant deux mois de trésorerie. Rocket, qui revendique plus de 1,5 million d'utilisateurs, a cessé de vendre des abonnements.",
+          "importance": 4,
+          "tags": [
+            "start-up",
+            "vibe-coding",
+            "inde"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source_lang": "en",
+          "published_at": "2026-11-30T00:36:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Subnautica 2 reçoit sa première mise à jour majeure le 1er décembre",
+          "summary": "Le studio Unknown Worlds déploie le 1er décembre la première mise à jour majeure de Subnautica 2, avec une combinaison mécanique et une nouvelle région où vit la créature la plus effrayante du jeu.",
+          "importance": 1,
+          "tags": [
+            "subnautica-2",
+            "mise-a-jour"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+          "source_lang": "en",
+          "published_at": "2026-11-29T21:40:06+09:00"
+        },
+        {
+          "headline": "Des images fuitées montrent Orca, un jeu Star Wars annulé d'EA",
+          "summary": "Selon PC Gamer, des images fuitées donnent un aperçu d'Orca, jeu Star Wars annulé d'EA. Il aurait réutilisé des éléments d'un précédent jeu annulé, avant d'être abandonné pour un autre jeu Star Wars, lui aussi annulé.",
+          "importance": 2,
+          "tags": [
+            "ea",
+            "star-wars",
+            "jeu-annule"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+          "source_lang": "en",
+          "published_at": "2026-11-29T12:38:38+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Son Heung-min inscrit deux buts dans la victoire de LAFC contre St. Louis en play-offs MLS",
+          "summary": "LAFC s'impose 4-1 et force une manche décisive à St. Louis, mercredi à 19 h heure locale, soit jeudi 10 h à Séoul. St. Louis avait gagné le premier match 3-2.",
+          "importance": 1,
+          "tags": [
+            "son-heung-min",
+            "lafc",
+            "mls"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/sports/20261129/son-heung-min-grabs-brace-in-lafcs-playoff-win-over-st-louis",
+          "source_lang": "en"
+        },
+        {
+          "headline": "Les SSG Landers recrutent le lanceur japonais Iwashita comme joueur de quota asiatique",
+          "summary": "Les SSG Landers ont annoncé dimanche la signature du lanceur japonais Iwashita au titre du quota de joueurs asiatiques pour la saison 2027.",
+          "importance": 2,
+          "tags": [
+            "kbo",
+            "ssg-landers",
+            "recrutement"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261129002200315",
+          "source_lang": "en",
+          "published_at": "2026-11-29T17:04:36+09:00"
+        }
+      ]
+    }
+  ]
+}
