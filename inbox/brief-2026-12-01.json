@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-01",
+  "title": "Kim Jong-un en route vers la Chine, un feu de forêt menace Gangneung",
+  "standfirst": "Kim Jong-un a quitté Pyongyang en train pour une visite d'État en Chine, pendant qu'un feu de forêt balayé par le vent force des évacuations à Gangneung. Côté tech, Anthropic repousse l'entraînement de son prochain modèle. Journée sans article sport vérifiable.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Une liste virale des « interdits des plus de 40 ans » cite Seongsu-dong et The Hyundai Seoul",
+          "summary": "Des listes d'interdits visant les quadragénaires circulent en ligne : sweat à capuche, Ugg, iPhone, mais aussi des lieux comme Seongsu-dong. Le mot-clé « young 40s » prend un sens moqueur.",
+          "importance": 1,
+          "tags": [
+            "seongsu",
+            "societe",
+            "mode"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10954205",
+          "source_lang": "en",
+          "published_at": "2026-11-30T15:35:24+09:00"
+        },
+        {
+          "headline": "Un drone filme environ 160 dauphins au large de Jeju",
+          "summary": "Un relevé par drone a compté environ 160 grands dauphins de l'Indo-Pacifique près de Pyeongdae-ri, soit une quarantaine de plus que le décompte précédent le long de la côte.",
+          "importance": 2,
+          "tags": [
+            "jeju",
+            "nature"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10954352",
+          "source_lang": "en",
+          "published_at": "2026-11-30T17:13:27+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Kim Jong-un quitte Pyongyang en train pour la Chine",
+          "summary": "Selon l'agence KCNA, Kim Jong-un est parti le soir du 30 novembre en train privé pour une visite d'État. Yonhap la décrit comme sa septième visite en Chine, la première comme invité d'État.",
+          "importance": 1,
+          "tags": [
+            "coree-du-nord",
+            "chine",
+            "diplomatie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10954531",
+          "source_lang": "en",
+          "published_at": "2026-12-01T06:38:56+09:00"
+        },
+        {
+          "headline": "Un feu de forêt se propage à Gangneung et force des évacuations",
+          "summary": "Déclaré vers 3 h 09 à Geumsan-ri, le feu gagne l'autoroute Donghae sous un vent fort. La bretelle vers le péage de Gangneung est fermée, des étudiants et des habitants sont évacués.",
+          "importance": 2,
+          "tags": [
+            "gangneung",
+            "incendie",
+            "gangwon"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10954522",
+          "source_lang": "en",
+          "published_at": "2026-12-01T06:34:31+09:00"
+        },
+        {
+          "headline": "L'ex-Premier ministre Han Duck-soo condamné à trois ans de prison",
+          "summary": "Le tribunal central de Séoul le juge coupable d'avoir refusé de nommer trois juges de la Cour constitutionnelle. Chung Jin-suk et Kim Joo-hyun écopent de deux ans chacun, sans détention immédiate.",
+          "importance": 3,
+          "tags": [
+            "justice",
+            "han-duck-soo",
+            "cour-constitutionnelle"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10954349",
+          "source_lang": "en",
+          "published_at": "2026-11-30T17:11:08+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Anthropic repousse l'entraînement de son prochain modèle et plaide pour une loi de freinage",
+          "summary": "Dario Amodei annonce un retard d'au moins six semaines, de novembre à janvier, pour renforcer sécurité et alignement. Il propose une loi encadrant les modèles dépassant certains seuils. Des juristes jugent la démarche insuffisante.",
+          "importance": 1,
+          "tags": [
+            "ia",
+            "anthropic",
+            "regulation"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source_lang": "en",
+          "published_at": "2026-12-01T00:59:45+09:00"
+        },
+        {
+          "headline": "Samsung présenterait son premier humanoïde au CES, LG prépare le sien avec Nvidia",
+          "summary": "Selon des sources du secteur, le premier humanoïde de Samsung est attendu au CES 2027 en janvier. LG vise un humanoïde bipède conçu avec Nvidia. Aucun des deux groupes n'a confirmé.",
+          "importance": 2,
+          "tags": [
+            "robotique",
+            "samsung",
+            "lg"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10954234",
+          "source_lang": "en",
+          "published_at": "2026-11-30T15:49:44+09:00"
+        },
+        {
+          "headline": "Amazon lance Docs, Sheets et Slides où des agents IA travaillent aux côtés des employés",
+          "summary": "AWS Quick ajoute des applications bureautiques où les agents commentent et modifient les fichiers. Quick Docs arrive en préversion en décembre, Sheets et Slides en janvier 2027, dès 20 dollars par utilisateur et par mois.",
+          "importance": 3,
+          "tags": [
+            "ia",
+            "amazon",
+            "bureautique"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "source_lang": "en",
+          "published_at": "2026-11-30T22:47:50+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La bande originale de GTA 6 prend la première place du Billboard 200",
+          "summary": "L'album équivaut à 165 000 ventes aux États-Unis. Selon Billboard, aucune bande-son de jeu n'avait atteint le top 20. La partition de Justice sortira le 11 décembre.",
+          "importance": 1,
+          "tags": [
+            "gta-6",
+            "musique",
+            "ventes"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/",
+          "source_lang": "en",
+          "published_at": "2026-12-01T01:24:41+09:00"
+        },
+        {
+          "headline": "Le PvE d'Arc Raiders revient comme condition de carte permanente en décembre",
+          "summary": "Embark Studios ajoutera en décembre une condition de carte PvE permanente, après que 86 % des joueurs sondés ont demandé qu'elle reste.",
+          "importance": 2,
+          "tags": [
+            "arc-raiders",
+            "pve"
+          ],
+          "source_name": "Eurogamer",
+          "source_url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
+          "source_lang": "en",
+          "published_at": "2026-12-01T02:59:30+09:00"
+        },
+        {
+          "headline": "Yager, le studio de Spec Ops: The Line, se déclare en insolvabilité",
+          "summary": "Le studio allemand Yager Development a déposé un avis préliminaire d'insolvabilité auprès des autorités allemandes.",
+          "importance": 3,
+          "tags": [
+            "studios",
+            "insolvabilite"
+          ],
+          "source_name": "GamesIndustry.biz",
+          "source_url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+          "source_lang": "en",
+          "published_at": "2026-12-01T01:43:50+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Aucun article sport n'a pu être lu et vérifié ce matin : les sources coréennes consultées refusent l'accès automatisé.",
+      "items": []
+    }
+  ]
+}
