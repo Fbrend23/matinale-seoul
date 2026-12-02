@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-02",
+  "title": "Kim Jong-un chez Xi, Jensen Huang devant le Congrès, Valve annule son Next Fest",
+  "standfirst": "Journée mesurée : le sommet Kim-Xi à Pékin, les ennuis de Nvidia et de son patron, et l'annulation du Steam Next Fest. À Séoul, un écran géant s'allume à Myeong-dong et l'état civil abandonne la mention « né hors mariage ».",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lotte allume un écran de 77 mètres sur la façade de son magasin de Myeong-dong",
+          "original_headline": "Lotte switches on 77-meter-wide digital display in Myeong-dong",
+          "summary": "Lotte Department Store a inauguré mardi « Lotte Town Light », un écran de 77 mètres de large sur 21 de haut, en présence du maire de Séoul Oh Se-hoon et d'environ 300 personnes.",
+          "importance": 1,
+          "tags": [
+            "myeong-dong",
+            "lotte",
+            "seoul"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10955863",
+          "source_lang": "en",
+          "published_at": "2026-12-01T20:48:30+09:00"
+        },
+        {
+          "headline": "Séoul accueillera en 2030 une conférence mondiale sur le patrimoine",
+          "original_headline": "Seoul to host global heritage studies conference in 2030",
+          "summary": "L'Association of Critical Heritage Studies a choisi Séoul pour sa 10e conférence biennale, en 2030. Seconde édition en Asie après Hangzhou en 2018 ; celle de 2028 aura lieu à Varsovie.",
+          "importance": 2,
+          "tags": [
+            "patrimoine",
+            "conference"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10955718",
+          "source_lang": "en",
+          "published_at": "2026-12-01T17:04:52+09:00"
+        },
+        {
+          "headline": "Une clinique capillaire coréenne certifiée ISO pour l'accueil des patients étrangers",
+          "original_headline": "Lee Moon Won Bio earns ISO certification for medical tourism services",
+          "summary": "Lee Moon Won Bio a obtenu la certification ISO 9001:2015 pour ses services aux patients étrangers, valable jusqu'en novembre 2029. La Corée a reçu 2,01 millions de patients étrangers en 2025.",
+          "importance": 3,
+          "tags": [
+            "tourisme-medical",
+            "iso"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10955755",
+          "source_lang": "en",
+          "published_at": "2026-12-01T17:37:34+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "À Pékin, Kim Jong-un fait de la Chine sa priorité diplomatique",
+          "original_headline": "Kim vows to put China ties first as Xi calls for strategic unity",
+          "summary": "Reçu par Xi Jinping, Kim Jong-un a promis de placer les liens avec la Chine en tête de sa diplomatie. Selon le compte rendu chinois, la dénucléarisation n'a pas été évoquée.",
+          "analysis": "C'est la première visite d'État d'un dirigeant nord-coréen en Chine depuis 44 ans, d'après le Korea Herald. Elle suit le départ en train de Pyongyang signalé hier.",
+          "importance": 1,
+          "tags": [
+            "coree-du-nord",
+            "chine",
+            "diplomatie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10955903",
+          "source_lang": "en",
+          "published_at": "2026-12-01T23:29:22+09:00"
+        },
+        {
+          "headline": "L'état civil abandonne la mention « né dans le mariage / hors mariage »",
+          "original_headline": "Why Korea is dropping its 67-year-old ‘born outside marriage’ label",
+          "summary": "Depuis le 1er décembre, les formulaires de déclaration de naissance ne portent plus cette mention, en vigueur depuis 1960. La distinction juridique demeure ; 5,5 % des naissances de 2025 étaient hors mariage.",
+          "importance": 2,
+          "tags": [
+            "etat-civil",
+            "societe"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10955540",
+          "source_lang": "en",
+          "published_at": "2026-12-01T15:34:36+09:00"
+        },
+        {
+          "headline": "« Possible Love » de Lee Chang-dong élu meilleur film de 2026 par Rolling Stone",
+          "original_headline": "Lee Chang-dong's 'Possible Love' named best film of 2026 by Rolling Stone",
+          "summary": "Le film Netflix de Lee Chang-dong, Lion d'argent à Venise, arrive en tête du classement de Rolling Stone. C'est son premier long-métrage depuis « Burning » (2018).",
+          "importance": 3,
+          "tags": [
+            "cinema",
+            "lee-chang-dong"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10956117",
+          "source_lang": "en",
+          "published_at": "2026-12-02T08:58:25+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Affaire Jensen Huang : la chronologie d'un scandale qui secoue Nvidia",
+          "original_headline": "The unfolding Jensen Huang scandal: a timeline",
+          "summary": "Les autorités américaines soupçonnent Alice Huang, de Megaspeed, d'espionnage pour la Chine. Megaspeed aurait acheté 4,8 milliards de dollars de puces Nvidia. Jensen Huang a témoigné à huis clos le 1er décembre ; une audition est prévue le 3.",
+          "importance": 1,
+          "tags": [
+            "nvidia",
+            "congres",
+            "chine"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "source_lang": "en",
+          "published_at": "2026-12-02T08:45:58+09:00"
+        },
+        {
+          "headline": "Amazon publie Ergo, son premier modèle à poids ouverts",
+          "original_headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "summary": "Ergo compte 1 100 milliards de paramètres et vise les tâches longues et les agents. Il dépasse 400 jetons par seconde sur Trainium3 via Bedrock, selon AWS.",
+          "importance": 2,
+          "tags": [
+            "amazon",
+            "modeles-ouverts",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "source_lang": "en",
+          "published_at": "2026-12-02T02:45:00+09:00"
+        },
+        {
+          "headline": "Character.AI, en faillite, s'apprête à vendre les données de ses utilisateurs",
+          "original_headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "summary": "Les données de 21 millions de comptes américains sont mises en vente. Seule offre connue : 10 millions de dollars. Quarante-deux procureurs généraux d'État s'opposent à la cession.",
+          "importance": 3,
+          "tags": [
+            "character-ai",
+            "donnees-personnelles",
+            "faillite"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+          "source_lang": "en"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Valve annule le Steam Next Fest de février 2027",
+          "original_headline": "Valve has cancelled its February 2027 Steam Next Fest so it can take time to improve how it works",
+          "summary": "Valve invoque des retards de validation dus à l'afflux de jeux et de démos, et un processus d'accueil des éditeurs trop lent. Pas d'événement de remplacement ; nouvelles promises début 2027.",
+          "importance": 1,
+          "tags": [
+            "steam",
+            "valve",
+            "next-fest"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works/",
+          "source_lang": "en",
+          "published_at": "2026-12-01T18:58:59+09:00"
+        },
+        {
+          "headline": "Kirby and the World Beyond sortira le 4 mars 2027 sur Switch 2",
+          "original_headline": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
+          "summary": "Nintendo fixe la sortie au 4 mars 2027, en exclusivité Switch 2. Des Joy-Con 2 « Kirby Edition » roses paraissent le même jour, pour les 35 ans de la série.",
+          "importance": 2,
+          "tags": [
+            "nintendo",
+            "switch-2",
+            "kirby"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+          "source_lang": "en",
+          "published_at": "2026-12-01T23:04:32+09:00"
+        },
+        {
+          "headline": "Level-5 annonce un neuvième Professor Layton, situé au Japon",
+          "original_headline": "The ninth Professor Layton game has been announced, and will be set in Japan for the first time",
+          "summary": "Professor Layton and Moon Princess Kaguya est le deuxième volet d'une trilogie, sans date de sortie proche. Le huitième jeu, New World of Steam, sort la semaine prochaine.",
+          "importance": 3,
+          "tags": [
+            "level-5",
+            "professor-layton"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/",
+          "source_lang": "en",
+          "published_at": "2026-12-01T21:54:35+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le golfeur Kim Joo-hyung photographié avec Donald Trump à Mar-a-Lago",
+          "original_headline": "S. Korean golfer Kim Joo-hyung spotted at Mar-a-Lago gathering with Trump",
+          "summary": "Kim Joo-hyung (Tom Kim), 24 ans, figure sur une photo publiée le 30 novembre par Tiffany Trump, probablement prise lors d'un Thanksgiving. Il a gagné le Genesis Scottish Open en juillet.",
+          "importance": 1,
+          "tags": [
+            "golf",
+            "kim-joo-hyung"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10956120",
+          "source_lang": "en",
+          "published_at": "2026-12-02T09:05:52+09:00"
+        }
+      ]
+    }
+  ]
+}
