@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-03",
+  "title": "Budget record voté à Séoul, grève en vue à Incheon, Jensen Huang face au Congrès",
+  "standfirst": "L'Assemblée adopte un budget de 825 000 milliards de wons, deux ans jour pour jour après la loi martiale. Les salariés de l'aéroport d'Incheon votent la grève avant les fêtes. Côté tech, Jeff Dean lève 1,2 milliard de dollars et Jensen Huang reconnaît un détournement de puces vers la Chine.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les salariés de trois filiales de l'aéroport d'Incheon votent la grève avant les fêtes",
+          "original_headline": "Incheon Airport workers vote for strike action ahead of year-end travel season",
+          "summary": "86,1 % des 2 976 syndiqués votants approuvent la grève. Dates et ampleur restent à fixer, mais les syndicats de 15 aéroports ont annoncé un mouvement commun pour fin décembre. Huit séances de négociation depuis juillet ont échoué.",
+          "importance": 1,
+          "tags": [
+            "incheon",
+            "greve",
+            "aeroports"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10957278",
+          "source_lang": "en",
+          "published_at": "2026-12-02T21:38:24+09:00"
+        },
+        {
+          "headline": "Les 1 % de touristes les plus dépensiers pèsent 18 % des paiements par carte étrangers",
+          "original_headline": "Korea's top 1% of tourists account for 18% of foreign card spending",
+          "summary": "Les voyageurs de luxe forment 0,9 % des visiteurs étrangers mais 17,7 % des dépenses par carte, de juillet 2025 à juin 2026. Ils dépensent en moyenne 11 100 dollars par séjour, selon l'Organisation coréenne du tourisme.",
+          "importance": 2,
+          "tags": [
+            "tourisme-de-luxe",
+            "depenses"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10955361",
+          "source_lang": "en"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "L'Assemblée adopte un budget record de 825 000 milliards de wons pour 2027",
+          "original_headline": "National Assembly passes record 825 trillion won budget for 2027",
+          "summary": "Le texte dépasse de 4 100 milliards de wons la proposition du gouvernement. Un accord de dernière minute crée un « Fonds du futur » alimenté par l'excédent fiscal des semi-conducteurs, que le Parti du pouvoir du peuple contestait.",
+          "importance": 1,
+          "tags": [
+            "budget",
+            "assemblee-nationale",
+            "semi-conducteurs"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261203/national-assembly-passes-record-825-trillion-won-budget-for-2027?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-03T01:05:00+09:00"
+        },
+        {
+          "headline": "Deux ans après la loi martiale, un agent de l'Assemblée raconte la nuit du 3 décembre",
+          "original_headline": "[INTERVIEW] 2 years later, Assembly security officer recounts holding off martial law troops",
+          "summary": "Park You-soo, agent de sécurité de l'Assemblée, a retenu deux soldats à l'entrée le 3 décembre 2024. Il dit ne plus leur en vouloir et remercie les citoyens massés dehors, « comme un brise-lames ».",
+          "importance": 2,
+          "tags": [
+            "loi-martiale",
+            "anniversaire",
+            "assemblee-nationale"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/society/20261203/2-years-later-assembly-security-officer-recounts-holding-off-martial-law-troops",
+          "source_lang": "en",
+          "published_at": "2026-12-03T07:00:00+09:00"
+        },
+        {
+          "headline": "Une commission vote dix ans d'interdiction de repasser le Suneung pour les tricheurs",
+          "original_headline": "Parliamentary committee passes bill imposing 10-yr ban for cheating on college entrance exam",
+          "summary": "La commission de l'Éducation porte l'interdiction de un à dix ans pour triche grave, y compris avec des appareils d'IA. Le texte passe devant la commission des lois, qui examinera une application rétroactive.",
+          "importance": 3,
+          "tags": [
+            "suneung",
+            "triche",
+            "education"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10957049",
+          "source_lang": "en",
+          "published_at": "2026-12-02T16:16:38+09:00"
+        },
+        {
+          "headline": "Séoul et Washington envisagent deux commandements parallèles après le transfert du contrôle opérationnel",
+          "original_headline": "S. Korea, US float 'parallel' combined command structure after OPCON transition",
+          "summary": "Selon des sources, les alliés étudient deux commandements indépendants, au lieu d'un Commandement des forces combinées dirigé par un général coréen. Séoul veut annoncer une année cible lors de la réunion consultative de sécurité, début 2027.",
+          "importance": 4,
+          "tags": [
+            "opcon",
+            "defense",
+            "alliance-americaine"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10957136",
+          "source_lang": "en",
+          "published_at": "2026-12-02T17:11:07+09:00"
+        },
+        {
+          "headline": "Séoul vise deux millions de véhicules électriques produits par an en 2030",
+          "original_headline": "Korea eyes 2 million EV output by 2030 with support package",
+          "summary": "Le plan prévoit des crédits d'impôt pour les voitures et composants fabriqués en Corée, et un taux de localisation des pièces d'au moins 90 %. Les modèles coréens ont fait 49 % des ventes en dix mois.",
+          "importance": 5,
+          "tags": [
+            "vehicules-electriques",
+            "industrie",
+            "subventions"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10956957",
+          "source_lang": "en",
+          "published_at": "2026-12-02T15:37:16+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Jeff Dean lève 1,2 milliard de dollars pour sa nouvelle start-up Discovery Loop",
+          "original_headline": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+          "summary": "Radical Ventures et Khosla Ventures mènent le tour. Parti de Google en août, Dean s'entoure de Sanjay Ghemawat, Quoc Le et Oriol Vinyals. L'équipe compte 43 personnes et donne peu de détails sur ses produits.",
+          "importance": 1,
+          "tags": [
+            "start-up",
+            "levee-de-fonds",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "source_lang": "en",
+          "published_at": "2026-12-03T06:42:03+09:00"
+        },
+        {
+          "headline": "Devant le Congrès, Jensen Huang reconnaît que des puces ont été détournées vers la Chine",
+          "original_headline": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+          "summary": "Après près de douze heures d'audition à huis clos, Huang admet sous serment un détournement de puces, qu'il niait en 2025. Un élu affirme que JD Vance a appelé le conseil de Nvidia. Audition au Sénat jeudi.",
+          "importance": 2,
+          "tags": [
+            "nvidia",
+            "congres",
+            "export-de-puces"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "source_lang": "en",
+          "published_at": "2026-12-03T01:55:23+09:00"
+        },
+        {
+          "headline": "Motional lance un service de robotaxis sans conducteur à Las Vegas via Uber",
+          "original_headline": "Motional goes driverless in Las Vegas",
+          "summary": "La filiale de Hyundai Motor Group déploie des Ioniq 5 sans personne au volant, sur la Strip, à Downtown et à Town Square, hors aéroport. Las Vegas compte désormais deux partenaires sans conducteur sur Uber.",
+          "importance": 3,
+          "tags": [
+            "robotaxi",
+            "hyundai",
+            "conduite-autonome"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_lang": "en",
+          "published_at": "2026-12-02T22:00:00+09:00"
+        },
+        {
+          "headline": "Instagram écarte des recommandations les contenus d'IA réalistes non signalés",
+          "original_headline": "Instagram cracks down on undisclosed realistic AI-generated content",
+          "summary": "Un contenu d'IA qui peut passer pour une vraie photo doit porter une mention, sinon il n'est plus recommandé à de nouveaux publics. Les créations stylisées et les retouches mineures sont exemptées.",
+          "importance": 4,
+          "tags": [
+            "instagram",
+            "ia-generative",
+            "moderation"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "source_lang": "en",
+          "published_at": "2026-12-03T01:00:00+09:00"
+        },
+        {
+          "headline": "Des menaces de bombe adressées à Claude font intervenir la police à Namyangju",
+          "original_headline": "Korean police visit man's home after bomb threats made on Claude prompt FBI alert",
+          "summary": "Un quadragénaire a menacé de faire sauter le siège d'Anthropic le 24 novembre, en discutant avec Claude. Prévenu par Anthropic, le FBI a saisi la police coréenne. Aucun explosif n'a été trouvé, l'homme parle d'une plaisanterie.",
+          "importance": 5,
+          "tags": [
+            "anthropic",
+            "police",
+            "chatbot"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10957249",
+          "source_lang": "en",
+          "published_at": "2026-12-02T20:00:05+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Des anciens d'id Software jugent les licenciements de Xbox « choquants »",
+          "original_headline": "Former id Software devs say Xbox's layoffs were 'just shocking' because it was a lean studio with 'nowhere to cut'",
+          "summary": "Andrew Willis et Dustin Land font partie des 136 licenciés d'id Software cet été. Ils attendaient une dizaine de départs au plus. Ils ont fondé Hidden Horses, studio détenu par ses salariés, qui finance Danger Pay sur Kickstarter.",
+          "importance": 1,
+          "tags": [
+            "id-software",
+            "xbox",
+            "licenciements"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut/",
+          "source_lang": "en",
+          "published_at": "2026-12-03T00:09:29+09:00"
+        },
+        {
+          "headline": "Le Game Pass ajoute des extensions payantes de jeux Bethesda le 17 décembre",
+          "original_headline": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
+          "summary": "Pour les 40 ans de Bethesda, Shattered Space (Starfield), les DLC de Doom Eternal, Prey: Mooncrash et d'autres rejoignent le Game Pass. Doki Doki Literature Club Plus! arrive le 15 décembre.",
+          "importance": 2,
+          "tags": [
+            "game-pass",
+            "bethesda",
+            "dlc"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
+          "source_lang": "en",
+          "published_at": "2026-12-02T21:22:16+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Robert Moreno devient sélectionneur permanent de l'équipe masculine de football",
+          "original_headline": "Temporary head coach for men's nat'l football team elevated to permanent status",
+          "summary": "Le conseil de la fédération a validé Moreno, 49 ans, jusqu'à la Coupe d'Asie de décembre 2027. Bilan en six amicaux : trois victoires, un nul, deux défaites, dont la première contre l'Arabie saoudite en 21 ans.",
+          "importance": 1,
+          "tags": [
+            "football",
+            "selection",
+            "moreno"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10957082",
+          "source_lang": "en",
+          "published_at": "2026-12-02T16:37:44+09:00"
+        },
+        {
+          "headline": "Roh Si-hwan reste au KBO faute de preneur en MLB",
+          "original_headline": "Posted Eagles slugger Roh Si-hwan to remain in KBO after finding no MLB taker",
+          "summary": "Le frappeur des Hanwha Eagles reste à Séoul : sa période de mise en vente s'est achevée sans accord. Il ne pourra pas être proposé de nouveau avant le 1er novembre prochain.",
+          "importance": 2,
+          "tags": [
+            "kbo",
+            "baseball",
+            "mlb"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261202002200315",
+          "source_lang": "en",
+          "published_at": "2026-12-02T08:21:16+09:00"
+        },
+        {
+          "headline": "La Corée éliminée de la Coupe du monde U-17 par le Japon (3-0)",
+          "original_headline": "S. Korea eliminated from U-17 World Cup after losing 1st knockout match",
+          "summary": "Après un premier tour à 12 buts marqués pour 2 encaissés, la Corée s'incline 3-0 face au Japon en seizièmes de finale. Les buts japonais tombent aux 25e et 70e minutes, puis dans le temps additionnel.",
+          "importance": 3,
+          "tags": [
+            "football",
+            "coupe-du-monde-u17",
+            "japon"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261202001600315",
+          "source_lang": "en",
+          "published_at": "2026-12-02T07:40:13+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Pop-up Naver Webtoon Rewind au COEX Mall",
+      "kind": "popup",
+      "theme": "culture",
+      "venue": "서울 강남구 영동대로 513 스타필드 코엑스몰 지하 1층 잠바주스 앞",
+      "area": "Gangnam",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "summary": "Des séries de Naver Webtoon, dont Maru Is a Puppy et My S-Class Hunters, au sous-sol du Starfield COEX Mall, de 10 h 30 à 22 h, pendant le World Webtoon Festival.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/gangnam/popups/naver-webtoon-rewind-coex-popup-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up CORTIS pour le premier anniversaire de COER à HYBE Yongsan",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울특별시 용산구 한강대로 42 HYBE 1층",
+      "area": "Itaewon",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-06",
+      "summary": "Produits CORTIS pour les un an de COER chez HYBE Yongsan, de 11 h à 20 h. Réservation obligatoire via l'annonce Weverse : un créneau par compte, pour un invité.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/itaewon/popups/cortis-coer-1st-anniversary-hybe-yongsan",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up mofusand à Hongdae",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 마포구 동교동 158-8 제로퍼센트 홍대",
+      "area": "Hongdae",
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-20",
+      "summary": "Le chat de la marque japonaise mofusand s'installe chez Zero Percent Hongdae : peluches, papeterie, accessoires et goodies de saison.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/mofusand-hongdae-popup-zeropercent-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up ISEGYE IDOL : Across Dimensions à Ikseon",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울 종로구 삼일대로28길 28",
+      "area": "Jongno",
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-06",
+      "summary": "ISEGYE IDOL fête son deuxième mini-album, Across Dimensions, avec un pop-up au Stage X Ikseon, à Jongno.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/jongno/popups/isegye-idol-across-dimensions-ikseon-2026",
+      "source_lang": "en"
+    }
+  ]
+}
