@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-04",
+  "title": "Kim Keon Hee condamnée définitivement, Washington et Séoul préparent une riposte à une intervention chinoise",
+  "standfirst": "La Cour suprême confirme cinq ans de prison pour l'ex-Première dame. Le commandant des forces américaines évoque une cellule contre une intervention de Pékin ou Moscou. Le won touche un plus haut de 26 mois, et Korean Air fixe la date de sa fusion avec Asiana.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Korean Air nomme la patronne d'Asiana présidente de la compagnie fusionnée le 17 décembre",
+          "original_headline": "Korean Air promotes Asiana CEO to president for merged airline",
+          "summary": "Song Bo-young, aujourd'hui à la tête d'Asiana, deviendra présidente le 17 décembre, jour où Korean Air démarre comme transporteur intégré. Vingt-quatre autres dirigeants sont promus dans le même mouvement.",
+          "importance": 1,
+          "tags": [
+            "korean-air",
+            "asiana",
+            "aviation"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10958531",
+          "source_lang": "en",
+          "published_at": "2026-12-03T17:47:43+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La Cour suprême confirme cinq ans de prison pour Kim Keon Hee dans l'affaire des cadeaux contre des postes",
+          "original_headline": "Top court finalizes 5-yr prison term for ex-first lady in jobs-for-gifts case",
+          "summary": "La Cour suprême a confirmé jeudi cinq ans de prison pour l'ex-Première dame, reconnue coupable d'avoir reçu des cadeaux de luxe contre des nominations, dont des bijoux de plus de 100 millions de wons.",
+          "importance": 1,
+          "tags": [
+            "kim-keon-hee",
+            "justice"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10958394",
+          "source_lang": "en",
+          "published_at": "2026-12-03T16:10:06+09:00"
+        },
+        {
+          "headline": "Le commandant des forces américaines en Corée décrit une cellule contre l'intervention de la Chine et de la Russie",
+          "original_headline": "USFK chief names China, Russia in defense planning",
+          "summary": "Le général Brunson dit que les alliés ont une cellule d'intervention de tiers pour empêcher Pékin et Moscou de s'immiscer dans un conflit. L'USFK précise qu'elle ne fonctionne que pendant les exercices conjoints.",
+          "analysis": "Le sujet s'ajoute au débat sur le transfert du contrôle opérationnel en temps de guerre, qui occupe déjà Séoul et Washington.",
+          "importance": 2,
+          "tags": [
+            "usfk",
+            "defense",
+            "chine",
+            "russie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10958474",
+          "source_lang": "en",
+          "published_at": "2026-12-04T06:00:00+09:00"
+        },
+        {
+          "headline": "Le tribunal refuse d'arrêter le major de l'examen d'expert-comptable accusé de triche par IA",
+          "original_headline": "Court rejects arrest request for man accused of AI-assisted cheating",
+          "summary": "Le tribunal de Séoul a rejeté la demande de mandat de la police contre ce trentenaire, qui a avoué en novembre avoir triché avec une mini-caméra, un smartphone et une IA. Il coopère, a jugé le tribunal.",
+          "importance": 3,
+          "tags": [
+            "triche",
+            "justice",
+            "ia"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10958615",
+          "source_lang": "en",
+          "published_at": "2026-12-03T21:01:46+09:00"
+        },
+        {
+          "headline": "Le won atteint son plus haut en 26 mois face au dollar, le Kospi gagne 3,17 %",
+          "original_headline": "S. Korean won hits 26-month high against US dollar",
+          "summary": "Le won a clôturé à 1 321,3 pour un dollar, son meilleur niveau depuis octobre 2024, porté par les ventes de dollars des exportateurs. Les investisseurs étrangers ont acheté environ 739 milliards de wons d'actions.",
+          "importance": 4,
+          "tags": [
+            "won",
+            "kospi",
+            "change"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10958471",
+          "source_lang": "en",
+          "published_at": "2026-12-03T16:44:31+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Cognition, éditeur de l'agent Devin, lève plus de 3 milliards de dollars à 78 milliards de valorisation",
+          "original_headline": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+          "summary": "La start-up de l'agent de code Devin passe de 48 à 78 milliards de dollars de valorisation en trois mois. Son chiffre d'affaires annualisé dépasse 1,4 milliard de dollars, contre près de 900 millions en septembre.",
+          "importance": 1,
+          "tags": [
+            "cognition",
+            "levee-de-fonds",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+          "source_lang": "en",
+          "published_at": "2026-12-04T06:43:28+09:00"
+        },
+        {
+          "headline": "Google lance Pillowfort, un outil pour créer des jeux avec Gemini 4",
+          "original_headline": "Google's newest app is a collaborative game builder, Pillowfort",
+          "summary": "Pillowfort, outil expérimental de Google Labs, permet de bâtir des jeux 2D et 3D à partir d'un texte ou de dessins. Réservé aux plus de 18 ans, il est ouvert dans sept pays, dont le Japon.",
+          "importance": 2,
+          "tags": [
+            "google",
+            "gemini",
+            "jeux"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "source_lang": "en",
+          "published_at": "2026-12-04T03:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "EA dévoile Marvel's Iron Man, prévu en 2027",
+          "original_headline": "EA officially reveals Marvel's Iron Man and promises the game 'fans have always dreamed of'",
+          "summary": "EA présente le jeu d'action solo développé par Motive, une histoire des débuts de Tony Stark prévue en 2027 sur PS5, Xbox Series et PC. Un Iron Man Direct est annoncé pour le 20 janvier.",
+          "importance": 1,
+          "tags": [
+            "ea",
+            "iron-man",
+            "motive"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
+          "source_lang": "en",
+          "published_at": "2026-12-04T01:12:26+09:00"
+        },
+        {
+          "headline": "Microsoft rachète une équipe de vétérans pour le prochain Halo, confié à Activision",
+          "original_headline": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+          "summary": "Après avoir confié la série Halo à Activision, Microsoft acquiert une équipe de vétérans de l'industrie chargée de développer le prochain jeu.",
+          "importance": 2,
+          "tags": [
+            "halo",
+            "microsoft",
+            "activision"
+          ],
+          "source_name": "Eurogamer",
+          "source_url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+          "source_lang": "en",
+          "published_at": "2026-12-04T03:18:10+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Un rapport propose de retirer aux champions des Jeux asiatiques l'exemption de service militaire",
+          "original_headline": "Report suggests eliminating military benefits for Asian game champs",
+          "summary": "Un rapport commandé par l'Administration des effectifs militaires suggère de garder le critère des médailles olympiques mais d'exclure les champions des Jeux asiatiques. Il ne constitue pas la position officielle du ministère de la Défense.",
+          "importance": 1,
+          "tags": [
+            "service-militaire",
+            "jeux-asiatiques"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10958583",
+          "source_lang": "en",
+          "published_at": "2026-12-03T19:37:05+09:00"
+        },
+        {
+          "headline": "Son Heung-min et LAFC sortis des play-offs MLS par St. Louis City",
+          "original_headline": "Son, LAFC out of MLS playoffs after loss to Jeong, St. Louis City",
+          "summary": "Son Heung-min et Los Angeles FC sont éliminés des play-offs de MLS après leur défaite contre St. Louis City, où évolue le Coréen Jeong.",
+          "importance": 2,
+          "tags": [
+            "son-heung-min",
+            "mls",
+            "lafc"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261203006000315",
+          "source_lang": "en",
+          "published_at": "2026-12-03T13:29:02+09:00"
+        },
+        {
+          "headline": "Koo Ja-wook, MVP de la Korean Series, signe un contrat record avec les Landers",
+          "original_headline": "(LEAD) Korean Series MVP Koo Ja-wook signs record-breaking contract with Landers",
+          "summary": "Le MVP en titre de la Korean Series trouve un nouveau club en signant chez les SSG Landers un contrat record, après avoir renoncé à la MLB en pleine période de lock-out.",
+          "importance": 3,
+          "tags": [
+            "kbo",
+            "koo-ja-wook",
+            "landers"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261203007351315",
+          "source_lang": "en",
+          "published_at": "2026-12-03T16:56:25+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition Jujutsu Kaisen : Hidden Inventory et Incident de Shibuya à Hongdae",
+      "kind": "exposition",
+      "theme": "anime",
+      "venue": "서울 마포구 양화로 186",
+      "area": "Hongdae",
+      "start_date": "2026-12-04",
+      "end_date": "2027-02-28",
+      "summary": "DUEX Hongdae montre dessins d'animation, storyboards, décors et zones photo des arcs Hidden Inventory, Mort prématurée et Incident de Shibuya de Jujutsu Kaisen.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/jujutsu-kaisen-exhibition-duex-hongdae-2026-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up beauté Hwahae à Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 성동구 연무장길 96",
+      "area": "Seongsu",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "summary": "Hwahae propose des échantillons et des animations de marques au MM Blue, au 96 Yeonmujang-gil. L'annonce officielle cite Abib, S.NATURE et Shionle parmi les marques présentes.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/hwahae-beauty-popup-seongsu-december-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up PPULBATU de TXT : COOKIE HAUS à Shinsegae Gangnam",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울특별시 서초구 신반포로 176 신세계백화점 강남점 B1 특설 행사장",
+      "area": "Gangnam",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-13",
+      "summary": "Le personnage officiel de TXT ouvre un pop-up de Noël au sous-sol de Shinsegae Gangnam : décor de nuit de pâtisserie enneigée, zones photo, goodies et desserts de fête.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/gangnam/popups/ppulbatu-cookie-haus-popup-shinsegae-gangnam-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up de Taeyeon : NU : SPECIAL à Seongsu",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울 성동구 연무장길 95",
+      "area": "Seongsu",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-07",
+      "summary": "Pour son quatrième album, Taeyeon ouvre trois salles thématiques autour de « Unspecial », avec salle de clips, programme participatif, photobooth et espace de produits officiels.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/taeyeon-nu-special-popup-seongsu-2026",
+      "source_lang": "en"
+    }
+  ]
+}
