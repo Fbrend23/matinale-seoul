@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-05",
+  "title": "Yoon ramené à 23 ans en appel, le Kospi cède 5 % sur un doute autour d'OpenAI",
+  "standfirst": "La Bourse de Séoul perd 5 % après un article sur les revenus d'OpenAI. Yoon Suk Yeol voit sa peine réduite en appel, et les juges en chef s'opposent à la destitution du président de la Cour suprême. Journée courte côté gaming et sport : plusieurs sources ont refusé la lecture.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le Musée du palais national retrace les Expositions universelles de 1893 et 1900",
+          "original_headline": "National Palace Museum exhibition revisits Korea’s debut on the world stage",
+          "summary": "L'exposition, ouverte à partir de samedi jusqu'au 21 février, réunit 180 objets prêtés par des musées américains et français. Entrée gratuite, tous les jours de 9 h 30 à 17 h 30, sauf le dernier lundi du mois.",
+          "importance": 1,
+          "tags": [
+            "exposition",
+            "patrimoine",
+            "musee"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10959768",
+          "source_lang": "en",
+          "published_at": "2026-12-04T18:51:01+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Yoon Suk Yeol ramené à 23 ans de prison en appel pour l'incursion de drones au Nord",
+          "original_headline": "Ex-President Yoon gets reduced sentence of 23 years in appellate trial",
+          "summary": "La Haute Cour de Séoul réduit la peine de 30 à 23 ans. L'ex-ministre de la Défense Kim Yong-hyun passe aussi de 30 à 23 ans. Le camp Yoon annonce un recours.",
+          "importance": 1,
+          "tags": [
+            "yoon-suk-yeol",
+            "justice",
+            "loi-martiale"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10959695",
+          "source_lang": "en",
+          "published_at": "2026-12-04T17:19:27+09:00"
+        },
+        {
+          "headline": "Le Kospi chute de 5 % après un article sur les revenus d'OpenAI",
+          "original_headline": "Seoul shares tumble 5% to end 6-day winning streak",
+          "summary": "L'indice perd 276,72 points et clôture à 5 241,55, après six séances de hausse. Le Wall Street Journal évoque des revenus d'OpenAI sous l'objectif. Samsung recule de 6,07 %, SK hynix de 6,28 %.",
+          "analysis": "La Bourse coréenne reste très exposée aux valeurs de la mémoire, donc à la santé du secteur de l'IA.",
+          "importance": 2,
+          "tags": [
+            "kospi",
+            "bourse",
+            "openai"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10959575",
+          "source_lang": "en",
+          "published_at": "2026-12-04T16:03:55+09:00"
+        },
+        {
+          "headline": "Les juges en chef condamnent la procédure de destitution du président de la Cour suprême",
+          "original_headline": "Chief judges condemn push to impeach Supreme Court chief justice",
+          "summary": "Réunis à Séoul, 46 juges en chef adoptent une déclaration jugeant « injustifiée » la procédure lancée par le Parti démocrate contre Jo Hee-de. Une déclaration similaire de l'association des juges datait de lundi.",
+          "importance": 3,
+          "tags": [
+            "cour-supreme",
+            "destitution",
+            "justice"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10959792",
+          "source_lang": "en",
+          "published_at": "2026-12-04T19:56:58+09:00"
+        },
+        {
+          "headline": "Séoul et Washington tiennent lundi à Washington leur septième réunion sur la dissuasion nucléaire",
+          "original_headline": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer",
+          "summary": "Le Groupe consultatif nucléaire se réunit lundi et mardi. Séoul veut achever le transfert du contrôle opérationnel en temps de guerre d'ici 2030 ; la question est de savoir comment les opérations nucléaires s'articuleraient ensuite.",
+          "importance": 4,
+          "tags": [
+            "dissuasion-nucleaire",
+            "etats-unis",
+            "defense"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10959450",
+          "source_lang": "en",
+          "published_at": "2026-12-04T14:42:12+09:00"
+        },
+        {
+          "headline": "Le renseignement croit que Kim Jong-un a un enfant plus jeune que sa fille Ju-ae",
+          "original_headline": "N. Korean leader believed to have child younger than his known daughter: NIS",
+          "summary": "Le NIS indique que cet enfant, de sexe inconnu, serait plus jeune que Ju-ae. Il vérifie si elle a un frère aîné, qui ne serait de toute façon pas en position de succéder à son père.",
+          "importance": 5,
+          "tags": [
+            "coree-du-nord",
+            "kim-jong-un",
+            "renseignement"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10959803",
+          "source_lang": "en",
+          "published_at": "2026-12-04T20:48:33+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "TSMC ajoute 100 milliards de dollars à son site de l'Arizona",
+          "original_headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "summary": "TSMC annonce ce nouvel investissement lors de la pose de la première pierre de sa cinquième usine de plaquettes dans l'Arizona. Le groupe chiffre désormais son engagement sur place à 265 milliards de dollars.",
+          "importance": 1,
+          "tags": [
+            "tsmc",
+            "semi-conducteurs",
+            "etats-unis"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "source_lang": "en",
+          "published_at": "2026-12-05T07:07:35+09:00"
+        },
+        {
+          "headline": "Apollo Research dit qu'OpenAI restreint l'accès de ses évaluateurs indépendants",
+          "original_headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "summary": "Selon Alex Meinke d'Apollo Research, OpenAI limite l'évaluation à une partie de l'entraînement d'un seul modèle. OpenAI peut aussi caviarder le rapport final. Ni Apollo ni OpenAI n'ont répondu à TechCrunch.",
+          "importance": 2,
+          "tags": [
+            "openai",
+            "securite-ia",
+            "evaluation"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "source_lang": "en",
+          "published_at": "2026-12-05T06:02:42+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Amazon Luna offre six jeux PC en décembre aux abonnés Prime",
+          "original_headline": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine",
+          "summary": "Warhammer 40,000: Space Marine – Master Crafted Edition figure parmi les six jeux, à récupérer sous forme de codes (Epic, GOG) et à conserver même après résiliation. Construction Simulator 3 clôt la série le 29 décembre.",
+          "importance": 1,
+          "tags": [
+            "amazon-luna",
+            "prime",
+            "jeux-gratuits"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
+          "source_lang": "en",
+          "published_at": "2026-12-04T23:03:19+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Peu de sport vérifiable ce matin : la plupart des sources du jour refusent la lecture automatisée.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition « La Corée sur la scène mondiale » : les Expositions universelles de 1893 et 1900",
+      "kind": "popup",
+      "theme": "culture",
+      "venue": "국립고궁박물관",
+      "area": "Jongno-gu",
+      "start_date": "2026-12-05",
+      "end_date": "2027-02-21",
+      "summary": "180 objets exposés à Chicago en 1893 et à Paris en 1900, prêtés par des musées américains et français. Entrée gratuite, visites guidées à 11 h et 15 h.",
+      "source_name": "Korea Herald",
+      "source_url": "https://www.koreaherald.com/article/10959768",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up XYZ Seongsu, édition de décembre EP.6",
+      "kind": "popup",
+      "theme": "food",
+      "venue": "서울 성동구 연무장길 37-21 XYZ성수 B1F, 1F, 2F",
+      "area": "Seongsu",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-28",
+      "summary": "Lieu éphémère sur trois niveaux, thème de Noël décalé. Boulangerie indépendante, mode, parfum, fleurs et thé réunis sous un même toit, rue Yeonmujang.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/xyz-seongsu-december-ep6-popup-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up des Olive Young Awards 2026 à Olive Young N Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 성동구 성수동2가 314-11 올리브영N 성수",
+      "area": "Seongsu",
+      "start_date": "2026-11-29",
+      "end_date": "2026-12-28",
+      "summary": "Les produits de soin et de maquillage coréens primés de l'année, choisis sur 190 millions d'achats. Parcours sur scène dans la sélection et tirage sur place après les achats.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/2026-olive-young-awards-popup-seongsu",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Wacky Willy × Woni : Winter Home Party à Yongsan I'Park Mall",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 용산구 한강대로23길 55 아이파크몰",
+      "area": "Itaewon",
+      "start_date": "2026-11-27",
+      "end_date": "2027-02-27",
+      "summary": "La marque streetwear Wacky Willy et la créatrice Woni présentent en avant-première hors ligne leur collection d'hiver de vêtements et de tenues d'intérieur.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/itaewon/popups/wacky-willy-x-woni-winter-home-party-yongsan-2026",
+      "source_lang": "en"
+    }
+  ]
+}
