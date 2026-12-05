@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-06",
+  "title": "Le Mercosur revient à la table, Trump relance l'idée d'un tête-à-tête avec Kim",
+  "standfirst": "Séoul reprend ses négociations avec le Mercosur et Donald Trump évoque de nouveau une rencontre avec Kim Jong-un. La saison de ski s'ouvre, Nvidia retarde son rapport trimestriel. Côté jeu vidéo, aucune source vérifiable ce matin.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La saison de ski 2026-27 s'ouvre avec un pass à six stations",
+          "original_headline": "The snowy mountains are calling: Skiing in Korea",
+          "summary": "Le pass X6+ couvre six stations avec Alpensia, à 599 000 wons pour un adulte. Mona Yongpyong propose le ski de nuit jusqu'au 28 février, forfait adulte dès 79 000 wons.",
+          "importance": 1,
+          "tags": ["ski", "gangwon", "hiver"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10958528",
+          "source_lang": "en",
+          "published_at": "2026-12-05T16:00:00+09:00"
+        },
+        {
+          "headline": "Au marché de Noryangjin, du bassin à l'assiette en cinq minutes",
+          "original_headline": "From tank to table in five minutes: A winter feast at Noryangjin market",
+          "summary": "On y choisit son poisson, on le fait découper, puis on le mange à l'étage. Fin novembre, le hoe de grande sériole coûtait 80 000 wons pour deux personnes.",
+          "importance": 2,
+          "tags": ["noryangjin", "gastronomie", "marche"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10959415",
+          "source_lang": "en",
+          "published_at": "2026-12-05T16:00:00+09:00"
+        },
+        {
+          "headline": "Les grottes de Danyang, un refuge à 14-15 °C en hiver",
+          "original_headline": "Escape winter chill in Danyang's caves, where it's spring underground",
+          "summary": "Les grottes de Danyang gardent 14 à 15 °C toute l'année. Selon le comté, les demandes de visite ont bondi depuis la mi-novembre. La région compte plus de 200 grottes.",
+          "importance": 3,
+          "tags": ["danyang", "grottes", "chungcheong"],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261206/escape-winter-chill-in-danyangs-caves-where-its-spring-underground?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-06T00:50:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Séoul et le Mercosur reprennent leurs négociations de libre-échange",
+          "original_headline": "S. Korea, Mercosur to resume FTA talks",
+          "summary": "Le ministère du Commerce annonce la reprise des pourparlers, au point mort depuis 2021, après la décision des dirigeants du bloc au sommet en Uruguay. Ils avaient commencé en 2018.",
+          "importance": 1,
+          "tags": ["mercosur", "libre-echange", "commerce"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10960035",
+          "source_lang": "en",
+          "published_at": "2026-12-05T12:38:26+09:00"
+        },
+        {
+          "headline": "Trump évoque de nouveau une rencontre avec Kim Jong-un",
+          "original_headline": "Trump again floats Kim meeting",
+          "summary": "Vendredi, Donald Trump a répondu « We'll be meeting » à une question sur Kim Jong-un, sans préciser davantage, après le sommet de Kim avec Xi Jinping à Pékin mardi.",
+          "importance": 2,
+          "tags": ["coree-du-nord", "etats-unis", "diplomatie"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10960051",
+          "source_lang": "en",
+          "published_at": "2026-12-05T13:26:34+09:00"
+        },
+        {
+          "headline": "La Fondation Gates ouvre un bureau à Séoul",
+          "original_headline": "Gates Foundation opens office in Seoul",
+          "summary": "La fondation veut coopérer avec des partenaires coréens sur la santé mondiale. Elle cite les atouts du pays en biotechnologie, en recherche et développement et en innovation numérique.",
+          "importance": 3,
+          "tags": ["fondation-gates", "sante", "biotechnologie"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10960057",
+          "source_lang": "en",
+          "published_at": "2026-12-05T14:11:37+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Nvidia manque l'échéance de son rapport trimestriel, l'enquête sur Huang se poursuit",
+          "original_headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "Nvidia n'a pas déposé son 10-Q à temps et signale des faiblesses matérielles de contrôle interne. Le groupe compte le déposer d'ici mercredi 9 décembre.",
+          "importance": 1,
+          "tags": ["nvidia", "jensen-huang", "bourse"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "source_lang": "en",
+          "published_at": "2026-12-05T10:29:08+09:00"
+        },
+        {
+          "headline": "OpenAI et Anthropic jugent leurs failles de cryptographie sans menace immédiate",
+          "original_headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "Les deux entreprises disent avoir trouvé séparément des faiblesses mathématiques, sans menace immédiate. Elles ont restreint l'accès aux résultats et ne publient ni méthodes ni calendrier.",
+          "importance": 2,
+          "tags": ["cryptographie", "openai", "anthropic"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "source_lang": "en",
+          "published_at": "2026-12-06T05:22:40+09:00"
+        },
+        {
+          "headline": "YouTube coupe les morceaux « entièrement IA » du partage des revenus d'abonnement",
+          "original_headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "summary": "Les morceaux entièrement générés par IA sont exclus du partage des revenus d'abonnement, sans être retirés. Un outil permettra aux artistes de signaler les imitations de leur voix.",
+          "importance": 3,
+          "tags": ["youtube", "musique", "ia-generative"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "source_lang": "en",
+          "published_at": "2026-12-06T03:51:03+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": "Aucune actualité vérifiable ce matin : les articles repérés n'ont pu être ouverts pour être confrontés à leur texte.",
+      "items": []
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les Samsung Lions perdent leur lanceur Chris Paddack, parti au Japon",
+          "original_headline": "Korean Series champions Lions lose ace Paddack to NPB club",
+          "summary": "Les Chiba Lotte Marines ont signé le lanceur américain, arrivé chez les Lions en juillet avec un bilan de 7-3 et 2,95 de moyenne de points mérités.",
+          "importance": 1,
+          "tags": ["kbo", "samsung-lions", "baseball"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10960087",
+          "source_lang": "en",
+          "published_at": "2026-12-05T15:17:29+09:00"
+        },
+        {
+          "headline": "L'élection du président de la fédération de football attendue avant fin juin 2027",
+          "original_headline": "S. Korean football chief election expected by June 2027: official",
+          "summary": "Un responsable de l'AFC ne s'attend pas à un vote au-delà du deuxième trimestre 2027. Le scrutin espéré le 18 décembre est abandonné après les réserves de la FIFA et de l'AFC.",
+          "importance": 2,
+          "tags": ["football", "kfa", "fifa"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10960069",
+          "source_lang": "en",
+          "published_at": "2026-12-05T14:32:59+09:00"
+        }
+      ]
+    }
+  ]
+}
