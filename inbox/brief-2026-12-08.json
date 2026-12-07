@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-08",
+  "title": "Le tourisme hors de Séoul, des crues dans le Sud-Est, Tesla et SpaceX renoncent",
+  "standfirst": "Le président Lee veut que le boom touristique dépasse la capitale, tandis que des pluies hors saison forcent des évacuations à Yeongdeok. Côté tech, Tesla et SpaceX abandonnent leur fusion. Journée courte pour le jeu vidéo.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lee veut que le boom touristique profite aussi aux régions hors de Séoul",
+          "original_headline": "Lee wants Korea's tourism boom to reach beyond Seoul",
+          "summary": "Le président a réuni la stratégie nationale du tourisme à Incheon. Objectif : 30 millions de visiteurs par an, avec cinq zones régionales. Les visas seront simplifiés, avec demandes en ligne au second semestre 2027.",
+          "importance": 1,
+          "tags": ["tourisme", "visas", "politique-touristique"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961454",
+          "source_lang": "en",
+          "published_at": "2026-12-07T15:02:21+09:00"
+        },
+        {
+          "headline": "Les buffets de fraises reviennent dans les hôtels de Séoul",
+          "original_headline": "Berry much in love: Seoul's strawberry buffets are back",
+          "summary": "Le Grand Lotte Seoul propose 30 desserts à 165 000 wons par adulte jusqu'à fin décembre. Le Banyan Tree Club & Spa sert le sien les vendredis, samedis et dimanches jusqu'en mars.",
+          "importance": 2,
+          "tags": ["hotels", "gastronomie", "hiver"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961435",
+          "source_lang": "en",
+          "published_at": "2026-12-07T14:40:50+09:00"
+        },
+        {
+          "headline": "La Commission du commerce équitable inspecte Shinsegae Duty Free",
+          "original_headline": "FTC probes Shinsegae Duty Free over alleged preferential discounts",
+          "summary": "Les enquêteurs vérifient si l'agence de voyages Provida, détenue par un cousin de la présidente du groupe, a reçu de plus fortes remises que les autres agences. Shinsegae dit coopérer pleinement.",
+          "importance": 3,
+          "tags": ["duty-free", "shinsegae", "enquete"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961682",
+          "source_lang": "en",
+          "published_at": "2026-12-07T17:39:30+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Des pluies hors saison forcent des évacuations à Yeongdeok et Pohang",
+          "original_headline": "Unseasonal winter downpours trigger evacuations in southeastern Korea",
+          "summary": "Un mur de déversoir en chantier s'est effondré au réservoir de Hoedong, à Yeongdeok. Environ 150 habitants de trois villages ont reçu l'ordre d'évacuer. À Pohang, une alerte de crue a été émise.",
+          "importance": 1,
+          "tags": ["meteo", "evacuation", "gyeongsang-du-nord"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961796",
+          "source_lang": "en",
+          "published_at": "2026-12-07T22:14:36+09:00"
+        },
+        {
+          "headline": "Un agent de sécurité dans chaque école d'ici 2030",
+          "original_headline": "Korea to put security officers in every school after fatal attack",
+          "summary": "Après l'attaque mortelle du 30 novembre dans un collège de Sejong, le ministère prévoit un agent par école, des rendez-vous obligatoires pour les visiteurs et des alarmes reliées à la police. Le syndicat juge 2030 trop tardif.",
+          "importance": 2,
+          "tags": ["education", "securite", "ecoles"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961589",
+          "source_lang": "en",
+          "published_at": "2026-12-07T16:20:28+09:00"
+        },
+        {
+          "headline": "Le ministre du Commerce veut se rendre aux États-Unis pour défendre le taux de 15 %",
+          "original_headline": "Korea’s trade minister plans US visit to defend 15% tariff deal",
+          "summary": "Park Jung-sung compte aller à Washington d'ici fin 2026 ou début 2027. Les États-Unis proposent des droits de section 301 allant jusqu'à 15 %, voire 25 % si les engagements de Séoul déçoivent.",
+          "importance": 3,
+          "tags": ["commerce", "droits-de-douane", "etats-unis"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961482",
+          "source_lang": "en",
+          "published_at": "2026-12-07T15:19:48+09:00"
+        },
+        {
+          "headline": "SM Entertainment porte plainte contre deux fans étrangers pour harcèlement et intrusion",
+          "original_headline": "SM Entertainment files complaint against 2 foreign fans for stalking, breaking and entering",
+          "summary": "L'agence accuse deux fans étrangers d'être entrés chez ses artistes et d'y avoir volé des effets personnels. Un traceur GPS a été retrouvé dans un objet d'artiste. SM annonce une tolérance zéro.",
+          "importance": 4,
+          "tags": ["k-pop", "sm-entertainment", "sasaeng"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961785",
+          "source_lang": "en",
+          "published_at": "2026-12-07T21:49:10+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Tesla et SpaceX abandonnent leur projet de fusion",
+          "original_headline": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "summary": "Les comités spéciaux des deux sociétés n'ont pas réussi à s'accorder sur la valorisation. Tesla dissout le sien. Son titre s'annonçait en baisse d'environ 9 % à l'ouverture, celui de SpaceX en légère hausse.",
+          "importance": 1,
+          "tags": ["tesla", "spacex", "fusion"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "source_lang": "en",
+          "published_at": "2026-12-07T23:09:15+09:00"
+        },
+        {
+          "headline": "Le New York Times rachète Letterboxd pour 330 millions de dollars",
+          "original_headline": "The New York Times is acquiring Letterboxd for $330M",
+          "summary": "La plateforme de cinéma compte plus de 35 millions de membres. Elle reste autonome, basée à Auckland, et gratuite avec des options payantes. La clôture est attendue au premier trimestre 2027.",
+          "importance": 2,
+          "tags": ["letterboxd", "acquisition", "cinema"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+          "source_lang": "en",
+          "published_at": "2026-12-07T23:35:25+09:00"
+        },
+        {
+          "headline": "L'accord non public de Nvidia avec Pékin a aidé les laboratoires chinois à rattraper leur retard",
+          "original_headline": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "summary": "Pour approuver le rachat de Mellanox en 2019, Pékin a exigé des clauses non publiques. DeepSeek dit avoir entraîné un modèle avec cette technologie, des puces H800 et des cartes réseau InfiniBand.",
+          "importance": 3,
+          "tags": ["nvidia", "chine", "ia"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source_lang": "en",
+          "published_at": "2026-12-08T06:23:35+09:00"
+        },
+        {
+          "headline": "Une fuite chez DoorDash expose les adresses de plus de 273 millions d'utilisateurs",
+          "original_headline": "DoorDash data breach leaks over 273M users’ addresses",
+          "summary": "Selon Have I Been Pwned, l'attaque de novembre a touché noms, e-mails, téléphones et adresses de livraison. DoorDash affirme que les pirates ont utilisé des outils d'IA et dit avoir corrigé ses systèmes.",
+          "importance": 4,
+          "tags": ["cybersecurite", "doordash", "fuite-de-donnees"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "source_lang": "en",
+          "published_at": "2026-12-07T23:33:53+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Pas de BlizzCon en 2027, retour en Californie en 2028",
+          "original_headline": "Blizzard confirms BlizzCon will return to California in 2028",
+          "summary": "Le prochain BlizzCon se tiendra les 18 et 19 novembre 2028 à Anaheim. Blizzard remplacera l'édition 2027 par un « Blizzard Showcase » plus modeste, annoncé dans son bilan de fin d'année.",
+          "importance": 1,
+          "tags": ["blizzard", "blizzcon", "salons"],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/",
+          "source_lang": "en",
+          "published_at": "2026-12-08T03:00:14+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Cho Gue-sung offre une passe décisive à Midtjylland, vainqueur 3-1",
+          "original_headline": "Cho Gue-sung records second assist of season as Midtjylland wins 3-1",
+          "summary": "L'attaquant coréen a joué 65 minutes et préparé le but de la victoire contre Silkeborg. Son but a été refusé pour hors-jeu. Midtjylland reste invaincu en tête du championnat danois.",
+          "importance": 1,
+          "tags": ["football", "cho-gue-sung", "superliga"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961436",
+          "source_lang": "en",
+          "published_at": "2026-12-07T14:41:18+09:00"
+        },
+        {
+          "headline": "Les Samsung Lions retrouvent le lanceur australien Jack O'Loughlin",
+          "original_headline": "Lions reunite with Australian pitcher O'Loughlin",
+          "summary": "Les champions de la Korean Series reprennent O'Loughlin pour 2027 comme joueur du quota asiatique, avec 50 000 dollars de prime. Il avait fait 17 départs en 2026. Le releveur japonais Miyamori s'en va.",
+          "importance": 2,
+          "tags": ["kbo", "samsung-lions", "transferts"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961546",
+          "source_lang": "en",
+          "published_at": "2026-12-07T15:55:27+09:00"
+        },
+        {
+          "headline": "Les LG Twins prolongent l'Américain Anders Tolhurst",
+          "original_headline": "Twins sign American pitcher Tolhurst for 3rd season in KBO",
+          "summary": "Le lanceur revient pour un an et jusqu'à 1,2 million de dollars. Il a fait 12 victoires et 11 défaites en 2026, avec une MPM de 4,24. Les Twins ont bouclé leurs recrues étrangères pour 2027.",
+          "importance": 3,
+          "tags": ["kbo", "lg-twins", "contrats"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10961437",
+          "source_lang": "en",
+          "published_at": "2026-12-07T14:42:26+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Salon Danganronpa chez animate Hongdae",
+      "kind": "salon",
+      "theme": "anime",
+      "venue": "서울 마포구 양화로 188 (동교동, 애경타워) AK PLAZA 홍대 5층 애니메이트 홍대점",
+      "area": "Hongdae",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-20",
+      "summary": "Salon consacré à la série Danganronpa chez animate Hongdae, avec des bonus limités selon le montant dépensé. Ouvert de 11 h à 21 h 40 en semaine, dès 10 h 30 le week-end.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/danganronpa-series-fair-animate-hongdae",
+      "source_lang": "en"
+    },
+    {
+      "name": "Hiver Tamagotchi à l'aquarium de Lotte World",
+      "kind": "popup",
+      "theme": "culture",
+      "venue": "서울 송파구 올림픽로 300 롯데월드몰 B1층 롯데월드 아쿠아리움",
+      "area": "Songpa",
+      "start_date": "2026-12-04",
+      "end_date": "2027-02-28",
+      "summary": "Collaboration hivernale entre Tamagotchi et l'aquarium de Lotte World Mall : installations de personnages parmi les animaux marins et espaces photo de saison.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/tamagotchi-winter-in-lotte-world-aquarium-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Café Kimi ni Todoke saison 3 à Hongdae",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울 마포구 양화로 78-17 투니크 유니버스점",
+      "area": "Hongdae",
+      "start_date": "2026-12-04",
+      "end_date": "2027-03-04",
+      "summary": "Café de collaboration pour la troisième saison de Kimi ni Todoke chez Tooniq Universe : décors thématiques, espaces photo et goodies des personnages.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/kimi-ni-todoke-3rd-season-collab-cafe-hongdae-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Chiikawa Clinic à The Hyundai Seoul",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 영등포구 여의대로 108 (여의도동, 파크원)",
+      "area": "Yeouido",
+      "start_date": "2026-11-27",
+      "end_date": "2027-01-10",
+      "summary": "Chiikawa Clinic occupe Wave Seoul, au 5e étage de The Hyundai Seoul. Réservation obligatoire pour chaque séance ; la deuxième vague ouvre le 7 décembre à 14 h.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/yeouido/popups/chiikawa-clinic-hyundai-seoul-2026-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Café Girls Band Cry chez ANIPLUS Hapjeong",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울 마포구 월드컵로3길 14 딜라이트 스퀘어 B동 B101-105",
+      "area": "Hapjeong",
+      "start_date": "2026-11-26",
+      "end_date": "2027-01-10",
+      "summary": "Café consacré à l'anime Girls Band Cry : plats et boissons inspirés des personnages, goodies originaux et zones photo. Ouvert tous les jours de 10 h à 21 h 30.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/girls-band-cry-collab-cafe-aniplus-hapjeong-2026",
+      "source_lang": "en",
+      "address": "서울 마포구 월드컵로3길 14"
+    },
+    {
+      "name": "Boutique de Noël SanrioQ à Yongsan",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 용산구 한강대로23길 55 아이파크몰 용산",
+      "area": "Yongsan",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-27",
+      "summary": "Boutique de cadeaux de Noël au 6e étage de l'IPARK Mall. Entrée sur place en semaine, réservation Naver du vendredi au dimanche. Paiement sans espèces.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/itaewon/popups/sanrioq-christmas-gift-shop-yongsan-2026",
+      "source_lang": "en",
+      "address": "서울 용산구 한강대로23길 55"
+    },
+    {
+      "name": "Café Bleach : Thousand-Year Blood War à Konkuk",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울 광진구 아차산로 272 롯데시네마 건대입구 V Square",
+      "area": "Konkuk",
+      "start_date": "2026-11-11",
+      "end_date": "2026-12-13",
+      "summary": "Café de collaboration autour de Bleach : Thousand-Year Blood War, au 3e étage du Lotte Cinema Konkuk. Prolongé jusqu'au 13 décembre, ouvert de 11 h à 20 h.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/bleach-thousand-year-blood-war-cafe-konkuk-2026",
+      "source_lang": "en",
+      "address": "서울 광진구 아차산로 272"
+    },
+    {
+      "name": "Pop-up d'huîtres Uncle Oyster au marché de Gwangjang",
+      "kind": "popup",
+      "theme": "food",
+      "venue": "서울 종로구 창경궁로 88 광장시장 365일장 앞",
+      "area": "Jongno",
+      "start_date": "2026-11-26",
+      "end_date": "2026-12-23",
+      "summary": "Troisième édition hivernale : huîtres sauvages pêchées en plongée et huîtres triploïdes, avec salade de sériole, ramen et highballs. Tous les jours de 13 h à 21 h.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/jongno/popups/gwangjang-market-uncle-oyster-popup-2026",
+      "source_lang": "en",
+      "address": "서울 종로구 창경궁로 88"
+    }
+  ]
+}
