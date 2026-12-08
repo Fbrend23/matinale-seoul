@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-09",
+  "title": "Destitution du chef de la Cour suprême et grève ferroviaire en vue",
+  "standfirst": "Le Parti démocrate dépose mercredi sa motion de destitution contre le président de la Cour suprême, avec un vote probable d'ici samedi. La grève générale de KORAIL menace pour jeudi. Côté tech, Anthropic ferme la porte à la recherche sur le cassage du chiffrement et Washington inculpe trois hommes pour des puces Nvidia détournées.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "KORAIL : les syndicats menacent d'une grève générale jeudi matin",
+          "summary": "Faute d'avancée à la quatrième séance, le syndicat annonce une grève jeudi matin si la direction n'améliore pas son offre avant mercredi 21 h. Les points de blocage : les promotions et les recrutements dédiés à la sécurité.",
+          "analysis": "Les voyageurs qui comptent sur le train jeudi et vendredi doivent prévoir une alternative : la grève du zèle, en cours depuis le 26 novembre, a déjà perturbé certains services.",
+          "importance": 1,
+          "tags": [
+            "korail",
+            "greve",
+            "transports"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10963112",
+          "source_lang": "en",
+          "published_at": "2026-12-08T20:09:29+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le Parti démocrate dépose mercredi la motion de destitution du président de la Cour suprême",
+          "summary": "La motion de 260 pages vise Cho Hee-dae pour six griefs, dont son rôle sous la loi martiale de 2024. Le Parti démocrate (161 sièges) peut l'adopter seul ; vote probable de jeudi à samedi.",
+          "analysis": "Le Parti du pouvoir du peuple envisage de boycotter tous les travaux parlementaires, et les juges du pays s'opposent à la procédure.",
+          "importance": 1,
+          "tags": [
+            "cour-supreme",
+            "destitution",
+            "assemblee-nationale"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261209/ruling-party-to-introduce-chief-justices-impeachment-motion-wednesday?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-09T07:12:03+09:00"
+        },
+        {
+          "headline": "Washington réclame 7,6 milliards de dollars de plus pour la centrale texane",
+          "summary": "Les États-Unis demandent à Séoul de verser 7,6 milliards d'ici fin décembre pour la centrale à gaz d'Encinal, au Texas. Les transferts de 2026 atteindraient 10 milliards. Le ministère des Finances parle d'un examen approfondi.",
+          "importance": 2,
+          "tags": [
+            "etats-unis",
+            "investissement",
+            "energie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10962810",
+          "source_lang": "en",
+          "published_at": "2026-12-08T16:00:00+09:00"
+        },
+        {
+          "headline": "Hyundai Card enquête sur une fuite possible de 800 000 fiches de commerçants",
+          "summary": "L'entreprise a repéré dimanche un volume anormal de requêtes sur une page publique. Noms, téléphones, adresses et comptes bancaires chiffrés pourraient être exposés. Elle ne signale aucun accès aux numéros de résident ni aux données de paiement.",
+          "importance": 3,
+          "tags": [
+            "fuite-de-donnees",
+            "hyundai-card",
+            "cybersecurite"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10963099",
+          "source_lang": "en",
+          "published_at": "2026-12-08T19:36:03+09:00"
+        },
+        {
+          "headline": "Le major de l'examen d'expert-comptable voit son résultat invalidé",
+          "summary": "Le fisc annule le résultat du premier de la promotion, 34 ans, et lui interdit l'examen pendant cinq ans. Il avoue avoir triché avec une mini-caméra et une IA qui lui renvoyait les réponses.",
+          "importance": 4,
+          "tags": [
+            "triche",
+            "examen",
+            "ia"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10963020",
+          "source_lang": "en",
+          "published_at": "2026-12-08T17:41:05+09:00"
+        },
+        {
+          "headline": "NewJeans revient en duo, Hanni et Minji prennent d'autres voies",
+          "original_headline": "‘2인조’로 돌아오는 뉴진스…사실상 해체 수순 밟나",
+          "summary": "Adoor annonce un album de Haerin et Hyein sous le nom NewJeans au premier semestre 2027. Minji se tourne vers le jeu, Hanni vers le solo. Le label a perdu 1,09 milliard de wons au troisième trimestre.",
+          "importance": 5,
+          "tags": [
+            "newjeans",
+            "kpop",
+            "adoor"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10963134",
+          "source_lang": "ko",
+          "published_at": "2026-12-08T21:07:09+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Anthropic interdit à Claude la recherche sur le cassage du chiffrement",
+          "summary": "De nouveaux garde-fous valent pour tous les utilisateurs, programme de vérification cyber compris. Ils visent les algorithmes actuels, leurs remplaçants post-quantiques et les protocoles sécurisés. Anthropic admet qu'un travail légitime puisse être bloqué.",
+          "importance": 1,
+          "tags": [
+            "anthropic",
+            "chiffrement",
+            "cybersecurite"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "source_lang": "en",
+          "published_at": "2026-12-09T04:45:07+09:00"
+        },
+        {
+          "headline": "Trois hommes inculpés pour avoir détourné des GPU Nvidia vers Megaspeed",
+          "summary": "Le parquet de New York leur reproche l'achat d'environ 2,5 milliards de dollars de serveurs B200 et H200 destinés à la Chine. L'acte ne vise personne chez Nvidia.",
+          "importance": 2,
+          "tags": [
+            "nvidia",
+            "export-de-puces",
+            "chine"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "source_lang": "en",
+          "published_at": "2026-12-09T02:00:38+09:00"
+        },
+        {
+          "headline": "Nvidia, KT et le ministère de l'ICT approfondissent leur coopération sur la 6G",
+          "summary": "À Mobile Korea, Nvidia annonce des tests de GPU chez KT dès 2027 et un centre de recherche AI-RAN à l'université Yonsei. Le ministère vise au moins 500 systèmes AI-RAN déployés d'ici 2030.",
+          "importance": 3,
+          "tags": [
+            "nvidia",
+            "6g",
+            "kt"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10962765",
+          "source_lang": "en",
+          "published_at": "2026-12-08T16:00:00+09:00"
+        },
+        {
+          "headline": "Google lance Nano Banana 3, un modèle d'image qui travaille par calques",
+          "summary": "Le modèle découpe une image en calques, gère la transparence et les retouches sur plusieurs tours. Il est disponible dans l'application Gemini, Search et l'API, et ses images portent le filigrane SynthID.",
+          "importance": 4,
+          "tags": [
+            "google",
+            "gemini",
+            "image"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "source_lang": "en",
+          "published_at": "2026-12-09T02:00:00+09:00"
+        },
+        {
+          "headline": "Le New York Times poursuit SpaceXAI pour l'entraînement de Grok",
+          "summary": "Le journal accuse l'entreprise de Elon Musk d'avoir entraîné Grok sur ses articles protégés. Il a déjà attaqué OpenAI, Microsoft et Perplexity. SpaceXAI n'avait pas répondu à la plainte.",
+          "importance": 5,
+          "tags": [
+            "droit-d-auteur",
+            "grok",
+            "new-york-times"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "source_lang": "en",
+          "published_at": "2026-12-09T00:01:22+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "GTA 6 en tête de la présélection des BAFTA Games 2027, avec 12 nominations",
+          "summary": "La présélection compte 17 catégories et 252 jeux sortis entre novembre 2025 et novembre 2026. Les éditeurs de Microsoft cumulent aussi 12 mentions, PlayStation six. Les gagnants seront connus le 14 avril.",
+          "importance": 1,
+          "tags": [
+            "gta-6",
+            "bafta",
+            "recompenses"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+          "source_lang": "en",
+          "published_at": "2026-12-09T02:10:10+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Heo In-seo, recrue de Hanwha, remporte le Golden Glove de receveur",
+          "summary": "Heo In-seo obtient 303 des 337 voix de la presse et met fin à la série de Yang Eui-ji et Kang Min-ho depuis 2011. Kim Do-yeong, MVP de la ligue, l'emporte à la troisième base.",
+          "importance": 1,
+          "tags": [
+            "kbo",
+            "baseball",
+            "golden-glove"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10963114",
+          "source_lang": "en",
+          "published_at": "2026-12-08T20:09:47+09:00"
+        }
+      ]
+    }
+  ]
+}
