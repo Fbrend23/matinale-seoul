@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-10",
+  "title": "KORAIL évite la grève, Pyongyang tire avant la rencontre Trump-Xi",
+  "standfirst": "Un accord provisoire écarte la grève générale de KORAIL prévue ce jeudi. La Corée du Nord a tiré des missiles balistiques mercredi, à moins d'une semaine d'une rencontre Trump-Xi. Samsung signe son plus gros rachat et la Corée dépasse les 100 millions de passages aux frontières.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "KORAIL reporte sa grève après un accord provisoire",
+          "summary": "Conclu vers 23 h 55 mercredi, l'accord prévoit plus de personnel de sécurité et une meilleure grille de promotion. Les trains devraient circuler normalement et les rassemblements régionaux sont annulés.",
+          "analysis": "L'accord est provisoire : il reste à être validé, mais les voyageurs n'ont plus à prévoir d'alternative ce jeudi.",
+          "importance": 1,
+          "tags": [
+            "korail",
+            "greve",
+            "transports"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261210/rail-workers-put-off-planned-strike-after-reaching-tentative-deal-with-management?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-10T07:12:03+09:00"
+        },
+        {
+          "headline": "La Corée franchit pour la première fois les 100 millions d'entrées et de sorties",
+          "summary": "Le total annuel dépasse 100 millions depuis 1948, selon le ministère de la Justice : 97,9 millions sur onze mois, dont 43,3 millions d'étrangers (+20,7 %). La Chine arrive en tête. Incheon aura 141 agents de plus.",
+          "importance": 2,
+          "tags": [
+            "tourisme-entrant",
+            "immigration",
+            "incheon"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10964369",
+          "source_lang": "en",
+          "published_at": "2026-12-09T15:22:37+09:00"
+        },
+        {
+          "headline": "De fortes chutes de neige attendues sur les montagnes du Gangwon",
+          "summary": "Il est tombé 43,1 cm à Hyangnobong et 31,4 cm à Seoraksan. D'ici vendredi, 30 à 50 cm sont attendus au nord des massifs, localement plus de 70 cm. Les zones côtières en recevront bien moins.",
+          "importance": 3,
+          "tags": [
+            "meteo",
+            "neige",
+            "gangwon"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10964521",
+          "source_lang": "en",
+          "published_at": "2026-12-09T17:20:15+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Pyongyang tire des missiles balistiques avant la rencontre Trump-Xi",
+          "summary": "Plusieurs missiles à courte portée sont partis de la région de Pyongyang vers la mer de l'Est, sur plus de 800 km. C'est le 19e tir de l'année. Séoul a tenu une réunion de sécurité d'urgence.",
+          "importance": 1,
+          "tags": [
+            "coree-du-nord",
+            "missiles",
+            "securite"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10964590",
+          "source_lang": "en",
+          "published_at": "2026-12-09T18:01:24+09:00"
+        },
+        {
+          "headline": "La croissance du troisième trimestre dépasse les attentes, portée par les puces",
+          "summary": "Le PIB réel progresse de 1,1 % sur le trimestre. Le PIB nominal grimpe de 29,7 % sur un an, la plus forte hausse depuis 1979, mais la consommation privée recule de 0,2 %.",
+          "importance": 2,
+          "tags": [
+            "economie",
+            "pib",
+            "banque-de-coree"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10964302",
+          "source_lang": "en",
+          "published_at": "2026-12-09T14:51:24+09:00"
+        },
+        {
+          "headline": "Séoul vise vingt lancements spatiaux par an en 2035 et choisit Goheung",
+          "summary": "Le Comité national de l'espace retient Goheung pour un second centre spatial, environ 1 000 milliards de wons, achevé en 2034 avec sept pas de tir. Jeju est écartée.",
+          "importance": 3,
+          "tags": [
+            "espace",
+            "nuri",
+            "goheung"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10964531",
+          "source_lang": "en",
+          "published_at": "2026-12-09T17:25:49+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Samsung signe son plus gros rachat, Modexus pour 14,46 milliards de dollars",
+          "summary": "Le conseil a approuvé l'achat à 100 % en numéraire de l'américain Modexus, spécialiste du refroidissement. C'est 1,8 fois Harman. Son chiffre d'affaires data centers atteint environ 1,1 milliard. Clôture prévue au troisième trimestre 2027.",
+          "analysis": "La rumeur du 7 décembre se confirme : Samsung achète des capacités de refroidissement pour l'infrastructure d'IA.",
+          "importance": 1,
+          "tags": [
+            "samsung",
+            "acquisition",
+            "data-centers"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10964317",
+          "source_lang": "en",
+          "published_at": "2026-12-09T14:58:37+09:00"
+        },
+        {
+          "headline": "Nvidia ramène le salaire de Jensen Huang à un dollar",
+          "summary": "Selon un document déposé mercredi, le salaire de base de Huang tombe à 1 dollar jusqu'à fin de l'exercice 2028, sans prime en numéraire ni nouvelles actions en mars 2027. Le rapport trimestriel reste retardé.",
+          "importance": 2,
+          "tags": [
+            "nvidia",
+            "jensen-huang",
+            "gouvernance"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "source_lang": "en",
+          "published_at": "2026-12-10T06:48:56+09:00"
+        },
+        {
+          "headline": "Google lance les « minis » de Gemini, des sous-agents pour l'entreprise",
+          "summary": "Ces petits assistants colorés, accessibles dans Workspace, ont chacun leur adresse e-mail et leur compte Drive. Il existe des versions personnelles et d'équipe. Ils concurrencent les avatars Muse de Meta et Dots d'OpenAI.",
+          "importance": 3,
+          "tags": [
+            "google",
+            "gemini",
+            "agents-ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "source_lang": "en",
+          "published_at": "2026-12-09T23:30:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Un jeu Twin Peaks officiel est annoncé sur PC et consoles",
+          "summary": "Twin Peaks the Game, développé par Observer Interactive, se déroule entre les saisons 2 et 3 et met en scène Dale Cooper dans la Black Lodge. Style pixellisé façon PS1, sans date de sortie.",
+          "importance": 1,
+          "tags": [
+            "twin-peaks",
+            "annonce",
+            "day-of-the-devs"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
+          "source_lang": "en",
+          "published_at": "2026-12-10T02:18:01+09:00"
+        },
+        {
+          "headline": "Astro Bot rejoint PlayStation Plus le 15 décembre",
+          "summary": "Le jeu de Team Asobi, élu jeu de l'année 2024, arrive dans les catalogues Extra et Premium. Mass Effect Legendary Edition et The Alters sont aussi au programme de décembre.",
+          "importance": 2,
+          "tags": [
+            "playstation-plus",
+            "astro-bot",
+            "abonnements"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
+          "source_lang": "en",
+          "published_at": "2026-12-10T01:31:51+09:00"
+        },
+        {
+          "headline": "Day of the Devs : 21 jeux dont sept avant-premières mondiales",
+          "summary": "La présentation de la veille des Game Awards montre vingt et un jeux indépendants, dont Hoot d'Ustwo Games et Salt and Sacrilege. Mr Records sortira le 25 mars ; une démo de PixelJunk Monsters 3 est sur Steam.",
+          "importance": 3,
+          "tags": [
+            "game-awards",
+            "indie",
+            "annonces"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/",
+          "source_lang": "en",
+          "published_at": "2026-12-10T02:58:09+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le Bayern s'incline 5-3 contre le Slavia Prague, Kim Min-jae joue les 90 minutes",
+          "summary": "Pour la sixième journée de la phase de ligue, le Bayern perd à domicile. Le cinquième but du Slavia, à la 78e minute, vient d'une passe ratée de Kim. Le Bayern est 16e avec 8 points.",
+          "importance": 1,
+          "tags": [
+            "ligue-des-champions",
+            "kim-min-jae",
+            "football"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10963900",
+          "source_lang": "en"
+        },
+        {
+          "headline": "Lee Han-beom concède le penalty décisif dans la défaite de Bruges à Naples",
+          "summary": "Lee joue les 90 minutes. Sa main dans la surface vers la 79e minute offre le penalty transformé par De Bruyne, pour une défaite 2-1. Bruges est 14e avec 9 points.",
+          "importance": 2,
+          "tags": [
+            "ligue-des-champions",
+            "lee-han-beom",
+            "football"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10963915",
+          "source_lang": "en"
+        },
+        {
+          "headline": "Les jeunes athlètes étrangers butent sur la nationalité aux Jeux sportifs nationaux",
+          "summary": "Les athlètes de 18 ans ou moins enregistrés sont passés de 59 en 2016 à 1 312, mais les étrangers restent exclus des Jeux nationaux. Sur 32 organes consultés, 21 jugent le changement trop précoce.",
+          "importance": 3,
+          "tags": [
+            "sport-amateur",
+            "nationalite",
+            "jeux-nationaux"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261210/young-athletic-hopefuls-face-nationality-barrier?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-10T07:12:03+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Résidence Denim Tears à Gangnam",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 강남구 언주로168길 24",
+      "area": "Gangnam",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-10",
+      "summary": "Résidence éphémère de la marque Denim Tears chez YOSAE DOSAN, à Gangnam. Ouverte tous les jours de midi à 20 h pendant six jours.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/gangnam/popups/denim-tears-seoul-residency-dosan-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Rookie Coach Kim Yeon-koung 2 au Hyundai Seoul",
+      "kind": "popup",
+      "theme": "sport",
+      "venue": "서울 영등포구 여의도동 22 더현대 서울 5층 웨이브서울",
+      "area": "Yeouido",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-16",
+      "summary": "Pop-up consacré à la légende du volley Kim Yeon-koung et aux Wonder Dogs : zones inspirées du terrain, vestiaire recréé, produits en édition limitée et animations pour les fans.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/yeouido/popups/rookie-coach-kim-yeonkoung-2-popup-hyundai-seoul-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Haz Bakery au Sweet Park de Shinsegae Gangnam",
+      "kind": "popup",
+      "theme": "food",
+      "venue": "서울특별시 서초구 신반포로 176 신세계백화점 강남점 지하1층 스위트파크",
+      "area": "Gangnam",
+      "start_date": "2026-11-26",
+      "end_date": "2027-02-26",
+      "summary": "La boulangerie de Seongsu connue pour ses sand bagels ouvre un pop-up de trois mois. Bagels fourrés de crème et de fruits, dont un taro Dubai réservé à Gangnam.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/gangnam/popups/haz-bakery-popup-shinsegae-gangnam-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up de Noël Chanel à Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울특별시 성동구 성수이로7가길 9",
+      "area": "Seongsu",
+      "start_date": "2026-11-21",
+      "end_date": "2026-12-31",
+      "summary": "Chalet alpin enneigé inspiré de la retraite de Gabrielle Chanel à Saint-Moritz. Expériences autour du parfum et éditions de saison : N°5 Winter Case, N°5 Purse Spray, collection maquillage des fêtes.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/chanel-holiday-popup-seongsu-2026",
+      "source_lang": "en"
+    }
+  ]
+}
