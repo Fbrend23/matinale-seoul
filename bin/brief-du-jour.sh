@@ -174,6 +174,16 @@ CONSIGNE=$(cat prompts/consigne-serveur.txt)
 MODELE="${MATINALE_MODELE:-claude-sonnet-5-5}"
 echo "modèle : $MODELE"
 
+# LES SOUS-AGENTS, sur un modèle plus léger. La session lance des agents
+# « web-fetch » pour lire les articles (sept le 11 décembre 2026). Chacun
+# repart à froid et écrit son propre cache : près de la moitié du coût de la
+# session, alors que leur travail est d'extraire quelques faits d'une page.
+# Même règle que ci-dessus : identifiant COMPLET et journalisé, jamais l'alias.
+#   MATINALE_MODELE_SOUS_AGENTS=claude-sonnet-5-5 bin/brief-du-jour.sh   pour les remettre sur Sonnet
+MODELE_SOUS_AGENTS="${MATINALE_MODELE_SOUS_AGENTS:-claude-haiku-5-5}"
+export CLAUDE_CODE_SUBAGENT_MODEL="$MODELE_SOUS_AGENTS"
+echo "modèle des sous-agents : $MODELE_SOUS_AGENTS"
+
 # --allowedTools plutôt que --dangerously-skip-permissions : la liste dit
 # exactement ce que l'agent peut faire. Un outil hors liste fait échouer la
 # session au lieu de l'autoriser en silence, et « échouer » est ici le bon
