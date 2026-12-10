@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-11",
+  "title": "Une première en Corée : le président de la Cour suprême destitué",
+  "standfirst": "L'Assemblée a voté jeudi la destitution de Jo Hee-de, une première. Lotte On avoue une fuite de 7,14 millions de comptes et Korean Air fusionne avec Asiana dans une semaine. Côté jeu vidéo, la cérémonie des Game Awards passe ce matin à 9 h 30.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La fusion Korean Air-Asiana prend effet dans une semaine",
+          "original_headline": "Korean Air chairman takes a swipe at Hoban ahead of Asiana merger",
+          "summary": "Le président Walter Cho défend le bilan de Korean Air face à Hoban, qui détient 20,69 % de la maison mère. La fusion avec Asiana prend effet dans une semaine ; Newark est prévu en mai 2027.",
+          "importance": 1,
+          "tags": ["korean-air", "asiana", "aviation"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10965985",
+          "source_lang": "en",
+          "published_at": "2026-12-10T18:00:00+09:00"
+        },
+        {
+          "headline": "Une momie du Brooklyn Museum au Seoul Arts Center jusqu'au 11 avril",
+          "original_headline": "Special exhibition explores both life, afterlife in ancient Egypt",
+          "summary": "L'exposition sur l'Égypte ancienne du Brooklyn Museum ouvre vendredi au Seoul Arts Center, jusqu'au 11 avril. Elle présente 149 pièces, dont la première vraie momie montrée en Corée du Sud depuis quatre ans.",
+          "importance": 2,
+          "tags": ["exposition", "seoul-arts-center", "egypte"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10965787",
+          "source_lang": "en",
+          "published_at": "2026-12-10T15:38:51+09:00"
+        },
+        {
+          "headline": "Les musées nationaux coréens ont reçu un record de 14,8 millions de visiteurs",
+          "original_headline": "Museums emerge as sanctuary for spiritual recharge, relaxation",
+          "summary": "Le Musée national de Corée et ses treize musées affiliés ont accueilli 14,8 millions de visiteurs l'an dernier, un record, contre 12,31 millions pour le baseball professionnel.",
+          "importance": 3,
+          "tags": ["musees", "culture", "frequentation"],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261211/museums-emerge-as-sanctuary-for-spiritual-recharge-relaxation?utm_source=rss",
+          "source_lang": "en"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "L'Assemblée destitue le président de la Cour suprême, une première",
+          "original_headline": "Assembly votes to impeach chief justice for first time in history",
+          "summary": "L'Assemblée a destitué jeudi le président de la Cour suprême Jo Hee-de par 169 voix contre 4. Chun Dae-yup assure l'intérim ; la Cour constitutionnelle dispose de 180 jours pour statuer.",
+          "importance": 1,
+          "tags": ["destitution", "cour-supreme", "assemblee-nationale"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10966022",
+          "source_lang": "en",
+          "published_at": "2026-12-10T18:14:47+09:00"
+        },
+        {
+          "headline": "Lotte On reconnaît une fuite de données touchant 7,14 millions de membres",
+          "original_headline": "Lotte On suffers data leak of 7.14 million members",
+          "summary": "La plateforme de Lotte Shopping a signalé jeudi un accès externe non autorisé, détecté samedi. Noms, numéros de mobile et comptes de remboursement sont touchés pour 3,78 millions de membres ; l'incident est déclaré à la KISA.",
+          "importance": 2,
+          "tags": ["fuite-de-donnees", "lotte", "e-commerce"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10965995",
+          "source_lang": "en",
+          "published_at": "2026-12-10T17:56:14+09:00"
+        },
+        {
+          "headline": "Dix ans d'interdiction d'examen pour les tricheurs, IA comprise",
+          "original_headline": "National Assembly passes 10-year college exam ban for AI cheating",
+          "summary": "L'Assemblée a adopté jeudi, par 222 voix contre 0, une révision de la loi. Les tricheurs au Suneung et aux examens d'admission, IA comprise, ne pourront plus les passer pendant dix ans, contre un auparavant.",
+          "importance": 3,
+          "tags": ["suneung", "education", "intelligence-artificielle"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10966078",
+          "source_lang": "en",
+          "published_at": "2026-12-10T19:30:53+09:00"
+        },
+        {
+          "headline": "Lee Jae Myung part dimanche pour le G20 de Miami, puis le Pérou",
+          "original_headline": "Lee heads to Miami G20 with Trump summit in sight",
+          "summary": "Le président part dimanche pour sept jours : G20 de Miami lundi et mardi, puis le Pérou les 16 et 17 décembre. Une rencontre avec Donald Trump n'est pas confirmée. Retour le 19 par Vancouver.",
+          "importance": 4,
+          "tags": ["g20", "diplomatie", "etats-unis"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10965982",
+          "source_lang": "en",
+          "published_at": "2026-12-10T17:42:05+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Jensen Huang promet de garder la propriété des systèmes Nvidia pour freiner la contrebande",
+          "original_headline": "Here is Jensen Huang's plan to stop Nvidia chip diversion",
+          "summary": "Devant la commission du Renseignement de la Chambre, Jensen Huang promet de garder la propriété des systèmes livrés. Les fournisseurs de cloud devront déclarer tous leurs utilisateurs finaux à Nvidia.",
+          "importance": 1,
+          "tags": ["nvidia", "puces", "export"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "source_lang": "en",
+          "published_at": "2026-12-11T06:20:03+09:00"
+        },
+        {
+          "headline": "Le centre de données de Nscale pour Anthropic est suspendu",
+          "original_headline": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+          "summary": "Nscale suspend son campus Monarch de 8 gigawatts en Virginie-Occidentale, le temps de boucler son financement, espéré au premier trimestre. Un tiers de la première tranche devait servir Anthropic ; l'introduction en Bourse est repoussée.",
+          "importance": 2,
+          "tags": ["centres-de-donnees", "anthropic", "nscale"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source_lang": "en",
+          "published_at": "2026-12-10T23:58:02+09:00"
+        },
+        {
+          "headline": "Un ingénieur de Google démissionne contre le rythme de l'IA",
+          "original_headline": "Google engineer resigns over 'reckless pace of AI development'",
+          "summary": "Jeff Klinger, quatorze ans chez Google, a démissionné publiquement jeudi. Il reproche à l'entreprise d'avoir rompu sa promesse de ne pas concevoir d'IA pour des armes autonomes, et le rythme du développement de l'IA.",
+          "importance": 3,
+          "tags": ["google", "intelligence-artificielle", "armes-autonomes"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "source_lang": "en",
+          "published_at": "2026-12-11T06:14:59+09:00"
+        },
+        {
+          "headline": "Des systèmes d'immigration ont exposé les passeports de millions de voyageurs",
+          "original_headline": "Government immigration systems around the world exposed millions of people's passports and travel data",
+          "summary": "Un chercheur a montré que les systèmes d'immigration du Nigeria, de l'Éthiopie, des Fidji, du Ghana, du Sri Lanka et de la Zambie exposaient passeports et données de voyage. Les failles sont corrigées.",
+          "importance": 4,
+          "tags": ["securite", "passeports", "immigration"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "source_lang": "en",
+          "published_at": "2026-12-10T22:00:08+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les Game Awards 2026 sont diffusés ce matin à 9 h 30 à Séoul",
+          "original_headline": "The Game Awards 2026: Here's where to watch tonight's big presentation",
+          "summary": "La cérémonie de Geoff Keighley passe vendredi 11 décembre à 9 h 30 au Japon, heure de Séoul. GTA 6 est nommé huit fois ; le record est de neuf prix, détenu par Clair Obscur: Expedition 33.",
+          "importance": 1,
+          "tags": ["game-awards", "gta-6", "ceremonie"],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/",
+          "source_lang": "en",
+          "published_at": "2026-12-10T23:46:51+09:00"
+        },
+        {
+          "headline": "Le remake de Star Wars KOTOR fuite par le Microsoft Store",
+          "original_headline": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass",
+          "summary": "La fiche du Microsoft Store du remake de Knights of the Old Republic, par Saber Interactive, a fuité puis été retirée. Elle liste Xbox Series, PC et cloud, et semble confirmer le Game Pass.",
+          "importance": 2,
+          "tags": ["star-wars", "remake", "game-pass"],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
+          "source_lang": "en",
+          "published_at": "2026-12-10T19:14:17+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Koo Ja-wook signe huit ans aux SSG Landers, record du KBO",
+          "original_headline": "Record deal, big dreams, bitter goodbye for Koo Ja-wook",
+          "summary": "Le MVP de la Série coréenne 2026 quitte les Samsung Lions pour les SSG Landers : huit ans, 30,8 milliards de wons, le plus gros contrat du KBO. Il veut au moins deux titres.",
+          "importance": 1,
+          "tags": ["kbo", "baseball", "transferts"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10965952",
+          "source_lang": "en",
+          "published_at": "2026-12-10T17:15:59+09:00"
+        },
+        {
+          "headline": "Hong Chang-ki quitte les LG Twins pour les Kia Tigers",
+          "original_headline": "Free agent outfielder Hong Chang-ki signs with Tigers",
+          "summary": "Le voltigeur Hong Chang-ki, 33 ans, signe quatre ans chez les Kia Tigers, pour 10 milliards de wons au plus, dont 4 de salaire et 4 de prime. Il quitte les LG Twins après dix ans.",
+          "importance": 2,
+          "tags": ["kbo", "baseball", "agents-libres"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10965789",
+          "source_lang": "en",
+          "published_at": "2026-12-10T15:39:01+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition « Mystères de l'Égypte ancienne » du Brooklyn Museum",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "예술의전당",
+      "area": "Seocho",
+      "start_date": "2026-12-11",
+      "end_date": "2027-04-11",
+      "summary": "149 pièces du Brooklyn Museum, dont une vraie momie, la première montrée en Corée du Sud depuis quatre ans.",
+      "source_name": "Korea Herald",
+      "source_url": "https://www.koreaherald.com/article/10965787",
+      "source_lang": "en"
+    },
+    {
+      "name": "Arbre au trésor blanc à T Factory Seongsu",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "서울 성동구 연무장15길 11 T 팩토리 성수 마당",
+      "area": "Seongsu",
+      "start_date": "2026-11-21",
+      "end_date": "2027-01-24",
+      "summary": "Installation de Noël dans la cour de T Factory, avec des motifs d'objets des musées régionaux de Corée, présentée avec le Musée national de Corée et MU:DS.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/white-treasure-tree-exhibition-t-factory-seongsu-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pocha de bungeoppang en slime de Slala à Seongsu",
+      "kind": "popup",
+      "theme": "culture",
+      "venue": "서울 성동구 연무장길 27 플레이인더박스 성수점 앞",
+      "area": "Seongsu",
+      "start_date": "2026-11-20",
+      "end_date": "2026-12-31",
+      "summary": "Devant Play in the Box, la marque de slime tient un stand de rue d'hiver : on y presse des bungeoppang en pâte à modeler à emporter.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/slala-slime-bungeoppang-pocha-seongsu-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up de cheesecake mochi DORE DORE à Seongsu",
+      "kind": "popup",
+      "theme": "food",
+      "venue": "서울 성동구 성수이로7가길 19",
+      "area": "Seongsu",
+      "start_date": "2026-11-18",
+      "end_date": "2026-12-31",
+      "summary": "Le café DORE DORE présente son cheesecake mochi, avec un comptoir à emporter et un café avec places assises.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/dore-dore-mochi-cheesecake-popup-seongsu-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up LMR × Peulnyongi à LMR Seoul Forest House",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 성동구 서울숲4길 16-30 LMR 서울숲 하우스 및 LMR 도산 하우스",
+      "area": "Seongsu",
+      "start_date": "2026-11-17",
+      "end_date": "2026-12-13",
+      "summary": "Première collaboration de LMR avec le chat Peulnyongi : 30 % de remise sur la gamme et une roulette gagnante pour qui suit le compte officiel.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/lmr-x-peulnyongi-popup-seoul-forest-2026",
+      "source_lang": "en"
+    }
+  ]
+}
