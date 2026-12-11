@@ -25,7 +25,9 @@ name: Veille
 
 on:
   schedule:
-    - cron: '0 1 * * *' # 10 h 00 à Séoul, tous les jours
+    - # 17 min, pas pile : les crons à l'heure ronde sont ceux que GitHub retarde
+    # le plus quand la file est chargée.
+    - cron: '17 1 * * *' # 10 h 17 à Séoul, tous les jours
   workflow_dispatch:
 
 jobs:
@@ -45,7 +47,13 @@ jobs:
           # absent, puisque le lecteur ne le voit pas non plus.
           DIRECTUS_TOKEN: ${{ secrets.DIRECTUS_BUILD_TOKEN }}
         run: |
-          jour=$(TZ=Asia/Seoul date +%F)
+          # LE JOUR ATTENDU, pas celui d'« maintenant ». GitHub retarde les
+          # crons, parfois de beaucoup : le 10 décembre 2026 celui-ci est parti à
+          # 15 h 04 UTC, soit minuit passé à Séoul, et il a cherché le brief du
+          # 11, que le serveur ne produit qu'à 7 h. Fausse alerte. Le brief est
+          # dû vers 8 h à Séoul : on retranche 8 heures avant de lire la date, et
+          # un run en retard, même de quatorze heures, interroge le bon jour.
+          jour=$(TZ=Asia/Seoul date -d '8 hours ago' +%F)
           echo "Jour courant à Séoul : $jour"
 
           # -g : sans lui, curl lit les crochets de « filter[date][_eq] » comme
