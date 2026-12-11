@@ -25,7 +25,7 @@ name: Veille
 
 on:
   schedule:
-    - # 17 min, pas pile : les crons à l'heure ronde sont ceux que GitHub retarde
+    # 17 min, pas pile : les crons à l'heure ronde sont ceux que GitHub retarde
     # le plus quand la file est chargée.
     - cron: '17 1 * * *' # 10 h 17 à Séoul, tous les jours
   workflow_dispatch:
