@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-12",
+  "title": "Séoul chute de plus de 5 %, GTA 6 rafle les Game Awards",
+  "standfirst": "La Bourse de Séoul décroche de plus de 5 % sur des craintes de financement de l'IA. Le bureau présidentiel dément tout déploiement par la porte de derrière vers Ormuz. GTA 6 est sacré jeu de l'année aux Game Awards.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Deux villages coréens distingués par l'ONU Tourisme",
+          "summary": "Inje Hachuri et Sangju Hamchang sont nommés meilleurs villages touristiques 2026 par U.N. Tourism. Jinju Seungsan entre dans le programme de mise à niveau. Plus de 260 villages de 65 pays concouraient.",
+          "importance": 1,
+          "tags": [
+            "villages",
+            "onu-tourisme"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261211/2-korean-villages-win-un-tourism-awards-3rd-earns-upgrade-status",
+          "source_lang": "en",
+          "published_at": "2026-12-11T11:18:00+09:00"
+        },
+        {
+          "headline": "Séoul lance une campagne sur la vie nocturne jusqu'au 31 décembre",
+          "summary": "La campagne en ligne « What's happening in Seoul tonight? » court du 10 au 31 décembre. Elle présente 25 lieux de quartier, dont Ikseon-dong et Seongsu-dong, ainsi que les festivals d'hiver et les bus de nuit.",
+          "importance": 2,
+          "tags": [
+            "vie-nocturne",
+            "campagne"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261209/seoul-launches-campaign-showcasing-citys-vibrant-nightlife",
+          "source_lang": "en",
+          "published_at": "2026-12-09T16:44:00+09:00"
+        },
+        {
+          "headline": "Le festival d'hiver de Séoul ouvre samedi sur la place Gwanghwamun",
+          "summary": "Le festival se tient du 12 décembre au 31 janvier sur la place Gwanghwamun, avec une ouverture à 18 heures.",
+          "importance": 3,
+          "tags": [
+            "festival",
+            "gwanghwamun"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261211/seoul-winter-festival-opens-saturday-at-gwanghwamun-square",
+          "source_lang": "en"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La Bourse de Séoul plonge de plus de 5 % sur des craintes de financement de l'IA",
+          "summary": "Le Kospi a chuté de plus de 5 % vendredi, des craintes sur le financement de l'intelligence artificielle ayant entamé l'appétit des investisseurs. Le won se négociait en baisse face au dollar.",
+          "importance": 1,
+          "tags": [
+            "kospi",
+            "bourse",
+            "ia"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967163",
+          "source_lang": "en",
+          "published_at": "2026-12-11T17:15:00+09:00"
+        },
+        {
+          "headline": "Le bureau présidentiel dément un déploiement par la porte de derrière vers Ormuz",
+          "summary": "Séoul affirme ne pas entrer dans la guerre contre l'Iran. Le projet porte sur l'unité Cheonghae : effectif de 320 à 395 hommes, mission prolongée jusqu'en décembre 2027, zone étendue au sud d'Oman.",
+          "importance": 2,
+          "tags": [
+            "defense",
+            "ormuz",
+            "cheonghae"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967269",
+          "source_lang": "en",
+          "published_at": "2026-12-11T20:40:24+09:00"
+        },
+        {
+          "headline": "Seulement 17 % des Coréens jugent le candidat à l'Intérieur apte",
+          "summary": "Selon Gallup Korea, 54 % des sondés jugent Han Jun-ho inapte et 17 % apte, sur 1 003 adultes. Chez les sympathisants du Parti démocrate, 37 % le jugent apte et 35 % inapte.",
+          "importance": 3,
+          "tags": [
+            "han-jun-ho",
+            "sondage"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10966706",
+          "source_lang": "en",
+          "published_at": "2026-12-11T11:31:01+09:00"
+        },
+        {
+          "headline": "Séoul abaisse les plafonds des prix des carburants de 60 wons",
+          "summary": "Dès samedi, les plafonds passent à 1 724 wons le litre pour l'essence, 1 713 pour le diesel et 1 320 pour le kérosène. C'est la première révision depuis le 26 juin.",
+          "importance": 4,
+          "tags": [
+            "carburants",
+            "prix"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967231",
+          "source_lang": "en",
+          "published_at": "2026-12-11T19:07:53+09:00"
+        },
+        {
+          "headline": "Hyundai Motor Group annonce 8,5 billions de wons d'aide à ses sous-traitants",
+          "summary": "Le plan court jusqu'en 2030 : 4,5 billions en liquidités, 3,38 billions de financements, 490 milliards pour la compétitivité. Il vise aussi à former environ 480 000 travailleurs entre 2026 et 2030.",
+          "importance": 5,
+          "tags": [
+            "hyundai",
+            "sous-traitants"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967189",
+          "source_lang": "en",
+          "published_at": "2026-12-11T17:44:07+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Samsung présente un moteur optique pour relier les puces par la lumière",
+          "summary": "Samsung a conçu un moteur optique lié à une puce en 4 nm, présenté lundi à l'IEEE IEDM de San Francisco. Il vise un lancement en 2027 et une offre complète en 2029.",
+          "importance": 1,
+          "tags": [
+            "semi-conducteurs",
+            "optique",
+            "samsung"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967037",
+          "source_lang": "en",
+          "published_at": "2026-12-11T16:11:15+09:00"
+        },
+        {
+          "headline": "Les lunettes IA de Samsung et Google sont sorties, un rival critique leur stratégie de marque",
+          "original_headline": "삼성 AI 안경 출시…애플 출신 창업자 “패션 브랜드 제휴는 피상적 지름길”",
+          "summary": "Sorties le 10 décembre via Gentle Monster et Warby Parker, les lunettes sont critiquées par le PDG d'Even Realities, dont le modèle G2 pèse 36 g, coûte 1 099 000 wons et n'a pas de caméra.",
+          "importance": 2,
+          "tags": [
+            "lunettes-ia",
+            "samsung",
+            "google"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10966674",
+          "source_lang": "ko",
+          "published_at": "2026-12-11T11:22:05+09:00"
+        },
+        {
+          "headline": "SK hynix prévoit une usine de conditionnement de mémoires en Malaisie",
+          "summary": "Le conseil d'administration a approuvé une usine de conditionnement et de test de mémoires classiques. Le site, le montant et le calendrier ne sont pas encore fixés.",
+          "importance": 3,
+          "tags": [
+            "sk-hynix",
+            "memoire",
+            "malaisie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10966733",
+          "source_lang": "en",
+          "published_at": "2026-12-11T11:36:08+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "GTA 6 remporte le jeu de l'année et huit prix aux Game Awards",
+          "summary": "GTA VI de Rockstar gagne le Jeu de l'année et huit prix au total. Big Walk de House House en obtient plusieurs, Pokémon Pokopia remporte ses deux catégories et The Witcher 4 est le plus attendu.",
+          "importance": 1,
+          "tags": [
+            "game-awards",
+            "gta-6"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+          "source_lang": "en",
+          "published_at": "2026-12-11T13:11:14+09:00"
+        },
+        {
+          "headline": "Nintendo annonce une Switch 2 collector pour The Duskbloods",
+          "summary": "La console limitée coûte 519,99 dollars sans le jeu, l'édition Collector 189,99 dollars. Toutes deux sortent le 18 mars, comme le jeu de FromSoftware. Un amiibo suivra en 2027.",
+          "importance": 2,
+          "tags": [
+            "switch-2",
+            "fromsoftware"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+          "source_lang": "en",
+          "published_at": "2026-12-11T20:53:42+09:00"
+        },
+        {
+          "headline": "Injustice 3 est confirmé pour avril 2027",
+          "summary": "NetherRealm et Skydance Games officialisent Injustice 3. Les précommandes donnent un accès anticipé et Harley Quinn. Beast Boy, Static, Constantine et Plastic Man rejoignent la distribution.",
+          "importance": 3,
+          "tags": [
+            "injustice-3",
+            "netherrealm"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+          "source_lang": "en",
+          "published_at": "2026-12-11T12:53:53+09:00"
+        },
+        {
+          "headline": "Capcom confirme un nouveau Phoenix Wright",
+          "summary": "Dévoilé aux Game Awards, le jeu est dirigé par Shu Takumi, créateur de la série. Il n'a pas de date de sortie. Le dernier titre inédit de la série date de 2017.",
+          "importance": 4,
+          "tags": [
+            "capcom",
+            "ace-attorney"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+          "source_lang": "en",
+          "published_at": "2026-12-11T13:15:17+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "An Se-young s'incline et rate l'occasion d'un record de victoires",
+          "summary": "La numéro un mondiale du badminton a perdu à Hangzhou, aux finales du circuit mondial, contre Wang Zhiyi, et n'ira pas en demi-finale. Elle manque ainsi l'occasion d'établir un record de victoires.",
+          "importance": 1,
+          "tags": [
+            "badminton",
+            "an-se-young"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261211007500315",
+          "source_lang": "en",
+          "published_at": "2026-12-11T16:56:50+09:00"
+        },
+        {
+          "headline": "Seuls deux clubs du KBO iront en camp d'entraînement aux États-Unis en 2027",
+          "summary": "Sur les dix clubs du championnat coréen de baseball, deux seulement installeront leur camp d'entraînement aux États-Unis en 2027.",
+          "importance": 2,
+          "tags": [
+            "kbo",
+            "baseball"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261211006500315",
+          "source_lang": "en",
+          "published_at": "2026-12-11T15:43:51+09:00"
+        },
+        {
+          "headline": "Les Tigers conservent leurs trois joueurs étrangers de 2026",
+          "summary": "Les Kia Tigers ont annoncé vendredi qu'ils reconduisent leurs trois joueurs étrangers de la saison 2026.",
+          "importance": 3,
+          "tags": [
+            "kbo",
+            "kia-tigers"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261211005300315",
+          "source_lang": "en",
+          "published_at": "2026-12-11T14:41:59+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Pop-up Slam Dunk The Origin à Yongsan",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울 용산구 한강대로23길 55 (한강로3가, 용산역)",
+      "area": "Itaewon",
+      "start_date": "2026-12-11",
+      "end_date": "2027-01-10",
+      "summary": "Pop-up lié à la sortie du livre Slam Dunk The Origin, au sixième étage du Daewon Museum de l'I'Park Mall Yongsan. Réservation obligatoire en décembre.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/itaewon/popups/slam-dunk-the-origin-yongsan-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up GLAMPALM Backstage à Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 성동구 성수이로 72 스테이지 엑스 성수 차봇",
+      "area": "Seongsu",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-13",
+      "summary": "La marque coréenne d'outils de coiffure GLAMPALM installe un espace de préparation en coulisses. On y essaie ses appareils et on repart coiffé pour les fêtes.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/glampalm-backstage-in-seongsu-popup-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Mr. Donothing à KT&G Sangsangmadang Hongdae",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 마포구 어울마당로 65 KT&G 상상마당 디자인스퀘어 2층",
+      "area": "Hongdae",
+      "start_date": "2026-11-17",
+      "end_date": "2026-12-13",
+      "summary": "La marque de personnages Mr. Donothing s'installe au deuxième étage de KT&G Sangsangmadang. Vêtements, lampes d'ambiance, objets décalés et articles soldés.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/mr-donothing-popup-sangsangmadang-hongdae-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Maison de la fraise ongredients à LECT Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 성동구 연무장길 65, LECT 성수",
+      "area": "Seongsu",
+      "start_date": "2026-11-13",
+      "end_date": "2027-02-10",
+      "summary": "Pop-up de soins de la peau rose fraise à LECT Seongsu. Cadeaux aux visiteurs, réductions, boîtes surprises et camion de bungeoppang annoncés par la marque.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/ongredients-ddalgi-house-seongsu-2026-2027",
+      "source_lang": "en"
+    }
+  ]
+}
