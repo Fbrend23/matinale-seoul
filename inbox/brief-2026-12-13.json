@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-13",
+  "title": "Premier gel à Séoul, les étudiants s'invitent dans le débat sur la Cour suprême",
+  "standfirst": "Séoul repasse sous zéro et la neige s'annonce dans le Gangwon. Les étudiants prennent position contre la destitution du chef de la Cour suprême. Côté tech, OpenAI aurait raté ses objectifs de novembre. Jeu vidéo : aucune source lisible ce matin.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Séoul repasse sous zéro, de la neige attendue dans le Gangwon",
+          "original_headline": "Seoul dips below freezing for first time in 13 days, more winter rain ahead",
+          "summary": "Séoul a relevé −0,3 °C samedi matin, premier gel en 13 jours. La pluie revient dimanche, jusqu'à 60 mm sur la côte est, et 5 à 20 cm de neige sont attendus en montagne dans le Gangwon.",
+          "importance": 1,
+          "tags": ["meteo", "gel", "gangwon"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967448",
+          "source_lang": "en",
+          "published_at": "2026-12-12T11:40:18+09:00"
+        },
+        {
+          "headline": "Les saunas séduisent la génération Z coréenne",
+          "original_headline": "Saunas: Gen Z's new favorite place to let off some steam",
+          "summary": "L'Usana Sauna House, à Mapo, propose bain à 42 °C, sauna jusqu'à 95 °C et bassin froid pour 39 000 wons. Recov Seoul, à Songpa, associe cours collectifs et sauna, de 30 000 à 40 000 wons.",
+          "importance": 2,
+          "tags": ["sauna", "bien-etre", "mapo"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10965707",
+          "source_lang": "en",
+          "published_at": "2026-12-12T16:00:00+09:00"
+        },
+        {
+          "headline": "Sinchon ouvre un laboratoire créatif pour les jeunes artistes",
+          "original_headline": "Sinchon looks to indie roots to give young artists place to grow",
+          "summary": "L'arrondissement de Seodaemun a ouvert jeudi le Sinchon Youth Creative Lab, sur Yonsei-ro. Le lieu offre espaces de travail, matériel audio-vidéo et salles de représentation à la scène indépendante.",
+          "importance": 3,
+          "tags": ["sinchon", "musique-independante", "seodaemun"],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/others/20261213/sinchon-looks-to-indie-roots-to-give-young-artists-place-to-grow?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-13T07:12:04+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Des étudiants s'opposent à la destitution du chef de la Cour suprême",
+          "original_headline": "College students rise up against chief justice's impeachment",
+          "summary": "Des étudiants de l'université de Corée et de l'université nationale de Séoul protestent contre la destitution de Jo Hee-de. Un forum des conseils étudiants s'est réuni vendredi pour décider d'une action commune.",
+          "importance": 1,
+          "tags": ["cour-supreme", "destitution", "etudiants"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967479",
+          "source_lang": "en",
+          "published_at": "2026-12-12T13:35:16+09:00"
+        },
+        {
+          "headline": "Les terrains de golf se vendent de plus en plus mal",
+          "original_headline": "Why golf courses are becoming harder to sell in Korea",
+          "summary": "Posco n'a pas vendu le Jack Nicklaus Golf Club Korea, à Songdo, à plus de 400 milliards de wons, contre 300 payés en 2022. Les parties jouées sont passées de 50,58 à 46,41 millions en 2022-2025.",
+          "importance": 2,
+          "tags": ["golf", "immobilier", "posco"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967153",
+          "source_lang": "en",
+          "published_at": "2026-12-12T16:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "OpenAI aurait raté la plupart de ses objectifs de revenus en novembre",
+          "original_headline": "OpenAI reportedly sees major revenue slowdown",
+          "summary": "Selon le Wall Street Journal, les ventes du produit entreprise sont restées 42 % sous la cible en novembre. Le chiffre d'affaires annualisé tournerait autour de 50 milliards de dollars. OpenAI compte sur GPT 6.3 Astra.",
+          "importance": 1,
+          "tags": ["openai", "revenus", "ia"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source_lang": "en",
+          "published_at": "2026-12-13T02:27:55+09:00"
+        },
+        {
+          "headline": "D'anciens spécialistes de la sécurité d'OpenAI et d'Anthropic se tournent vers les législateurs",
+          "original_headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Gavin Weinberg et Jasmine Wang rejoignent l'ONG Encode, qui copilote le projet californien SB 27 limitant la puissance de calcul de l'IA de pointe. OpenAI conteste leur lecture des risques.",
+          "analysis": "Le débat sur le freinage de l'IA passe des laboratoires aux assemblées législatives.",
+          "importance": 2,
+          "tags": ["ia", "regulation", "securite-ia"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source_lang": "en",
+          "published_at": "2026-12-13T03:00:00+09:00"
+        },
+        {
+          "headline": "Google aurait suspendu son travail avec la start-up Mercor",
+          "original_headline": "Google may have paused its work with data labeling startup Mercor",
+          "summary": "Selon Forbes, Google, l'un des plus gros clients de Mercor, aurait suspendu la collaboration. Le PDG Brendan Foody dément tout lien avec la Chine, qui pèserait moins de 1 % du chiffre d'affaires.",
+          "importance": 3,
+          "tags": ["google", "mercor", "annotation-donnees"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source_lang": "en",
+          "published_at": "2026-12-13T05:50:56+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": "Aucune source de jeu vidéo n'a pu être lue ce matin : les pages des rédactions ont refusé l'ouverture.",
+      "items": []
+    },
+    {
+      "key": "sport",
+      "empty_note": "Aucune information sportive vérifiable ce matin : les pages des rédactions n'ont pas pu être lues.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "SEOUL LIGHT Gwanghwamun 2026-2027",
+      "kind": "popup",
+      "theme": "seoul",
+      "venue": "서울 종로구 세종대로 172 광화문광장 일대",
+      "area": "Jongno",
+      "start_date": "2026-12-11",
+      "end_date": "2027-01-10",
+      "summary": "Spectacle de média-art hivernal sur la place Gwanghwamun, la porte et la façade du Sejong Center : projections géantes, sculptures lumineuses et compte à rebours du Nouvel An. Tous les soirs de 18 h à 23 h, gratuit.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/jongno/popups/seoul-light-gwanghwamun-2026-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Marché de Noël de Gwanghwamun 2026",
+      "kind": "popup",
+      "theme": "seoul",
+      "venue": "서울특별시 종로구 세종대로 지하172 (세종로)",
+      "area": "Jongno",
+      "start_date": "2026-12-11",
+      "end_date": "2027-01-10",
+      "summary": "La place Gwanghwamun devient un village de Noël : grand sapin, stands de saison, plats chauds et décors à photographier. Entrée libre.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/jongno/popups/gwanghwamun-market-2026-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up S.Coups × Mingyu de SEVENTEEN, KUUTE et MANTE, chez Musinsa Empty Seongsu",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울 성동구 성수이로 97 무신사 엠프티 성수 1층",
+      "area": "Seongsu",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-16",
+      "summary": "S.Coups et Mingyu de SEVENTEEN lancent leur duo de personnages extraterrestres KUUTE et MANTE : installations, figurines, vêtements et produits exclusifs à Séoul, au rez-de-chaussée de Musinsa Empty.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/seventeen-scoups-mingyu-kuute-mante-popup-seongsu-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Animations d'ouverture de Popcon D Square à Seongsu",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울 성동구 성수동2가 316-52",
+      "area": "Seongsu",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-20",
+      "summary": "Daewon Media fête l'ouverture de Popcon D Square avec des promotions autour du Mono Shop, au troisième étage. Le bingo Ichiban Kuji se poursuit jusqu'au 20 décembre.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/popcon-d-square-seongsu-opening-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Dr. Reju-All chez ReadyYoung Myeongdong",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 중구 명동10길 36",
+      "area": "Myeongdong",
+      "start_date": "2026-11-09",
+      "end_date": "2026-12-31",
+      "summary": "Pop-up de soin de la peau dans la boutique phare ReadyYoung : quatre produits Advanced Barrier, contrôles de la barrière cutanée et consultations avec un pharmacien.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/myeongdong/popups/official-popup-16659-seoul-2026",
+      "source_lang": "en"
+    }
+  ]
+}
