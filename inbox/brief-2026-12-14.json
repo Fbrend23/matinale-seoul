@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-14",
+  "title": "G20 de Miami, premiers taxis sans conducteur à Séoul et vague de fuites de données",
+  "standfirst": "Lee Jae Myung est à Miami, où Séoul et Washington ont convenu de relancer les pourparlers nucléaires. À Séoul, un taxi autonome de niveau 4 prend la route à Sangam. Journée sans page de jeu vidéo lisible : la rubrique gaming reste vide.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Des taxis autonomes de niveau 4 sans conducteur à Sangam dès mardi",
+          "original_headline": "Hyundai, Kia's Shucle to run Level 4 self-driving taxi service in Seoul",
+          "summary": "Hyundai et Kia lancent mardi à Sangam-dong, dans le Mapo-gu, un taxi autonome de niveau 4, réservable sur l'application Shucle. Un opérateur de sécurité occupe d'abord la place passager avant. Les autres applications suivront en janvier.",
+          "importance": 1,
+          "tags": ["transports", "taxi-autonome", "sangam"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967838",
+          "source_lang": "en",
+          "published_at": "2026-12-13T14:00:49+09:00"
+        },
+        {
+          "headline": "Vivaldi Park transforme une halte de montagne en destination ouverte toute l'année",
+          "original_headline": "Vivaldi Park turns mountain rest stop into year-round destination",
+          "summary": "À Hongcheon, la station a ouvert le 21 novembre The Black Barn au sommet du Maebongsan, à 580 mètres, accessible en télécabine : pizzas, tacos et café sur trois étages. Elle vise une fréquentation hors saison de ski.",
+          "importance": 2,
+          "tags": ["ski", "gangwon", "hongcheon"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967861",
+          "source_lang": "en",
+          "published_at": "2026-12-13T14:58:10+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lee part pour le G20 de Miami, Séoul et Washington relancent les pourparlers nucléaires",
+          "original_headline": "Lee heads to Miami as allies agree to revive nuclear cooperation talks",
+          "summary": "Séoul et Washington ont convenu de reprendre vite les négociations sur les sous-marins à propulsion nucléaire et sur l'enrichissement civil, sans date. Le G20 s'ouvre lundi ; aucune rencontre Lee-Trump n'est annoncée.",
+          "importance": 1,
+          "tags": ["g20", "nucleaire", "etats-unis"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967936",
+          "source_lang": "en",
+          "published_at": "2026-12-13T17:07:50+09:00"
+        },
+        {
+          "headline": "Les distributeurs coréens ont vu 11,8 millions de données exposées en six mois",
+          "original_headline": "Korean retailers reel as hacks expose 11.8m records",
+          "summary": "Lotte On pèse le plus lourd, avec 7,14 millions de membres touchés. La commission de protection des données compte 1 019 signalements de fuites de janvier à octobre, contre 477 pour toute l'année précédente.",
+          "importance": 2,
+          "tags": ["cybersecurite", "donnees-personnelles", "distribution"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967830",
+          "source_lang": "en",
+          "published_at": "2026-12-13T13:34:29+09:00"
+        },
+        {
+          "headline": "Des lois clés expirent en décembre, l'Assemblée est paralysée par la destitution",
+          "original_headline": "Key laws near expiry with Assembly deadlocked over impeachment",
+          "summary": "Le PPP boycotte presque toutes les activités de l'Assemblée depuis la destitution du chef de la Cour suprême. Le Parti démocrate vise des séances les 22 et 29 décembre. Quatre déploiements militaires à l'étranger expirent le 31 décembre.",
+          "importance": 3,
+          "tags": ["assemblee-nationale", "destitution", "cour-supreme"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967865",
+          "source_lang": "en",
+          "published_at": "2026-12-13T15:07:41+09:00"
+        },
+        {
+          "headline": "La part des Coréens qui déclarent une religion tombe à 34,8 %",
+          "original_headline": "South Korea's religious population falls 20% over a decade",
+          "summary": "En 2025, 17,2 millions de personnes déclarent une religion, 20,4 % de moins qu'en 2015. Les sans-religion atteignent 65,2 %. Les bouddhistes reculent de 32 %, les protestants restent le premier groupe.",
+          "importance": 4,
+          "tags": ["societe", "religion", "recensement"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967979",
+          "source_lang": "en",
+          "published_at": "2026-12-13T20:59:48+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Samsung envisage d'investir 300 milliards de wons dans Rebellions",
+          "original_headline": "Samsung Electronics weighs investment in fabless firm Rebellions: sources",
+          "summary": "Samsung Electronics étudierait une participation d'environ 300 milliards de wons (225,9 millions de dollars) dans Rebellions, société sans usine de puces d'IA non cotée, selon des sources. Cela la valoriserait environ 5 000 milliards de wons.",
+          "importance": 1,
+          "tags": ["samsung", "puces-ia", "investissement"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967923",
+          "source_lang": "en",
+          "published_at": "2026-12-13T16:25:46+09:00"
+        },
+        {
+          "headline": "Naver prépare Bird, son agent IA personnel",
+          "original_headline": "Naver readies Bird AI agent to defend its grip on Korean internet",
+          "summary": "Naver prépare le lancement de Bird, une application d'agent IA fondée sur HyperClova X, qui pourrait sortir dès mercredi. Pour les recherches courantes, Naver reste loin devant : 67,1 % contre 8,4 % pour l'IA générative.",
+          "importance": 2,
+          "tags": ["naver", "agent-ia", "recherche"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967822",
+          "source_lang": "en",
+          "published_at": "2026-12-13T13:17:17+09:00"
+        },
+        {
+          "headline": "Anthropic interroge 490 074 utilisateurs de Claude : la sécurité de l'IA d'abord",
+          "original_headline": "Claude users’ biggest request is AI safety",
+          "summary": "Dans une enquête auprès de 490 074 utilisateurs de Claude dans 180 pays, la première demande est de développer l'IA plus sûrement (32 %), puis d'en améliorer l'accès (27 %). Anthropic reconnaît un échantillon non représentatif.",
+          "importance": 3,
+          "tags": ["anthropic", "securite-ia", "enquete"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "source_lang": "en",
+          "published_at": "2026-12-14T04:33:17+09:00"
+        },
+        {
+          "headline": "Apple préparerait des lunettes connectées et de nombreux iPhone en 2027",
+          "summary": "Selon Mark Gurman de Bloomberg, 2027 serait pour Apple l'année la plus chargée en produits, pour les 20 ans de l'iPhone : iPhone 18, premières lunettes connectées possibles à la WWDC, mises à jour de plusieurs gammes.",
+          "importance": 4,
+          "tags": ["apple", "iphone", "lunettes-connectees"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "source_lang": "en",
+          "published_at": "2026-12-14T06:51:05+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": "Aucune page de jeu vidéo n'a pu être lue ce matin : les rédactions suivies bloquent la lecture, rien de vérifiable à résumer.",
+      "items": []
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Seo Seung-jae et Kim Won-ho conservent leur titre aux finales de fin de saison",
+          "original_headline": "Seo Seung-jae, Kim Won-ho defend men's doubles title at season-ending badminton tournament",
+          "summary": "Les numéros un mondiaux battent les Chinois Chen Boyang et Liu Yi 21-17, 21-8 en finale à Hangzhou, pour leur cinquième titre international de 2026. An Se-young est éliminée dès la phase de groupes.",
+          "importance": 1,
+          "tags": ["badminton", "hangzhou", "double-hommes"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967955",
+          "source_lang": "en",
+          "published_at": "2026-12-13T18:55:11+09:00"
+        },
+        {
+          "headline": "Kim Do-yeong, MVP de la KBO, signe un contrat record pour 2027",
+          "original_headline": "KBO MVP Kim Do-yeong signs record-breaking contract for 2027 season",
+          "summary": "Le MVP de la KBO signe pour 2027 un contrat d'un an à 800 millions de wons avec les Kia Tigers, record pour un joueur en sixième année, contre 250 millions auparavant.",
+          "importance": 2,
+          "tags": ["kbo", "kia-tigers", "contrat"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10967954",
+          "source_lang": "en",
+          "published_at": "2026-12-13T18:50:10+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "SEOUL SKY × DUNE : Part Three, exposition au Lotte World Tower",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "서울 송파구 올림픽로 300 롯데월드타워 서울스카이",
+      "area": "Songpa",
+      "start_date": "2026-12-04",
+      "end_date": "2027-03-01",
+      "summary": "L'observatoire Seoul Sky s'associe à Warner Bros. et Legendary Pictures : décors du temple d'Arrakis au B2 et zone photo avec le ver Shai-Hulud au 121e étage.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/seoul-sky-dune-part-three-exhibition-jamsil-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Toulouse-Lautrec et Suzanne Valadon : les peintres de Montmartre",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "서울특별시 종로구 세종대로 175 세종문화회관 미술관",
+      "area": "Jongno",
+      "start_date": "2026-11-07",
+      "end_date": "2027-02-09",
+      "summary": "La galerie 1 du musée d'art de Sejong accueille l'exposition, de 10 h à 19 h, dernière entrée à 18 h.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/jongno/popups/toulouse-lautrec-suzanne-valadon-sejong-2026-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up de fin d'année UGG à Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 성동구 연무장7길 16",
+      "area": "Seongsu",
+      "start_date": "2026-11-05",
+      "end_date": "2026-12-30",
+      "summary": "Boutique éphémère de chaussures UGG au 16, Yeonmujang 7-gil, ouverte tous les jours de 11 h à 20 h 30, avec des porte-bonheur pour chaussures en édition limitée offerts.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/ugg-seongsu-holiday-popup-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Wanso Dessert Town chez Made By Seongsu",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 성동구 서울숲길 38 (성수동1가)",
+      "area": "Seongsu",
+      "start_date": "2026-11-05",
+      "end_date": "2027-01-04",
+      "summary": "Wanso Club et Made By ouvrent un pop-up de personnages sur le thème des desserts, au deuxième étage de Made By, avec des produits dérivés nouveaux et en collaboration.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/wanso-dessert-town-madeby-seongsu-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "J.Tree : Noël magique à Jongno",
+      "kind": "popup",
+      "theme": "culture",
+      "venue": "서울 종로구 사직로2길 12",
+      "area": "Jongno",
+      "start_date": "2026-10-24",
+      "end_date": "2026-12-31",
+      "summary": "J.Tree remplit son espace de Jongno de sapins, de décorations et de zones photo. Entrée à 3 000 wons, réservation préalable obligatoire sur Naver.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/jongno/popups/j-tree-magical-christmas-2026",
+      "source_lang": "en"
+    }
+  ]
+}
