@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-15",
+  "title": "Ligne 1 coupée, neige sur le Gangwon et Lee au G20 de Miami",
+  "standfirst": "La ligne 1 du métro a été interrompue plusieurs heures au nord de Séoul et la neige continue sur le Gangwon. Lee Jae Myung nomme Han Jun-ho à l'Intérieur malgré l'opposition. Côté tech, Google et OpenAI lancent de nouveaux agents.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La ligne 1 reprend en partie après des heures de coupure au nord de Séoul",
+          "original_headline": "Seoul subway Line 1 partially resumes after hours of disruption",
+          "summary": "Une échelle de camion tombée sur les lignes aériennes près de la station Banghak a coupé la ligne 1 entre Uijeongbu et Changdong. Service rétabli sur une seule voie à 21 h ; retour à la normale attendu mardi matin.",
+          "importance": 1,
+          "tags": [
+            "metro",
+            "ligne-1",
+            "transports"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10969271",
+          "source_lang": "en",
+          "published_at": "2026-12-15T00:51:39+09:00"
+        },
+        {
+          "headline": "Plus d'un mètre de neige à Seoraksan, 10 à 20 cm de plus attendus",
+          "original_headline": "Gangwon faces more heavy snow, topping 1 meter on Seoraksan",
+          "summary": "Plus d'un mètre de neige s'est accumulé par endroits à Seoraksan depuis la semaine dernière. Deux campeurs ont été secourus à Gangneung. Dix à vingt centimètres de plus sont attendus en montagne jusqu'à mardi.",
+          "importance": 2,
+          "tags": [
+            "meteo",
+            "neige",
+            "gangwon"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10969264",
+          "source_lang": "en",
+          "published_at": "2026-12-14T23:18:36+09:00"
+        },
+        {
+          "headline": "Palais et tombes royales vers un record de 20 millions de visites",
+          "original_headline": "Korea's royal palaces, tombs set to draw record 20 million visits this year",
+          "summary": "Les quatre grands palais, Jongmyo et les tombes royales devraient dépasser 20 millions de visites cette année, une première. Le cumul était de 19,9 millions vendredi, contre 17,81 millions l'an dernier.",
+          "importance": 3,
+          "tags": [
+            "patrimoine",
+            "palais",
+            "frequentation"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10969140",
+          "source_lang": "en",
+          "published_at": "2026-12-14T18:03:32+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lee nomme Han Jun-ho à l'Intérieur malgré l'opposition",
+          "original_headline": "Lee defies widespread opposition, appoints Han as interior minister",
+          "summary": "Lee Jae Myung a nommé Han Jun-ho ministre de l'Intérieur lundi, malgré des soupçons de parcours gonflé. Selon Gallup Korea, 54 % des sondés le jugent inapte et 17 % apte. Le PPP a quitté la séance d'audition.",
+          "importance": 1,
+          "tags": [
+            "gouvernement",
+            "nomination",
+            "interieur"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10968923",
+          "source_lang": "en",
+          "published_at": "2026-12-14T15:15:01+09:00"
+        },
+        {
+          "headline": "Lee assiste à la première session du G20 à Miami",
+          "original_headline": "Lee attends G20 summit, set to deliver remarks on growth, deregulation",
+          "summary": "Lee Jae Myung a assisté lundi à la première session du G20 à Miami, où il devait parler de croissance et de déréglementation. Le sommet se tient jusqu'à mardi ; un dîner offert par Donald Trump était prévu.",
+          "importance": 2,
+          "tags": [
+            "g20",
+            "diplomatie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10969272",
+          "source_lang": "en",
+          "published_at": "2026-12-15T00:51:50+09:00"
+        },
+        {
+          "headline": "La Banque de Corée rachète de l'or physique pour la première fois depuis 2013",
+          "original_headline": "BOK resumes gold purchases for first time in 13 years, buys 350 kg domestically",
+          "summary": "La Banque de Corée a acheté lundi 350 kg d'or produit localement, son premier achat physique depuis 2013. Ses avoirs montent à 104,75 tonnes. Elle poursuivra le programme et ne prévoit pas de rapatrier son or de Londres.",
+          "importance": 3,
+          "tags": [
+            "banque-de-coree",
+            "or",
+            "economie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10969196",
+          "source_lang": "en",
+          "published_at": "2026-12-14T19:20:09+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Google déploie son agent Gemini, Corée du Sud comprise",
+          "original_headline": "Google's new Gemini agent takes on Muse and Instinct",
+          "summary": "Google regroupe l'agent Gemini dans un onglet et un fil uniques, relié à Calendar, Gmail et Drive. Il peut commander ou appeler des commerces. Le déploiement touche les États-Unis, le Canada, l'Australie et la Corée du Sud.",
+          "importance": 1,
+          "tags": [
+            "google",
+            "gemini",
+            "agents-ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "source_lang": "en",
+          "published_at": "2026-12-15T02:00:00+09:00"
+        },
+        {
+          "headline": "OpenAI lance Skydive, le pilotage de l'ordinateur à la voix",
+          "original_headline": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "summary": "Skydive, dans l'application de bureau ChatGPT, pilote l'ordinateur à la voix. OpenAI la dit 17 fois plus rapide que son offre Voice actuelle. Réservée aux abonnés Pro : cinq heures par semaine à 100 dollars par mois.",
+          "importance": 2,
+          "tags": [
+            "openai",
+            "chatgpt",
+            "agents-ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "source_lang": "en",
+          "published_at": "2026-12-15T04:38:11+09:00"
+        },
+        {
+          "headline": "Perplexity lève des fonds à 35 milliards de dollars, avec Nvidia",
+          "original_headline": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+          "summary": "Perplexity a clos un tour à 35 milliards de dollars de valorisation, avec un soutien substantiel de Nvidia, annonce son PDG sur LinkedIn. Le montant n'est pas donné. En septembre 2025, la valorisation était de 20 milliards.",
+          "importance": 3,
+          "tags": [
+            "perplexity",
+            "nvidia",
+            "levee-de-fonds"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "source_lang": "en",
+          "published_at": "2026-12-15T05:41:52+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Xbox lève des suspensions à tort liées à un succès de GTA 6",
+          "original_headline": "Xbox says players are being 'incorrectly suspended' after earning GTA 6 achievement with swearing in its title",
+          "summary": "Des joueurs ont reçu des suspensions automatiques de deux jours après un succès de GTA 6 dont le titre contient un gros mot, partagé dans leur fil puis signalé. Xbox dit avoir corrigé et retiré les suspensions.",
+          "importance": 1,
+          "tags": [
+            "xbox",
+            "gta-6",
+            "moderation"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+          "source_lang": "en",
+          "published_at": "2026-12-14T19:02:14+09:00"
+        },
+        {
+          "headline": "Sega fait voter les fans pour ses dix « Selected Titles » de 2027",
+          "original_headline": "Sega is asking fans to vote for its 10 'Selected Titles' for 2027, to decide which classic IPs get new merch and events",
+          "summary": "Sega ouvre au monde entier un vote parmi 36 licences classiques, trois votes par jour. Les dix jeux en tête au soir du 5 janvier seront retenus pour des produits dérivés et des événements.",
+          "importance": 2,
+          "tags": [
+            "sega",
+            "licences-classiques"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
+          "source_lang": "en",
+          "published_at": "2026-12-14T21:18:18+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Son Heung-min, meilleur athlète coréen pour la dixième année de suite",
+          "original_headline": "Son Heung-min named top S. Korean athlete in natl. poll for 10th straight year",
+          "summary": "Gallup Korea place Son Heung-min en tête avec 59,2 % des voix, devant Lee Kang-in (23,2 %) et An Se-young (22,9 %). Kim Do-yeong, MVP de la KBO, est quatrième.",
+          "importance": 1,
+          "tags": [
+            "son-heung-min",
+            "sondage",
+            "football"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10969023",
+          "source_lang": "en",
+          "published_at": "2026-12-14T16:18:55+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Pop-up San-X Universe à AK Plaza Hongdae",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "AK플라자 홍대 2층",
+      "area": "Hongdae",
+      "start_date": "2026-12-11",
+      "end_date": "2027-01-10",
+      "summary": "Première étape à l'étranger de la tournée San-X Universe : Rilakkuma, Sumikko Gurashi, Tarepanda, Kogepan et sept articles roses exclusifs hors du Japon. Entrée libre, sans réservation.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/san-x-universe-happiness-to-you-popup-hongdae-2026",
+      "source_lang": "en",
+      "address": "서울 마포구 양화로 188"
+    },
+    {
+      "name": "Pop-up lunettes IA Gentle Monster × Google × Samsung à Dosan",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "하우스 노웨어 도산",
+      "area": "Gangnam",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-23",
+      "summary": "Essai des lunettes connectées de 41 g conçues par Gentle Monster, Samsung et Google Gemini : traduction en direct, navigation vocale, installations de la marque. Essais réservables en ligne.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/gangnam/popups/gentle-monster-intelligent-eyewear-popup-dosan-2026",
+      "source_lang": "en",
+      "address": "서울 강남구 압구정로46길 50"
+    },
+    {
+      "name": "Café de fêtes Burberry « Festive Takeover » à Seongsu",
+      "kind": "popup",
+      "theme": "food",
+      "venue": "서울브루어리 성수",
+      "area": "Seongsu",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-16",
+      "summary": "Pour ses 170 ans, Burberry habille Seoul Brewery d'un grand nœud tartan rouge : menu britannique, latte chocolat-orange, victoria sponge, porter. Ouvert de 12 h à minuit, sans réservation.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/burberry-festive-takeover-holiday-cafe-seongsu-2026",
+      "source_lang": "en",
+      "address": "서울 성동구 연무장길 28-12"
+    },
+    {
+      "name": "Pop-up d'hiver Moomin au Hyundai Seoul",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "더현대 서울 지하 2층",
+      "area": "Yeouido",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-16",
+      "summary": "Dernière étape 2026 de Moomin à Séoul, sur le thème d'une vallée enneigée : sweats, papeterie pour agendas 2027, stickers. Entrée libre ; trois stickers offerts sous conditions, dans la limite des stocks.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/yeouido/popups/moomin-winter-popup-the-hyundai-seoul-2026",
+      "source_lang": "en",
+      "address": "서울 영등포구 여의대로 108"
+    },
+    {
+      "name": "Pop-up S'more OhGodMallow à Seongsu",
+      "kind": "popup",
+      "theme": "food",
+      "venue": "서울 성동구 연무장길 73",
+      "area": "Seongsu",
+      "start_date": "2026-11-29",
+      "end_date": "2026-12-31",
+      "summary": "Premier pop-up séoulite de cette marque coréenne de marshmallows : crackers s'mores et saveurs de saison, grand dé en extérieur, espace photo. Entrée libre ; la date de fin peut changer.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/smore-ohgodmallow-popup-seongsu-2026",
+      "source_lang": "en",
+      "address": "서울 성동구 연무장길 73"
+    }
+  ]
+}
