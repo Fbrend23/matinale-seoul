@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-16",
+  "title": "Lee rencontre Xi à Miami, Pyongyang annonce un durcissement nucléaire",
+  "standfirst": "Au G20, Lee Jae Myung demande à Xi Jinping un rôle constructif pour la paix, tandis que le Nord promet de renforcer sa posture nucléaire. Le Kospi recule de plus de 2 %, Nvidia suspend des envois vers la Chine. Journée plus mince côté jeu vidéo et sport.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les jumelles pandas quittent Everland pour la Chine",
+          "summary": "Rui Bao et Hui Bao, premières jumelles pandas nées en Corée, ont quitté Everland mardi. Les pandas nés hors de Chine y sont transférés avant leurs 4 ans. Leur mère Ai Bao et leur petite sœur Shu Bao restent.",
+          "importance": 1,
+          "tags": [
+            "everland",
+            "pandas"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970176",
+          "source_lang": "en",
+          "original_headline": "Twin pandas leave Everland for China",
+          "published_at": "2026-12-15T15:16:29+09:00"
+        },
+        {
+          "headline": "Changer d'employeur avec un visa E : l'accord de l'ancien patron reste requis",
+          "summary": "Les titulaires de visas E-1 à E-8, environ 200 000 fin octobre, ont généralement besoin d'une lettre de libération de leur employeur pour changer de poste. Une manifestation est prévue jeudi à Séoul.",
+          "importance": 2,
+          "tags": [
+            "visa",
+            "immigration"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970178",
+          "source_lang": "en",
+          "original_headline": "Why E-visa holders in Korea need permission to change jobs",
+          "published_at": "2026-12-15T15:16:46+09:00"
+        },
+        {
+          "headline": "Jin Air condamnée à 10,7 milliards de wons pour des sièges supprimés",
+          "summary": "La Fair Trade Commission sanctionne Jin Air, qui a réduit la capacité sur la ligne Cheongju-Jeju sous le seuil de 90 % de 2019 imposé lors de la fusion Korean Air-Asiana. La compagnie étudie un recours.",
+          "importance": 3,
+          "tags": [
+            "jin-air",
+            "aviation"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970446",
+          "source_lang": "en",
+          "original_headline": "Jin Air fined 10.7 bln won for violating seat supply requirement",
+          "published_at": "2026-12-15T19:26:58+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lee demande à Xi un rôle constructif de la Chine pour la paix",
+          "summary": "En marge du G20 de Miami, Lee Jae Myung et Xi Jinping se sont vus environ 16 minutes. Xi promet des efforts pour la stabilité régionale. Les deux pays veulent élargir leurs échanges l'an prochain.",
+          "importance": 1,
+          "tags": [
+            "g20",
+            "chine",
+            "diplomatie"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/politics/20261216/lee-renews-call-for-chinas-constructive-role-in-korean-peninsula-peace-on-g20-sidelines?utm_source=rss",
+          "source_lang": "en",
+          "original_headline": "Lee renews call for China's constructive role in Korean Peninsula peace on G20 sidelines",
+          "published_at": "2026-12-16T06:35:00+09:00"
+        },
+        {
+          "headline": "Pyongyang annonce un renforcement de sa posture nucléaire",
+          "summary": "Un haut responsable du Parti des travailleurs invoque les menaces des États-Unis, de la Corée du Sud et du Japon. Le sujet figurera à une réunion plénière de fin d'année, selon l'AFP.",
+          "importance": 2,
+          "tags": [
+            "coree-du-nord",
+            "nucleaire"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970457",
+          "source_lang": "en",
+          "original_headline": "North Korea says will bolster nuclear posture due to threats",
+          "published_at": "2026-12-15T20:30:54+09:00"
+        },
+        {
+          "headline": "Le Kospi perd plus de 2 %, inquiet pour l'IA et les taux américains",
+          "summary": "L'indice clôture à 5 010,04, en baisse de 2,36 %. Les étrangers ont vendu 2 800 milliards de wons net. Samsung Electronics cède 2,17 % et SK hynix 3,02 %.",
+          "importance": 3,
+          "tags": [
+            "kospi",
+            "bourse"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970267",
+          "source_lang": "en",
+          "original_headline": "Seoul shares fall over 2 pct. amid AI, rate woes",
+          "published_at": "2026-12-15T16:05:18+09:00"
+        },
+        {
+          "headline": "Séoul et New Delhi veulent installer des stations de navigation chez l'autre",
+          "summary": "Lors de la première réunion de leur groupe spatial, à Bengaluru, les deux pays ont évoqué des équipements de navigation par satellite réciproques et un accord visé en 2027. Séoul cherche l'aide indienne pour un atterrisseur lunaire en 2032.",
+          "importance": 4,
+          "tags": [
+            "espace",
+            "inde"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970453",
+          "source_lang": "en",
+          "original_headline": "South Korea and India to deepen space ties",
+          "published_at": "2026-12-15T20:04:39+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Nvidia suspendrait des envois de puces IA vers la Chine",
+          "summary": "Selon Reuters, cité par TechCrunch, quatre puces dont les L20 et RTX Pro 6000D sont suspendues. Nvidia aurait aussi annulé des expéditions de sa RTX Pro 5500, prévues par ByteDance, Alibaba et Tencent. Nvidia n'a pas commenté.",
+          "importance": 1,
+          "tags": [
+            "nvidia",
+            "chine",
+            "puces"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source_lang": "en",
+          "original_headline": "Nvidia reportedly pauses AI chip shipments to China",
+          "published_at": "2026-12-16T00:11:14+09:00"
+        },
+        {
+          "headline": "Samsung interdit les lunettes connectées dans ses usines de puces",
+          "summary": "Quatre jours après le lancement de ses propres lunettes IA, Samsung bannit toutes les lunettes connectées dans ses sites de semi-conducteurs, le temps d'établir des règles de sécurité. SK hynix et Hanwha Aerospace les interdisent aussi.",
+          "importance": 2,
+          "tags": [
+            "samsung",
+            "lunettes-connectees"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970207",
+          "source_lang": "en",
+          "original_headline": "Samsung restricts smart glasses at chip facilities days after launching its own",
+          "published_at": "2026-12-15T15:35:04+09:00"
+        },
+        {
+          "headline": "L'UE autorise l'aide à la conduite avancée de Tesla",
+          "summary": "Les 27 États membres ont voté en faveur du système, rebaptisé Tesla Assisted Driving en Europe. Tesla a accepté des limites de vitesse et une meilleure surveillance du conducteur. Le déploiement suivra la publication par la Commission.",
+          "importance": 3,
+          "tags": [
+            "tesla",
+            "ue",
+            "conduite-assistee"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+          "source_lang": "en",
+          "original_headline": "Tesla gets green light to sell its assisted-driving software across the EU",
+          "published_at": "2026-12-16T02:25:56+09:00"
+        },
+        {
+          "headline": "LG Innotek investira 3 000 milliards de wons dans les substrats de puces",
+          "summary": "Le groupe investira 3 000 milliards de wons (2,24 milliards de dollars) d'ici 2030 en Corée et au Vietnam, dont 2 300 milliards pour les substrats FC-BGA. Il vise l'IA et l'automobile.",
+          "importance": 4,
+          "tags": [
+            "lg-innotek",
+            "semi-conducteurs"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970425",
+          "source_lang": "en",
+          "original_headline": "LG Innotek to invest W3tr in chip substrates in AI push",
+          "published_at": "2026-12-15T18:05:54+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Un Nintendo Direct de 15 minutes sur Metroid Ravenous le 7 janvier",
+          "summary": "Le Direct, consacré uniquement à Metroid Ravenous, aura lieu le 7 janvier. Le metroidvania de MercurySteam sort le 28 janvier sur Switch 2, avec deux amiibo au lancement.",
+          "importance": 1,
+          "tags": [
+            "nintendo",
+            "switch-2"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month/",
+          "source_lang": "en",
+          "original_headline": "A new Nintendo Direct focused on Metroid Ravenous is coming early next month",
+          "published_at": "2026-12-15T22:53:49+09:00"
+        },
+        {
+          "headline": "s&box, héritier de Garry's Mod, devient gratuit sur Steam",
+          "summary": "Après un lancement raté en avril, Facepunch rend s&box gratuit. Son fondateur Garry Newman annonce un moteur jusqu'à dix fois plus rapide et des avis récents redevenus très positifs.",
+          "importance": 2,
+          "tags": [
+            "facepunch",
+            "steam"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+          "source_lang": "en",
+          "original_headline": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+          "published_at": "2026-12-16T04:07:27+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les LG Twins ont la plus forte masse salariale du KBO",
+          "summary": "Les Twins dépassent 13,72 milliards de wons, devant les Samsung Lions. Les dix clubs restent sous le plafond d'environ 14,4 milliards. Un plancher salarial de 6,06 milliards de wons arrive en 2027.",
+          "importance": 1,
+          "tags": [
+            "kbo",
+            "lg-twins"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10970445",
+          "source_lang": "en",
+          "original_headline": "Twins top KBO payroll in 2026",
+          "published_at": "2026-12-15T19:17:53+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Pop-up Prada Beauty « bureau de poste de fêtes » chez Lotte Department Store",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "롯데백화점 본점",
+      "area": "Myeongdong",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "summary": "Pop-up de fêtes de Prada Beauty sur le thème d'un bureau de poste : cartes postales à écrire, photomaton, coffrets de parfum en édition limitée et échantillons offerts.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/myeongdong/popups/prada-beauty-holiday-post-office-popup-myeongdong-2026",
+      "source_lang": "en",
+      "address": "서울 중구 남대문로 81"
+    },
+    {
+      "name": "Marché de Noël Oktoberfest au Parc culturel des réservoirs de pétrole",
+      "kind": "festival",
+      "theme": "food",
+      "venue": "문화비축기지",
+      "area": "Mapo",
+      "start_date": "2026-11-28",
+      "end_date": "2026-12-25",
+      "summary": "Stands de bière allemande, verres Rastal et produits en édition limitée devant le parc, le week-end et les 24 et 25 décembre, de 13 h à 19 h.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/oktoberfest-christmas-market-oil-tank-culture-park-2026",
+      "source_lang": "en",
+      "address": "서울 마포구 증산로 87"
+    },
+    {
+      "name": "Pop-up Many A Little chez KT&G Sangsangmadang Hongdae",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "KT&G 상상마당 디자인스퀘어",
+      "area": "Hongdae",
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-20",
+      "summary": "Boutique de produits dérivés Pokémon, Miffy, Sanrio et One Piece au rez-de-chaussée du Design Square, avec un test de préférences pour trouver ses personnages favoris.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/many-a-little-character-popup-sangsangmadang-hongdae-2026",
+      "source_lang": "en",
+      "address": "서울 마포구 어울마당로 65"
+    },
+    {
+      "name": "Café du 3e anniversaire de SANABI à ANIPLUS Hapjeong",
+      "kind": "popup",
+      "theme": "gaming",
+      "venue": "애니플러스 합정",
+      "area": "Hapjeong",
+      "start_date": "2026-11-05",
+      "end_date": "2026-12-20",
+      "summary": "Café en collaboration pour les trois ans du jeu SANABI : menu thématique, cartes postales, photocards et affiches aléatoires selon le montant dépensé.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/sanabi-third-anniversary-aniplus-hapjeong-2026",
+      "source_lang": "en",
+      "address": "서울 마포구 월드컵로3길 14"
+    },
+    {
+      "name": "Pop-up SIMMONS Beautyrest Black chez Shinsegae Gangnam",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "신세계백화점 강남점",
+      "area": "Gangnam",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-17",
+      "summary": "Présentation de la gamme de matelas Beautyrest Black et de nouveaux cadres de lit au 9e étage, avec tirages photo pour les visiteurs et promotions de fin d'année.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/gangnam/popups/simmons-beautyrest-black-popup-shinsegae-gangnam-2026",
+      "source_lang": "en",
+      "address": "서울 서초구 신반포로 176"
+    }
+  ]
+}
