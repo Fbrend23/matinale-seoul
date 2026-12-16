@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-17",
+  "title": "Korean Air absorbe Asiana, la cote de Lee passe sous 30 %",
+  "standfirst": "Asiana a effectué son dernier vol mercredi soir et Korean Air devient la compagnie intégrée. À Séoul, la popularité du président Lee tombe sous 30 % et Pyongyang tire de nouveaux missiles. Journée plus courte côté jeu vidéo et sport.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Asiana effectue son dernier vol, Korean Air devient compagnie intégrée",
+          "summary": "Le vol OZ1073 de Tokyo-Narita a atterri à Incheon à 22 h 30, dernier vol d'Asiana sous son nom. La compagnie quitte la Star Alliance jeudi pour SkyTeam. Les miles Asiana restent séparés dix ans.",
+          "importance": 1,
+          "tags": [
+            "korean-air",
+            "asiana",
+            "aviation"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10971566",
+          "source_lang": "en",
+          "published_at": "2026-12-16T15:38:35+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La cote de Lee Jae Myung passe sous 30 % pour la première fois",
+          "summary": "Deux sondages la donnent à 29,8 % et 29,4 %, avec près de 68 % de désapprobation. 75,5 % des sondés jugent inapte le ministre de l'Intérieur Han Jun-ho, nommé lundi.",
+          "importance": 1,
+          "tags": [
+            "sondage",
+            "presidence",
+            "politique"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10971857",
+          "source_lang": "en",
+          "published_at": "2026-12-16T19:35:19+09:00"
+        },
+        {
+          "headline": "Pyongyang tire des missiles balistiques à courte portée vers la mer Jaune",
+          "summary": "L'état-major sud-coréen a détecté les tirs vers 16 h 20 depuis la zone de Jongju. Ils auraient été de type KN-23. Ils surviennent avant le sommet Lee-Trump prévu en Floride vendredi, heure locale.",
+          "importance": 2,
+          "tags": [
+            "coree-du-nord",
+            "missiles",
+            "defense"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10971836",
+          "source_lang": "en",
+          "published_at": "2026-12-16T18:50:07+09:00"
+        },
+        {
+          "headline": "Un président de tribunal propose sa démission après la destitution du chef de la Cour suprême",
+          "summary": "Yoon Sang-do, président du tribunal de Séoul-Nord, a remis sa démission à la Cour suprême. Le 4 décembre, 46 présidents de tribunaux avaient condamné la procédure. La Cour constitutionnelle délibère jeudi en formation plénière.",
+          "importance": 3,
+          "tags": [
+            "justice",
+            "cour-supreme",
+            "destitution"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10971858",
+          "source_lang": "en",
+          "published_at": "2026-12-16T19:35:29+09:00"
+        },
+        {
+          "headline": "Le gouvernement dévoilera la seconde phase du transfert des institutions publiques",
+          "summary": "L'annonce est prévue mercredi prochain. Le plan vise environ 350 institutions de la capitale. Des banques publiques comme KDB et Eximbank sont citées. En octobre, 44 ministères et agences devaient aller à Sejong, puis 31.",
+          "importance": 4,
+          "tags": [
+            "sejong",
+            "administration",
+            "decentralisation"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10971875",
+          "source_lang": "en",
+          "published_at": "2026-12-16T20:22:49+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Google lance Titanium, son premier modèle dédié à la cybersécurité",
+          "summary": "Réservé à un cercle de partenaires, il couvre sept domaines. Cinq équipes de recherche l'ont utilisé pour trouver plus de 100 failles zero-day en 48 heures, selon Google. Un nouveau niveau, Fairwind Beacon, vise les acteurs publics.",
+          "importance": 1,
+          "tags": [
+            "google",
+            "cybersecurite",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "source_lang": "en",
+          "published_at": "2026-12-17T07:01:11+09:00"
+        },
+        {
+          "headline": "Des pirates nord-coréens ont volé un record de 7,4 milliards de dollars en cryptomonnaies",
+          "summary": "Selon TRM Labs, cela représente plus de 83 % des vols de crypto de 2026, contre 63 % en 2025. La hausse tient au vol de 6,36 milliards de dollars sur Binance, attribué à la Corée du Nord.",
+          "importance": 2,
+          "tags": [
+            "cryptomonnaies",
+            "coree-du-nord",
+            "piratage"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+          "source_lang": "en",
+          "published_at": "2026-12-17T01:03:47+09:00"
+        },
+        {
+          "headline": "Google laissera les écoles désactiver l'IA dans Search après un accord de 1 milliard de dollars",
+          "summary": "Les administrateurs d'écoles pourront choisir une version de Search sans AI Overviews ni AI Mode. Google règle ainsi les accusations de la FTC, un record sous la loi COPPA selon Reuters. Déploiement dans les mois à venir.",
+          "importance": 3,
+          "tags": [
+            "google",
+            "ftc",
+            "ecoles"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "source_lang": "en",
+          "published_at": "2026-12-17T02:39:53+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Nintendo durcirait les règles de l'eShop Switch contre les clones et les jeux bâclés",
+          "summary": "Selon des règles relayées par Simon Carless, elles s'appliquent dès le 6 janvier 2027. Sont visés la répétition d'assets, les imitations sans accord et les bugs majeurs. Les sanctions vont jusqu'au retrait du jeu.",
+          "importance": 1,
+          "tags": [
+            "nintendo",
+            "eshop",
+            "plateformes"
+          ],
+          "source_name": "Video Games Chronicle",
+          "source_url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
+          "source_lang": "en",
+          "published_at": "2026-12-16T22:23:28+09:00"
+        },
+        {
+          "headline": "Ridge Racer 2 sort pour la première fois sur consoles de salon",
+          "summary": "Le classique d'arcade de Namco de 1994 sort jeudi dans les séries Arcade Archives de Hamster, sur PS4 et Switch, puis PS5, Switch 2 et Xbox Series. La version Arcade Archives 2 ajoute un mode Time Attack.",
+          "importance": 2,
+          "tags": [
+            "namco",
+            "arcade",
+            "retro"
+          ],
+          "source_name": "Video Games Chronicle",
+          "source_url": "https://www.videogameschronicle.com/news/namcos-arcade-classic-ridge-racer-2-gets-its-first-ever-home-console-release-this-week/",
+          "source_lang": "en",
+          "published_at": "2026-12-16T19:51:28+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Robert Moreno arrive en Corée pour son mandat permanent de sélectionneur",
+          "summary": "L'Espagnol de 49 ans est arrivé à Incheon et loge à Seongnam. Une conférence de presse est prévue vendredi à Cheonan. Il prépare des amicaux en mars, après six matchs provisoires.",
+          "importance": 1,
+          "tags": [
+            "football",
+            "equipe-nationale",
+            "moreno"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10971874",
+          "source_lang": "en",
+          "published_at": "2026-12-16T20:22:24+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Pop-up de Noël ZO&FRIENDS chez LINE FRIENDS SQUARE Myeongdong",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 중구 명동길 43 LINE FRIENDS SQUARE 명동",
+      "area": "Myeongdong",
+      "start_date": "2026-11-23",
+      "end_date": "2027-02-23",
+      "summary": "Les personnages ZO&FRIENDS en costume de Père Noël, avec décors de fêtes, coins photo et produits saisonniers en édition limitée.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/myeongdong/popups/zo-and-friends-holiday-edition-line-friends-myeongdong-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Torriden Connect à Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 성동구 성수이로7가길 17 (성수동2가) 토리든 커넥트 성수",
+      "area": "Seongsu",
+      "start_date": "2026-07-15",
+      "end_date": "2026-12-31",
+      "summary": "Parcours autour de l'absorption des soins : cascade photo, jeu de balles, borne de diagnostic de la peau et coins photo Cortis.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/toriden-pop-up",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Ongredients : salon VIP Inner Glow à Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 성동구 성수동2가 275-21 LES601성수",
+      "area": "Seongsu",
+      "start_date": "2026-06-05",
+      "end_date": "2027-05-31",
+      "summary": "La marque de lotion Ongredients propose un parcours pas à pas de sa routine « inner glow » dans sa boutique éphémère de l'Achasan-ro.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/ongredients-pop-up-innerglow-vip-lounge",
+      "source_lang": "en"
+    }
+  ]
+}
