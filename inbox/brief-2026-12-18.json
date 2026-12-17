@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-18",
+  "title": "Sommet Lee-Trump en Floride, Samsung triple sa mise au Texas, GTA 6 bat les records américains",
+  "standfirst": "Le président Lee rencontre Donald Trump à Mar-a-Lago, avec les sous-marins nucléaires et le contrôle opérationnel en temps de guerre à l'ordre du jour. Samsung annonce jusqu'à 133 milliards de dollars au Texas. Côté jeu vidéo, GTA 6 porte un novembre record aux États-Unis.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Plus de 40 millions de clients étrangers chez CU en 2026",
+          "summary": "Plus de 40 millions de clients étrangers sont passés chez CU du 1er janvier au 15 décembre, selon BGF Retail. Leurs achats progressent de 50,3 % sur un an ; le Banana Milk de Binggrae arrive en tête.",
+          "importance": 1,
+          "tags": [
+            "commerce",
+            "touristes-etrangers",
+            "convenience-stores"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10972902",
+          "source_lang": "en",
+          "published_at": "2026-12-17T15:26:07+09:00"
+        },
+        {
+          "headline": "« Marie Antoinette Style » au Musée national de Corée jusqu'au 31 mars",
+          "summary": "Le Musée national de Corée présente, avec le Victoria and Albert Museum, plus de 190 pièces : bijoux, vêtements, porcelaines et créations contemporaines. L'entrée coûte 8 000 wons pour les adultes.",
+          "importance": 2,
+          "tags": [
+            "exposition",
+            "musee",
+            "mode"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10973280",
+          "source_lang": "en",
+          "published_at": "2026-12-17T21:25:19+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Sommet Lee-Trump à Mar-a-Lago : sous-marins nucléaires et contrôle en temps de guerre au programme",
+          "summary": "Le président Lee tient son quatrième sommet avec Donald Trump en Floride. Sont attendus les sous-marins nucléaires, le contrôle opérationnel en temps de guerre et la construction navale. Lee a nommé Lim Woong-soon aux Affaires étrangères.",
+          "analysis": "Le Financial Times affirme que Howard Lutnick a exigé 15 % de Samsung en 2025 ; Cheong Wa Dae et Lutnick démentent.",
+          "importance": 1,
+          "tags": [
+            "diplomatie",
+            "etats-unis",
+            "sommet",
+            "defense"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10972910",
+          "source_lang": "en",
+          "published_at": "2026-12-17T15:28:10+09:00"
+        },
+        {
+          "headline": "Woori Bank : des pirates ont contourné la double authentification avec l'IA",
+          "summary": "Le PDG Jung Jin-wan reconnaît un piratage assisté par l'IA : 14 175 fiches exposées, employés et candidats partenaires. Le système visé n'est pas le réseau bancaire principal. L'accès externe est coupé, les personnes concernées sont prévenues.",
+          "importance": 2,
+          "tags": [
+            "cybersecurite",
+            "banques",
+            "fuite-de-donnees"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10973264",
+          "source_lang": "en",
+          "published_at": "2026-12-17T19:58:15+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Samsung triple son investissement au Texas, jusqu'à 133 milliards de dollars",
+          "summary": "Samsung prévoit jusqu'à 133 milliards de dollars au Texas, dont environ 75 milliards pour trois usines à Taylor. TSMC confirme 22,6 milliards pour une usine 2 nm. Samsung ne dit ni quand ni pour quels clients.",
+          "importance": 1,
+          "tags": [
+            "semi-conducteurs",
+            "samsung",
+            "tsmc",
+            "investissement"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10972847",
+          "source_lang": "en",
+          "published_at": "2026-12-17T14:59:48+09:00"
+        },
+        {
+          "headline": "L'UE inflige 2 milliards de dollars à TikTok pour son design addictif",
+          "summary": "La Commission européenne frappe TikTok d'une amende de 1,91 milliard d'euros, la plus lourde sous le DSA. Elle exige des changements sur le défilement infini et la lecture automatique. TikTok conteste et fait appel.",
+          "importance": 2,
+          "tags": [
+            "tiktok",
+            "regulation",
+            "union-europeenne"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+          "source_lang": "en",
+          "published_at": "2026-12-18T00:14:50+09:00"
+        },
+        {
+          "headline": "Lutnick veut des puces qui se désactivent si elles arrivent en Chine",
+          "summary": "Devant le Sénat, le secrétaire au Commerce Howard Lutnick annonce une règle obligeant les fabricants à intégrer un dispositif logiciel. Une puce soumise à restriction qui arriverait en Chine serait rendue inutilisable. Il l'annonce « over the next month ».",
+          "importance": 3,
+          "tags": [
+            "nvidia",
+            "exportations",
+            "puces-ia",
+            "chine"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "source_lang": "en",
+          "published_at": "2026-12-18T04:55:41+09:00"
+        },
+        {
+          "headline": "Mistral publie deux modèles ouverts face aux Chinois",
+          "summary": "Mistral sort Nano et Flash 5, deux modèles à poids ouverts. Flash 5, 422 milliards de paramètres, se situe au niveau de DeepSeek V4.1 Flash. Nano tient sur un seul GPU H100.",
+          "importance": 4,
+          "tags": [
+            "mistral",
+            "modeles-ouverts",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source_lang": "en",
+          "published_at": "2026-12-18T03:29:37+09:00"
+        },
+        {
+          "headline": "L'agent IA de Kakao dépasse le million d'inscrits en deux jours",
+          "summary": "Dr.TalkTalk, développé dans le programme gouvernemental « AI for all », compte un million d'inscrits deux jours après son lancement. Le chiffre mesure les conditions acceptées, pas les utilisateurs actifs. SK Telecom et KT ont aussi lancé leur agent.",
+          "importance": 5,
+          "tags": [
+            "kakao",
+            "agents-ia",
+            "ia-souveraine"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10973059",
+          "source_lang": "en",
+          "published_at": "2026-12-17T16:39:53+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "GTA 6 porte les dépenses américaines à un novembre record de 7,14 milliards de dollars",
+          "summary": "Selon Circana, les dépenses en jeux vidéo aux États-Unis progressent de 31 % en novembre. GTA 6 signe le plus gros lancement américain en valeur. Le remake d'Ocarina of Time entre à la deuxième place.",
+          "importance": 1,
+          "tags": [
+            "gta-6",
+            "ventes",
+            "circana"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+          "source_lang": "en",
+          "published_at": "2026-12-17T15:08:00+09:00"
+        },
+        {
+          "headline": "GameMaker annonce des licenciements et change de modèle économique",
+          "summary": "GameMaker, édité par YoYoGames, annonce des licenciements et dit devoir changer de modèle économique et restructurer l'entreprise. Il avait déjà passé plus tôt cette année à un nouveau modèle de licence.",
+          "importance": 2,
+          "tags": [
+            "gamemaker",
+            "licenciements",
+            "moteurs-de-jeu"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+          "source_lang": "en",
+          "published_at": "2026-12-17T20:04:09+09:00"
+        },
+        {
+          "headline": "Paradox impose l'IA à ses employés",
+          "summary": "L'éditeur de jeux de stratégie Paradox demande à ses salariés de montrer où l'IA entre dans leur travail et d'expliquer où elle n'y entre pas. Il renforce sa position après une récente polémique.",
+          "importance": 3,
+          "tags": [
+            "paradox",
+            "ia",
+            "editeurs"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+          "source_lang": "en",
+          "published_at": "2026-12-18T06:04:26+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La ligue de basket Project B ouvre sa première saison à Séoul en janvier",
+          "summary": "La ligue féminine Project B tient son premier camp à Séoul du 6 au 12 janvier, avec 40 joueuses en quatre équipes, dont Azzi Fudd et Park Ji-hyun. Les matchs seront diffusés gratuitement sur YouTube.",
+          "importance": 1,
+          "tags": [
+            "basket",
+            "project-b",
+            "seoul"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10972952",
+          "source_lang": "en",
+          "published_at": "2026-12-17T15:52:56+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition et pop-up Harry Potter : Celebrate Hogwarts au Seouliteum",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "더서울라이티움",
+      "area": "Seongsu",
+      "start_date": "2026-12-17",
+      "end_date": "2027-06-20",
+      "summary": "Première exposition coréenne sous licence officielle, pour les 25 ans des films : douze zones interactives, dont le quai 9¾ et la Grande Salle, puis la plus grande boutique officielle de Séoul.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/harry-potter-celebrate-hogwarts-exhibition-seongsu-2026",
+      "source_lang": "en",
+      "address": "서울 성동구 서울숲2길 32-14 갤러리아포레 지하 2층 더서울라이티움"
+    },
+    {
+      "name": "Café Low Tide in Twilight × Popable à Yongsan",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "팝콘D스퀘어 팝퍼블 용산점",
+      "area": "Yongsan",
+      "start_date": "2026-12-04",
+      "end_date": "2027-01-03",
+      "summary": "Le webtoon adapté en animation s'associe à Popable : boissons et desserts à thème, goodies de Noël et de 2027. Attente sur place, réservé aux plus de 19 ans.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/itaewon/popups/low-tide-in-twilight-popable-collab-cafe-yongsan-2026",
+      "source_lang": "en",
+      "address": "서울 용산구 한강대로23길 55 아이파크몰 테마파크 6층 팝콘D스퀘어 팝퍼블 용산점"
+    },
+    {
+      "name": "Pop-up de cadeaux de fin d'année SMITH & LEATHER chez Shinsegae Gangnam",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "신세계백화점 강남점",
+      "area": "Gangnam",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-31",
+      "summary": "La maison coréenne de petite maroquinerie propose étuis à clés et porte-cartes personnalisables, et des coffrets cadeaux monogrammés, au sous-sol du grand magasin, à côté de CHICOR.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/gangnam/popups/smith-and-leather-popup-shinsegae-gangnam-2026",
+      "source_lang": "en",
+      "address": "서울 서초구 신반포로 176 신세계백화점 강남점 지하 1층"
+    }
+  ]
+}
