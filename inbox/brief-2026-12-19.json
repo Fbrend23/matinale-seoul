@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-19",
+  "title": "Après le sommet de Mar-a-Lago, Trump réclame plus de Séoul pour les troupes américaines",
+  "standfirst": "Trump a pressé la Corée du Sud de payer davantage pour la présence militaire américaine, face à un Lee qui promet 3,5 % du PIB à la défense. Au programme aussi : lumières de fin d'année au DDP, une suite pour 007 First Light, et des règles de réseau électrique qui freinent les centres de données.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le DDP allume ses lumières d'hiver jusqu'au 31 décembre, avec feu d'artifice à minuit",
+          "summary": "Cinq œuvres numériques sont projetées de 18 h à 22 h sur la façade de 222 mètres du Dongdaemun Design Plaza. Le 31 décembre, concerts de 22 h 30 à 1 h, puis feu d'artifice à minuit.",
+          "importance": 1,
+          "tags": ["ddp", "festival-lumieres", "nouvel-an"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10973970",
+          "source_lang": "en",
+          "published_at": "2026-12-18T12:29:34+09:00"
+        },
+        {
+          "headline": "Les cafés des proches d'idols deviennent des étapes touristiques",
+          "summary": "Des fans étrangers visitent les cafés tenus par la famille de stars de la K-pop, comme celui du père de Jimin à Busan ou de la sœur de RM à Seongsu. La vie privée des proches inquiète.",
+          "importance": 2,
+          "tags": ["k-pop", "cafes", "tourisme-fan"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10974404",
+          "source_lang": "en",
+          "published_at": "2026-12-18T19:32:23+09:00"
+        },
+        {
+          "headline": "« Hamilton » est à Busan, puis au Sejong Center de Séoul le 21 janvier",
+          "summary": "La tournée mondiale a débuté à Busan le 17 décembre et y reste jusqu'au 16 janvier. Elle passe ensuite au Sejong Center de Séoul du 21 janvier au 20 mars.",
+          "importance": 3,
+          "tags": ["comedie-musicale", "sejong-center", "busan"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10974090",
+          "source_lang": "en",
+          "published_at": "2026-12-18T14:26:13+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Trump presse Séoul de payer davantage pour la présence des troupes américaines",
+          "summary": "Au début du sommet de Mar-a-Lago, Trump a cité un déficit commercial de 90 milliards de dollars. Lee a réaffirmé vouloir porter la défense à 3,5 % du PIB. Séoul verse 1,52 billion de wons cette année.",
+          "importance": 1,
+          "tags": ["sommet-lee-trump", "defense", "troupes-americaines"],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-19T07:12:03+09:00"
+        },
+        {
+          "headline": "Le patron de Hybe, Bang Si-hyuk, sera entendu avant la fin de l'année",
+          "summary": "Selon KBS, le parquet doit entendre Bang Si-hyuk sur des soupçons de fraude lors de l'introduction en Bourse de 2020. Il veut boucler l'enquête avant le 30 décembre ; la décision de poursuivre viendrait en 2027.",
+          "importance": 2,
+          "tags": ["hybe", "justice", "bourse"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10974359",
+          "source_lang": "en",
+          "published_at": "2026-12-18T18:26:50+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "ChatGPT ajoute le dialogue vidéo en direct",
+          "summary": "OpenAI lance GPT-Live-1.2 : on peut montrer son environnement à ChatGPT par la caméra du téléphone ou partager son écran. Quinze voix s'ajoutent, dont le mandarin. Le modèle est aussi disponible par API.",
+          "importance": 1,
+          "tags": ["openai", "chatgpt", "video"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source_lang": "en",
+          "published_at": "2026-12-19T01:00:00+09:00"
+        },
+        {
+          "headline": "Les règles du réseau électrique freinent les centres de données en Corée",
+          "summary": "L'extension de 125 MW de Microsoft à Busan serait bloquée, sa demande rejetée puis redéposée sous les règles en vigueur depuis le 16 novembre. Les examens de Kepco, annoncés à cinq mois, dépassent souvent un an.",
+          "importance": 2,
+          "tags": ["centres-de-donnees", "kepco", "ia"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10974138",
+          "source_lang": "en",
+          "published_at": "2026-12-18T15:01:49+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "007 First Light aura une suite, toujours chez IO Interactive",
+          "summary": "IO Interactive et Amazon MGM Studios confirment le développement d'une suite. Sorti le 27 mai, le jeu a dépassé 5 millions d'exemplaires et reste le plus vendu du studio.",
+          "importance": 1,
+          "tags": ["007", "io-interactive", "suite"],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+          "source_lang": "en",
+          "published_at": "2026-12-18T23:20:15+09:00"
+        },
+        {
+          "headline": "Sony ne compte pas pousser la PS6 tant que la mémoire coûte cher",
+          "summary": "Le PDG Hiroki Totoki dit que Sony a sécurisé sa mémoire pour l'exercice suivant. Avec 100 millions de PS5 vendues, il ne force pas la transition. Un analyste prévoit des prix mémoire en hausse de 50 à 60 %.",
+          "importance": 2,
+          "tags": ["sony", "ps6", "memoire"],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+          "source_lang": "en",
+          "published_at": "2026-12-18T18:55:17+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Aucun article sportif vérifiable ce matin : les pages des agences qui couvrent le KBO et l'équipe nationale ont refusé la lecture.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Concert DAY6 « The Present » au KSPO Dome",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "KSPO돔",
+      "area": "Songpa",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "summary": "Trois soirs de concert de fin d'année du groupe de rock DAY6, avec ses plus grands succès en version live. Billetterie en prévente fan club puis vente générale.",
+      "source_name": "NOL World",
+      "source_url": "https://world.nol.com/en/content/festas/01a1d207-1d4c-7c98-9bdc-56fefdf89f9a",
+      "source_lang": "en"
+    },
+    {
+      "name": "Exposition Omniscient Reader's Viewpoint : Demon King of Salvation (reprise) à Hongdae",
+      "kind": "exposition",
+      "theme": "anime",
+      "venue": "서울 마포구 양화로 188 AK플라자 홍대 4층 SMG MUSEUM",
+      "area": "Hongdae",
+      "start_date": "2026-12-17",
+      "end_date": "2027-02-15",
+      "summary": "Après son grand prix aux World Webtoon Awards 2026, l'adaptation de ce webtoon revient à Séoul avec une exposition au 4e étage d'AK Plaza Hongdae.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/omniscient-reader-demon-king-encore-ak-hongdae-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up STARSHIP Season's Greetings 2027 à Lotte World Mall",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울 송파구 올림픽로 300 롯데월드몰 B1F 팝업스토어",
+      "area": "Songpa",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-28",
+      "summary": "Premier pop-up réunissant les artistes de STARSHIP, dont IVE, MONSTA X, CRAVITY et KiiiKiii, dans un même espace thématique pour les season's greetings 2027.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/starship-2027-seasons-greetings-popup-jamsil-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Outdoor Voices à Lotte World Mall",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 송파구 올림픽로 300 롯데월드몰 3층",
+      "area": "Songpa",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-31",
+      "summary": "La marque américaine de tenues sportives s'installe au 3e étage avec doudounes et polaires jusqu'à 30 % moins chers, une sphère bleue géante et un tirage au sort.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/outdoor-voices-popup-lotte-world-mall-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Boutique One Piece Mugiwara Store à Jamsil",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울 송파구 잠실동 40-1 잠실 롯데월드 지하 1층 (로티로리광장)",
+      "area": "Songpa",
+      "start_date": "2026-07-30",
+      "end_date": "2026-12-31",
+      "summary": "Boutique temporaire One Piece au sous-sol de Lotte World, avec produits dérivés de la série. La date de fin du 31 décembre vient d'un agrégateur, sans confirmation officielle.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/one-piece-mugiwara-store-jamsil-korea-2026",
+      "source_lang": "en"
+    }
+  ]
+}
