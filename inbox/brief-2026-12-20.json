@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-20",
+  "title": "Nominations sans l'aval des députés, hiver en Corée et Epic retire Palworld",
+  "standfirst": "Journée courte : peu de sources lisibles ce matin. Lee nomme le chef du renseignement sans rapport parlementaire, un incendie touche un hôtel de Daejeon, et Epic retire Palworld de sa boutique trois jours après son lancement.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Incendie dans un hôtel de Daejeon : une femme inconsciente, cinq blessés graves",
+          "original_headline": "1 unconscious, 5 seriously injured after hotel fire in Daejeon",
+          "summary": "Un incendie dans un hôtel de six étages à Daejeon a fait une femme inconsciente et cinq blessés graves samedi. La cause provisoire est un radiateur électrique au deuxième étage ; une inspection conjointe est prévue la semaine prochaine.",
+          "importance": 1,
+          "tags": ["incendie", "hotel", "daejeon"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10974712",
+          "source_lang": "en",
+          "published_at": "2026-12-19T14:13:25+09:00"
+        },
+        {
+          "headline": "Profiter de l'hiver coréen : glace à Hwacheon, luge à Everland",
+          "original_headline": "Embrace the cold: Ways to make the most of Korea's winter",
+          "summary": "Le KTX Séoul-Gangneung réduit le trajet à environ deux heures. Le festival de glace Sancheoneo de Hwacheon a lieu du 9 au 31 janvier, la luge Snow Buster d'Everland est gratuite avec le billet du parc.",
+          "importance": 2,
+          "tags": ["hiver", "gangwon", "festival"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10972751",
+          "source_lang": "en",
+          "published_at": "2026-12-19T16:00:00+09:00"
+        },
+        {
+          "headline": "Séoul fait la queue pour la roulade pavlova aux fraises",
+          "original_headline": "Seoul lines up for strawberry meringue roulades",
+          "summary": "À Garosu-gil, la boulangerie Saddler Haus voit la file se former dès 9 h 30 pour sa roulade pavlova aux fraises, vendue à partir de 13 h. Une part coûte de 7 000 à 14 000 wons.",
+          "importance": 3,
+          "tags": ["gastronomie", "gangnam"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10972745",
+          "source_lang": "en",
+          "published_at": "2026-12-19T16:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lee nomme la cheffe du renseignement et le ministre de l'Unification sans rapport parlementaire",
+          "original_headline": "Lee appoints new spy chief, unification minister",
+          "summary": "Lee nomme Kang Kum-sil à la tête du renseignement et Hong Ihk-pyo à l'Unification sans rapport parlementaire, l'opposition ayant boycotté les auditions. Six responsables de rang ministériel ont désormais été nommés sans l'aval des députés.",
+          "importance": 1,
+          "tags": ["nominations", "nis", "assemblee-nationale"],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10974653",
+          "source_lang": "en",
+          "published_at": "2026-12-19T11:12:51+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Un contrôleur aérien alerte le Congrès sur l'IA de la FAA",
+          "original_headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "summary": "Un contrôleur aérien de la FAA a transmis au Congrès une alerte : l'outil d'IA SMART, intégré trop vite, laisse ses collègues « confus et frustrés ». Ses avocats admettent un bénéfice possible mais parlent de risque accru.",
+          "importance": 1,
+          "tags": ["ia", "aviation", "faa"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "source_lang": "en",
+          "published_at": "2026-12-20T05:43:28+09:00"
+        },
+        {
+          "headline": "AdvancedMD, logiciel de santé de 65 000 praticiens, hors ligne pour raison de sécurité",
+          "original_headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "summary": "Le logiciel de dossiers médicaux AdvancedMD, utilisé par environ 65 000 praticiens américains, est hors ligne depuis le 17 décembre pour un « souci de sécurité technique ». Le retour, annoncé pour vendredi, a été repoussé.",
+          "importance": 2,
+          "tags": ["cybersecurite", "sante"],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "source_lang": "en",
+          "published_at": "2026-12-19T02:04:15+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Epic retire Palworld de sa boutique trois jours après le lancement",
+          "original_headline": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+          "summary": "Epic a retiré Palworld de sa boutique trois jours après son lancement et annulé un crossover prévu avec Fortnite. Epic reconnaît « We messed something up » sans préciser si le problème est technique ou administratif.",
+          "importance": 1,
+          "tags": ["epic-games", "palworld", "plateformes"],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+          "source_lang": "en",
+          "published_at": "2026-12-19T03:10:17+09:00"
+        },
+        {
+          "headline": "Steam refuse les événements tiers en remplacement du Next Fest annulé",
+          "original_headline": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+          "summary": "Steam n'autorisera pas d'événements tiers pour remplacer le Next Fest de février, annulé : les mêmes délais de revue des builds seraient en cause. Les règles des événements tiers sont par ailleurs assouplies pour les organisateurs.",
+          "importance": 2,
+          "tags": ["steam", "next-fest"],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+          "source_lang": "en",
+          "published_at": "2026-12-19T07:18:01+09:00"
+        },
+        {
+          "headline": "Raft recevra sa première extension, The Deep, début 2027",
+          "original_headline": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+          "summary": "Quatre ans après sa sortie d'accès anticipé, Raft recevra sa première extension, The Deep, début 2027, annonce Redbeet Interactive.",
+          "importance": 3,
+          "tags": ["raft", "extension"],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+          "source_lang": "en",
+          "published_at": "2026-12-19T21:16:41+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Aucune source sportive lisible ce matin : les pages de rubrique et les articles ont refusé la lecture, rien de vérifiable à publier.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition ALIEN STAGE à l'AK Plaza Hongdae",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "서울 마포구 양화로 188 (동교동, 애경타워) AK플라자 홍대점 3층 스페이스 갤러리아",
+      "area": "Hongdae",
+      "start_date": "2026-12-18",
+      "end_date": "2027-02-15",
+      "summary": "Exposition consacrée à l'univers de la série ALIEN STAGE, avec vente de produits dérivés, au troisième étage de l'AK Plaza Hongdae. Ouvert 11 h-22 h en semaine, dès 10 h 30 le week-end.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/alien-stage-exhibition-surface-and-reverse-hongdae",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up « Holiday Wishes » d'objet by kundal à Seongsu",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 성동구 뚝섬로13길 33 원밀리언 댄스스튜디오 1층",
+      "area": "Seongsu",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "summary": "La marque coréenne de parfums et soins objet by kundal présente son diffuseur Clover en édition de fêtes, parfum créé avec la chorégraphe Lia Kim, et un arbre à vœux. Entrée libre.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/seongsu/popups/objet-by-kundal-holiday-wishes-popup-seongsu-2026",
+      "source_lang": "en"
+    }
+  ]
+}
