@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-21",
+  "title": "Procès de la présidente de la Cour suprême, déménagement de la Banque de Corée en débat",
+  "standfirst": "Journée dominée par la politique : l'Assemblée a désigné ses avocats pour le procès en destitution du président de la Cour suprême, et le projet de déménagement de la Banque de Corée inquiète à l'étranger. Côté tech, le Sénat américain vote des contrôles sur les puces. Tourisme, gaming et sport sont courts faute de sources lisibles ce matin.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Des alpinistes déguisés en Père Noël escaladent les falaises de Séoul",
+          "original_headline": "Ho ho hold on tight — Santa swaps sleigh for climbing ropes",
+          "summary": "Le 19 décembre, des membres d'un club de montagne ont grimpé une paroi d'Ansan, à Séoul. Le 20, d'autres ont posé au sommet du Jokduribong, sur le Bukhansan. Une tradition qui promeut la sécurité en montagne.",
+          "importance": 1,
+          "tags": [
+            "randonnee",
+            "bukhansan",
+            "noel"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10975097",
+          "source_lang": "en",
+          "published_at": "2026-12-20T14:29:25+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le projet de déménagement de la Banque de Corée inquiète à l'étranger",
+          "original_headline": "BOK relocation plan draws international concern",
+          "summary": "La Banque des règlements internationaux et des économistes, dont Kenneth Rogoff, craignent pour l'indépendance de la banque centrale si elle quitte Séoul. Le syndicat a manifesté. Le président Lee répond qu'elle peut être indépendante où qu'elle siège.",
+          "analysis": "Rogoff avertit que l'affaire pourrait faire monter la prime de risque sur les obligations coréennes.",
+          "importance": 1,
+          "tags": [
+            "banque-de-coree",
+            "sejong",
+            "economie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10975134",
+          "source_lang": "en",
+          "published_at": "2026-12-20T15:35:43+09:00"
+        },
+        {
+          "headline": "L'Assemblée dévoile ses neuf avocats pour le procès du président de la Cour suprême",
+          "original_headline": "Nat'l Assembly unveils legal team for chief justice's impeachment trial",
+          "summary": "Han Dong-soo, ancien responsable de l'inspection au parquet suprême, dirigera l'équipe. La Cour constitutionnelle a jusqu'au 8 juin pour statuer, délai non contraignant. Jo Hee-de part à la retraite trois jours plus tôt.",
+          "importance": 2,
+          "tags": [
+            "destitution",
+            "cour-supreme",
+            "assemblee-nationale"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10975150",
+          "source_lang": "en",
+          "published_at": "2026-12-20T16:18:20+09:00"
+        },
+        {
+          "headline": "Hyundai et Kia reculent face aux constructeurs chinois, même là où ils produisent",
+          "original_headline": "Hyundai, Kia feel China's squeeze abroad",
+          "summary": "Au Brésil, BYD a vendu 216 732 véhicules de janvier à novembre contre 174 977 pour Hyundai. En Tchéquie, Hyundai recule de 24,5 %. Ses usines étrangères tournent à 80,7 % de leur capacité sur neuf mois.",
+          "importance": 3,
+          "tags": [
+            "hyundai",
+            "kia",
+            "byd",
+            "automobile"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10975104",
+          "source_lang": "en",
+          "published_at": "2026-12-20T14:38:34+09:00"
+        },
+        {
+          "headline": "Tencent transfère sa participation dans YG à sa filiale musicale",
+          "original_headline": "Tencent shifts YG stake to music arm, fueling Korea's hopes for China push",
+          "summary": "Tencent Mobility a cédé sa part de 4,3 % dans YG Entertainment le 11 décembre, 39,38 milliards de wons, à Tencent Music Entertainment Hong Kong. La participation globale du groupe ne change pas.",
+          "importance": 4,
+          "tags": [
+            "yg-entertainment",
+            "tencent",
+            "k-pop"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10975103",
+          "source_lang": "en",
+          "published_at": "2026-12-20T14:35:34+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le Sénat américain adopte de nouveaux contrôles à l'exportation de puces",
+          "original_headline": "US Senate passes new chip export controls",
+          "summary": "Adopté à l'unanimité selon CNBC, le texte vise à bloquer les puces d'IA les plus puissantes et les équipements de fabrication vers la Chine ou l'Iran, avec suivi de leur localisation. La Chambre pourrait l'examiner lundi.",
+          "importance": 1,
+          "tags": [
+            "puces",
+            "export",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "source_lang": "en",
+          "published_at": "2026-12-21T06:05:06+09:00"
+        },
+        {
+          "headline": "LG Innotek présentera au CES 2027 des caméras et une main pour robots humanoïdes",
+          "original_headline": "LG Innotek gives robots eyes and hands at CES 2027",
+          "summary": "Une quarantaine de produits seront exposés à Las Vegas du 6 au 9 janvier : module caméra de 3 mégapixels pour robots, main robotique à détection tactile, et un véhicule de démonstration avec Applied Intuition.",
+          "importance": 2,
+          "tags": [
+            "lg-innotek",
+            "ces",
+            "robots"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10975107",
+          "source_lang": "en",
+          "published_at": "2026-12-20T14:44:25+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": "Aucun article de jeu vidéo n'a pu être lu en entier ce matin : les pages des rédactions renvoient une erreur ou un texte tronqué, rien n'est publié sans vérification.",
+      "items": []
+    },
+    {
+      "key": "sport",
+      "empty_note": "Rien de vérifiable ce matin côté sport : les pages Yonhap, Dong-A et BBC ne se sont pas ouvertes.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition Digimon Adventure : Destiny Together à Hongdae",
+      "kind": "exposition",
+      "theme": "anime",
+      "venue": "스테이지비밀",
+      "area": "Hongdae",
+      "start_date": "2026-12-11",
+      "end_date": "2027-03-14",
+      "summary": "Exposition sous licence Toei Animation sur les neuf séries Digimon : sept sculptures 3D inédites, figurines grandeur nature, stamp rally et boutique de produits exclusifs à la Corée. Ouvert de 11 h à 20 h, payant.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/digimon-adventure-destiny-together-exhibition-hongdae-2026",
+      "source_lang": "en",
+      "address": "서울 마포구 동교로 161 스테이지비밀 2층"
+    }
+  ]
+}
