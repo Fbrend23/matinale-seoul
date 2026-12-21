@@ -124,8 +124,8 @@ adresses, puis déposer le fichier. Seul le troisième les réunit.
   **Le quota**, à lire dans le journal : le lanceur relève `agy /usage` avant
   la première session Gemini et après la dernière, deux lignes
   `quota Gemini : semaine N % (reset …), 5 h N % (reset …)`, et la
-  différence est ce que la matinée a coûté. Le quota est commun aux Flash
-  et aux Pro, et se consomme en proportion du coût des tokens : le 18
+  différence est ce que la matinée a coûté. Le quota est commun à tous les
+  modèles Gemini, et se consomme en proportion du coût des tokens : le 18
   septembre 2026, deux relectures d'un bloc (2,4 M tokens chacune) plus
   sept recherches ont vidé la fenêtre de 5 heures, ce qui a fait naître la
   relecture par lots. Le jour où il manque, réduire l'actualité aux

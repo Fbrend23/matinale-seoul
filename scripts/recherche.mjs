@@ -39,13 +39,13 @@ const COMMANDE = process.env.MATINALE_GEMINI ?? 'agy';
 // Le modèle est FIXÉ ET JOURNALISÉ, pour la raison que bin/brief-du-jour.sh
 // donne pour Claude : deux matins sur deux modèles différents sans que rien
 // ne le dise, c'est une baisse de qualité impossible à rattacher à sa cause.
-// Un Flash, parce que la recherche est bornée par le temps, pas par la
-// finesse ; « medium » et non « high » depuis le 21 septembre 2026 : le
+// Helium depuis le 21 décembre 2026 : `agy` a retiré Gemini 3.8 Flash, et
+// les sessions du matin échouaient depuis la parution du 2. « medium » et non « high » depuis le 21 septembre 2026 : le
 // quota hebdomadaire de l'abonnement, commun à tous les modèles, se vidait
 // sur neuf sessions par matin, et le raisonnement se paie à chaque tour
 // d'une session qui en fait des dizaines. Chercher n'est pas juger : les
 // gardes du dépôt trient derrière. `agy models` liste ce qui existe.
-const MODELE = process.env.MATINALE_GEMINI_MODELE ?? 'gemini-3.8-flash-medium';
+const MODELE = process.env.MATINALE_GEMINI_MODELE ?? 'gemini-helium-medium';
 // Douze minutes : les quatre pages qui listent plus neuf recherches en coréen
 // prennent six à dix minutes, et `agy` s'arrête lui-même à cinq par défaut,
 // en rendant un tour à moitié fait, illisible. Le délai est donc passé au
