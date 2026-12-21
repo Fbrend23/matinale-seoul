@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-22",
+  "title": "Le procès de Jo Hee-dae s'organise, Incheon vise la deuxième place mondiale et la mémoire dope les investissements",
+  "standfirst": "Le chef de la Cour suprême conteste sa destitution devant la Cour constitutionnelle, la Bourse de Séoul rebondit de près de 3 % et la télémédecine devient permanente jeudi. Côté tech, Samsung et SK hynix accélèrent leurs dépenses en puces ; côté jeu vidéo, Sony gagne un procès sur les droits de douane.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "L'aéroport d'Incheon attendu à la deuxième place mondiale du trafic international",
+          "summary": "Incheon devrait accueillir un record de 78,56 millions de passagers internationaux en 2026 (+6,8 % sur un an) et se classer deuxième mondial derrière Heathrow pour ses 25 ans. L'exploitant prévoit 82,99 millions de passagers en 2027.",
+          "importance": 1,
+          "tags": [
+            "aeroport",
+            "incheon",
+            "trafic-aerien"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10976176",
+          "source_lang": "en",
+          "original_headline": "Incheon Airport poised for No. 2 in international passenger traffic",
+          "published_at": "2026-12-21T15:23:15+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Jo Hee-dae demande à la Cour constitutionnelle de rejeter sa destitution",
+          "summary": "Le président de la Cour suprême a déposé lundi une défense de 130 pages. Il juge la procédure abusive, conteste les six motifs du Parti démocrate et réclame la levée de sa suspension. Les listes de preuves sont attendues mardi.",
+          "importance": 1,
+          "tags": [
+            "cour-supreme",
+            "destitution",
+            "cour-constitutionnelle"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10976190",
+          "source_lang": "en",
+          "original_headline": "Jo fights impeachment, demands return to office",
+          "published_at": "2026-12-21T15:33:05+09:00"
+        },
+        {
+          "headline": "La télémédecine devient permanente jeudi, étrangers résidents compris",
+          "summary": "Après le projet pilote de 2023, la télémédecine est ouverte à tous les résidents légaux. Un nouveau patient reste limité à sa ville ou province et généralement à sept jours de prescription. Les traitements contre l'obésité en sont exclus.",
+          "analysis": "Pour un étranger résidant légalement en Corée, la mesure ouvre aussi le suivi sans limite géographique auprès d'un établissement déjà visité en personne pour la même pathologie dans les six derniers mois. L'assurance maladie nationale couvre jusqu'à deux téléconsultations mensuelles par établissement.",
+          "importance": 2,
+          "tags": [
+            "telemedecine",
+            "sante",
+            "residents-etrangers"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10976179",
+          "source_lang": "en",
+          "original_headline": "Korea makes telemedicine permanent, but with limits",
+          "published_at": "2026-12-21T15:24:41+09:00"
+        },
+        {
+          "headline": "Le Kospi gagne près de 3 %, porté par les puces",
+          "summary": "L'indice a pris 2,72 % à 5 290,34 points, sa meilleure clôture depuis le 10 décembre. Samsung Electronics gagne 4,21 %. Du 1er au 20 décembre, les exportations de puces bondissent de 237,3 % sur un an.",
+          "importance": 3,
+          "tags": [
+            "kospi",
+            "bourse",
+            "semi-conducteurs"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10976238",
+          "source_lang": "en",
+          "original_headline": "Seoul shares end nearly 3% higher on eased AI woes",
+          "published_at": "2026-12-21T15:56:42+09:00"
+        },
+        {
+          "headline": "Lee nomme officiellement le général Kim Gyu-ha à la tête de l'état-major interarmées",
+          "summary": "Le président a officialisé lundi la nomination de Kim Gyu-ha, trois semaines après sa désignation, selon son bureau. Le Parti démocrate a fait adopter le rapport d'audition en séance plénière, boycottée par l'opposition (PPP).",
+          "importance": 4,
+          "tags": [
+            "armee",
+            "etat-major",
+            "nominations"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261222/president-lee-officially-appoints-new-jcs-chief?utm_source=rss",
+          "source_lang": "en",
+          "original_headline": "President Lee officially appoints new JCS chief",
+          "published_at": "2026-12-22T01:10:03+09:00"
+        },
+        {
+          "headline": "Le Canada associe HD Hyundai à ses destroyers de classe River",
+          "summary": "Selon le ministère canadien de la Défense, Irving Shipbuilding a fait entrer HD Hyundai Heavy Industries dans le projet de quinze navires. Le rôle exact et l'existence d'un contrat distinct ne sont pas précisés.",
+          "importance": 5,
+          "tags": [
+            "construction-navale",
+            "exportations",
+            "defense"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10976253",
+          "source_lang": "en",
+          "original_headline": "Canada enlists HD Hyundai to speed up warship construction",
+          "published_at": "2026-12-21T16:05:28+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Samsung et SK hynix visent 60 % de dépenses en plus dans les puces",
+          "summary": "En 2026, ils devraient investir plus de 120 000 milliards de wons (environ 90 milliards de dollars), sur fond de pénurie de mémoire. Omdia prévoit désormais 40,9 % de hausse du prix moyen de la DRAM en 2027.",
+          "importance": 1,
+          "tags": [
+            "samsung",
+            "sk-hynix",
+            "memoire",
+            "investissement"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10976134",
+          "source_lang": "en",
+          "original_headline": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch",
+          "published_at": "2026-12-21T15:00:36+09:00"
+        },
+        {
+          "headline": "Anthropic lance Sonnet et Opus 5.6, avec un outil de modèles 3D",
+          "summary": "Trois mois après la version 5.5, les modèles progressent en code et en droit, avec des garde-fous renforcés. Un artefact « 3D Build » génère un modèle 3D exportable vers un logiciel de CAO. Les prix ne changent pas.",
+          "importance": 2,
+          "tags": [
+            "anthropic",
+            "modeles-ia",
+            "3d"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source_lang": "en",
+          "original_headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "published_at": "2026-12-22T04:30:00+09:00"
+        },
+        {
+          "headline": "OpenAI assouplit ses modèles pour les professionnels de la cybersécurité",
+          "summary": "OpenAI publie GPT-6.2 Cyber pour des défenseurs vérifiés du programme Daybreak Red et relâche certains garde-fous. Elle affirme que le modèle devance ses concurrents sur ExploitBench Plus. Le prix n'est pas communiqué.",
+          "importance": 3,
+          "tags": [
+            "openai",
+            "cybersecurite",
+            "modeles-ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source_lang": "en",
+          "original_headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "published_at": "2026-12-22T06:35:40+09:00"
+        },
+        {
+          "headline": "Le patron de Microsoft accuse les labos d'IA de profiter de la crise de cybersécurité",
+          "summary": "Dans un essai publié dimanche, Satya Nadella reproche aux laboratoires d'IA de créer la crise puis d'en tirer profit. Il réclame plus de défense dès la conception et une facturation proche du coût de calcul pour les défenseurs.",
+          "importance": 4,
+          "tags": [
+            "microsoft",
+            "cybersecurite",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "source_lang": "en",
+          "original_headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+          "published_at": "2026-12-22T06:55:48+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Sony n'a pas à rembourser les joueurs après les remboursements de droits de douane",
+          "summary": "Le juge Charles Breyer a rejeté la plainte de trois consommateurs : le contrat de vente ne prévoyait aucun remboursement. Sony attendait environ 80 milliards de yens de l'État américain. La procédure visant Microsoft part en arbitrage.",
+          "importance": 1,
+          "tags": [
+            "sony",
+            "playstation",
+            "justice",
+            "droits-de-douane"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+          "source_lang": "en",
+          "original_headline": "Sony doesn't have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
+          "published_at": "2026-12-21T19:34:52+09:00"
+        },
+        {
+          "headline": "Le créateur de Gears of War : presque tous les développeurs utilisent l'IA",
+          "summary": "Cliff Bleszinski estime que la grande majorité des développeurs qu'il connaît utilisent l'IA sans l'admettre, par crainte du stigmate. Il espère que l'expression « assisté par IA » s'imposera, mais n'y recourrait pas lui-même.",
+          "importance": 2,
+          "tags": [
+            "ia-generative",
+            "developpement",
+            "industrie"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+          "source_lang": "en",
+          "original_headline": "Cliff Bleszinski says the vast majority of devs he knows use AI but it’s ‘a scarlet letter’ so nobody admits it",
+          "published_at": "2026-12-21T20:26:23+09:00"
+        },
+        {
+          "headline": "NetEase arrête Destiny: Rising malgré un bon départ",
+          "summary": "Le jeu mobile Destiny: Rising, nommé aux Game Awards 2025, fermera le 21 février 2027 à 23 h (UTC-8), selon un message en jeu. Recharges et nouvelles inscriptions sont désactivées depuis le 20 décembre, malgré un démarrage solide.",
+          "importance": 3,
+          "tags": [
+            "netease",
+            "destiny",
+            "jeu-mobile"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+          "source_lang": "en",
+          "original_headline": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+          "published_at": "2026-12-22T03:59:40+09:00"
+        },
+        {
+          "headline": "Kim Swift, conceptrice de Portal, fonde Larkspur Interactive",
+          "summary": "Licenciée par Xbox en 2024, la conceptrice de Portal a fondé un nouveau studio, Larkspur Interactive. Son premier jeu doit être annoncé l'an prochain.",
+          "importance": 4,
+          "tags": [
+            "studios",
+            "portal",
+            "kim-swift"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+          "source_lang": "en",
+          "original_headline": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+          "published_at": "2026-12-22T02:49:40+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Hong Hyun-ji, première Coréenne à remporter le Golfzon China Open",
+          "summary": "Hong Hyun-ji a gagné à Chengdu ce tournoi de golf sur simulateur, avec un dernier tour de 70 et un total de moins six. Elle devance Lee Jin-kyung de deux coups et empoche environ 700 000 dollars.",
+          "importance": 1,
+          "tags": [
+            "golf",
+            "golfzon",
+            "hong-hyun-ji"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10976139",
+          "source_lang": "en",
+          "original_headline": "Hong Hyun-ji becomes first Korean champion at Golfzon China Open",
+          "published_at": "2026-12-21T15:01:19+09:00"
+        },
+        {
+          "headline": "Sept agents libres de la KBO restent sans contrat",
+          "summary": "Sur vingt-deux agents libres de la KBO, quinze ont signé et sept cherchent encore un club. Les Bears ont notamment recruté le receveur Park Dong-won.",
+          "importance": 2,
+          "tags": [
+            "kbo",
+            "agents-libres",
+            "baseball"
+          ],
+          "source_name": "Yonhap",
+          "source_url": "https://en.yna.co.kr/view/AEN20261221001952315",
+          "source_lang": "en",
+          "original_headline": "(2nd LD) 7 free agents remain unsigned in KBO as Christmas nears",
+          "published_at": "2026-12-21T17:18:19+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Village de sapins Pokémon à Cheonggyecheon",
+      "kind": "festival",
+      "theme": "pokemon",
+      "venue": "청계천",
+      "area": "Jung-gu",
+      "start_date": "2026-12-11",
+      "end_date": "2027-01-31",
+      "summary": "Espace Pokémon intégré au Festival des lanternes de Séoul, près de Jangtong-gyo : sapin de 15 m, village en diorama avec environ 300 Pokémon et tirage au sort photo sur les réseaux sociaux.",
+      "source_name": "ZDNet Korea",
+      "source_url": "https://zdnet.co.kr/view/?no=20261201144952",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Exposition photo LCK « Leave Your Mark »",
+      "kind": "exposition",
+      "theme": "gaming",
+      "venue": "치지직 롤파크",
+      "area": "Jongno",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-25",
+      "summary": "Exposition photo de la ligue LCK sur la saison 2026, à la LoL Park du Grand Seoul. Ouverte de 11 h à 20 h, fermée le 12 décembre.",
+      "source_name": "Inven",
+      "source_url": "https://www.inven.co.kr/webzine/news/?news=323914",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Seoul Illustration Fair V.22",
+      "kind": "salon",
+      "theme": "culture",
+      "venue": "코엑스 C홀",
+      "area": "Gangnam",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-27",
+      "summary": "Salon d'illustration au COEX, hall C, avec environ 1 000 stands et 950 artistes. Ouvert de 10 h à 18 h. Billet : 15 000 wons adulte, 9 000 wons adolescent.",
+      "source_name": "COEX",
+      "source_url": "https://www.coex.co.kr/exhibitions/%EC%84%9C%EC%9A%B8%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4v-22/",
+      "source_lang": "ko",
+      "address": "서울특별시 강남구 영동대로 513"
+    },
+    {
+      "name": "SEOULCon 2026",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "동대문디자인플라자",
+      "area": "Jung-gu",
+      "start_date": "2026-12-29",
+      "end_date": "2027-01-01",
+      "summary": "Convention de créateurs au DDP, organisée par la Seoul Business Agency : duel de danse de rue Street Force Seoul, salon de jouets d'art et produits dérivés, finale de nouveaux groupes et concert du compte à rebours.",
+      "source_name": "Herald Corp",
+      "source_url": "https://biz.heraldcorp.com/article/10940238",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Concert Stray Kids : RUN IT SEOUL SPECIAL",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "고척스카이돔",
+      "area": "Guro",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-02",
+      "summary": "Deux concerts spéciaux du Nouvel An de Stray Kids au Gocheok Sky Dome. Sur billet.",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261220/k-pop-acts-fill-seouls-biggest-venues-to-open-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert MAMAMOO : 4WARD World Tour Finale",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "티켓링크 라이브 아레나",
+      "area": "Songpa",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "summary": "Étape finale de la tournée mondiale 4WARD de MAMAMOO au parc olympique de Séoul, à la Ticketlink Live Arena. Sur billet.",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261220/k-pop-acts-fill-seouls-biggest-venues-to-open-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert NCT WISH : INTO THE WISH",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "고척스카이돔",
+      "area": "Guro",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-16",
+      "summary": "Premiers concerts de NCT WISH au Gocheok Sky Dome, avec la tournée INTO THE WISH : Face Our WISH. Trois dates sur billet.",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261220/k-pop-acts-fill-seouls-biggest-venues-to-open-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert Taeyong : TY TRACK II - PA:JANG",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "티켓링크 라이브 아레나",
+      "area": "Songpa",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "summary": "Deux concerts de Taeyong, de NCT, au parc olympique pour la tournée solo en Asie. Billetterie Ticketlink : vente générale le 23 décembre.",
+      "source_name": "Soompi",
+      "source_url": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Duolingo DuoMart à Lotte World Mall",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 송파구 올림픽로 300 롯데월드몰",
+      "area": "Songpa",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-30",
+      "summary": "La mascotte Duo, la chouette verte de Duolingo, installe sa supérette DuoMart à Lotte World Mall, après Tokyo et Osaka. Décors et produits dérivés en édition limitée, propres à Séoul.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/duolingo-duomart-popup-lotte-world-mall-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up « CITY LIFE » du KT&G Sangsangmadang Design Challenge à Hongdae",
+      "kind": "popup",
+      "theme": "culture",
+      "venue": "서울 마포구 어울마당로 65 상상마당 홍대 디자인스퀘어 2층",
+      "area": "Hongdae",
+      "start_date": "2026-12-15",
+      "end_date": "2027-01-24",
+      "summary": "Pop-up lauréat du Design Challenge 2026 au premier étage (2층) du KT&G Sangsangmadang Hongdae : objets et illustrations du quotidien signés Sugar Bubble × Little Tempo Design.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/ktg-sangsangmadang-design-challenge-popup-hongdae-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up bureau de poste Ganadi au Hyundai Seoul",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 영등포구 여의대로 108 더현대 서울 지하 1층",
+      "area": "Yeouido",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-31",
+      "summary": "Ganadi devient facteur dans un pop-up à thème de bureau de poste, au sous-sol du Hyundai Seoul. Produits dérivés du personnage ; réservations prévues à l'avance et sur place.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/yeouido/popups/ganadi-post-office-hyundai-seoul-popup-2026",
+      "source_lang": "en"
+    }
+  ]
+}
