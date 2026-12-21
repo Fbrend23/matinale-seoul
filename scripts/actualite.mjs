@@ -38,7 +38,7 @@ const COMMANDE = process.env.MATINALE_GEMINI ?? 'agy';
 // Le même modèle que la recherche, fixé et journalisé pour la même raison :
 // une piste de moins un matin doit pouvoir se rattacher à sa cause. Et le
 // même effort « medium », pour la même raison de quota (recherche.mjs).
-const MODELE = process.env.MATINALE_GEMINI_MODELE ?? 'gemini-3.8-flash-medium';
+const MODELE = process.env.MATINALE_GEMINI_MODELE ?? 'gemini-helium-medium';
 // Douze minutes par volet, comme la recherche : une vingtaine d'appels, et
 // `agy` s'arrête à cinq par défaut en rendant un tour à moitié fait. À dix,
 // le 18 septembre 2026, les cinq volets ont été coupés au milieu de leur

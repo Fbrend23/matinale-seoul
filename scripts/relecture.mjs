@@ -48,7 +48,7 @@ import { seoulToday } from '../shared/date.mjs';
 
 const RACINE = path.join(import.meta.dirname, '..');
 const COMMANDE = process.env.MATINALE_GEMINI ?? 'agy';
-// Fixé et journalisé, comme les autres modèles du matin. Le 3.8 en « high »
+// Fixé et journalisé, comme les autres modèles du matin. Helium en « high »
 // ici, quand la recherche et l'actualité se contentent du « medium » :
 // relire, c'est confronter un résumé à une page et y voir une joueuse
 // inventée d'après le nom d'une salle, et c'est là que la finesse paie. Le
@@ -57,7 +57,7 @@ const COMMANDE = process.env.MATINALE_GEMINI ?? 'agy';
 // de tokens lus, et le quota hebdomadaire ne tenait pas. Par lots, chaque
 // session n'ouvre que trois ou quatre pages, et le « high » redevient
 // abordable ; le journal des tokens dira si le quota tient.
-const MODELE = process.env.MATINALE_RELECTURE_MODELE ?? 'gemini-3.8-flash-high';
+const MODELE = process.env.MATINALE_RELECTURE_MODELE ?? 'gemini-helium-high';
 // Huit minutes par lot : trois ou quatre pages, une dizaine pour les
 // événements, et la réécriture ; `agy` s'arrête à cinq par défaut en rendant
 // un tour à moitié fait. Le nôtre dépasse d'une minute. Les lots tournent
