@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-23",
+  "title": "Le froid de Noël s'annonce, la rue étudiante se mobilise et Starship se pose en entier",
+  "standfirst": "Séoul doit descendre à -11 °C samedi. Les conseils étudiants se dressent contre la destitution du président de la Cour suprême, un haut responsable électoral est arrêté, et SpaceX récupère pour la première fois le vaisseau et son booster. Journée courte côté sport et tourisme.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La Corée attend de l'air arctique à Noël et -11 °C à Séoul samedi",
+          "original_headline": "A white Christmas in Korea? Maybe for some, a bitterly cold one for all",
+          "summary": "Séoul devrait descendre à -11 °C samedi, 10 degrés de moins que la veille au matin, selon l'agence météo coréenne et Kweather. Neige ou pluie possibles sur la côte ouest (Chungcheong du Sud, Jeolla) et à Jeju.",
+          "importance": 1,
+          "tags": [
+            "meteo",
+            "noel",
+            "froid"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10977590",
+          "source_lang": "en",
+          "published_at": "2026-12-22T16:56:46+09:00"
+        },
+        {
+          "headline": "En Corée, les résidents étrangers adaptent leurs fêtes de fin d'année",
+          "original_headline": "How do foreign residents spend year-end holidays in Korea?",
+          "summary": "Au Korea Times, des résidents étrangers racontent leurs fêtes : retours au pays ou soirées entre amis. Plusieurs jugent l'ambiance moins festive que chez eux. Une résidente note que les entreprises n'accordent pas de longs congés.",
+          "importance": 2,
+          "tags": [
+            "noel",
+            "residents-etrangers"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261223/how-do-foreign-residents-spend-year-end-holidays-in-korea?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-23T06:00:03+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les conseils étudiants se multiplient contre la destitution du président de la Cour suprême",
+          "original_headline": "More university student councils oppose chief justice impeachment",
+          "summary": "Des résolutions contre la destitution passent à 97,6 % à Yonsei, 98,8 % à l'Université nationale de Pusan et 89,9 % à Chung-Ang. Selon les organisateurs, environ 5 000 personnes de 23 universités devraient défiler mercredi.",
+          "analysis": "La police prévoit des restrictions partielles de circulation mercredi le long du parcours, du rassemblement à Sinchon à 17 h à la marche vers l'Assemblée nationale à 20 h. Cette mobilisation intervient avant l'audience préparatoire de la Cour constitutionnelle mardi prochain, où s'annonce une vive confrontation entre les deux camps.",
+          "importance": 1,
+          "tags": [
+            "cour-supreme",
+            "destitution",
+            "universites"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10977708",
+          "source_lang": "en",
+          "published_at": "2026-12-22T20:43:46+09:00"
+        },
+        {
+          "headline": "Un haut responsable de la commission électorale arrêté pour falsification présumée de registres de vote",
+          "original_headline": "Senior election official arrested over alleged alteration of voting records",
+          "summary": "Le tribunal central de Séoul a émis un mandat d'arrêt contre un haut responsable de la Commission électorale nationale, soupçonné d'avoir altéré des registres de vote du scrutin local du 3 juin. Deux autres mandats ont été refusés.",
+          "importance": 2,
+          "tags": [
+            "elections",
+            "justice"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261223/senior-election-official-arrested-over-alleged-alteration-of-voting-records?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2026-12-23T01:19:03+09:00"
+        },
+        {
+          "headline": "Un million de wons pour chaque couple de jeunes mariés dès 2027",
+          "original_headline": "Gov't to offer W1m in grants to newlyweds amid population decline",
+          "summary": "Le gouvernement prévoit de verser un million de wons par couple, soit 500 000 par conjoint, pour les mariages enregistrés à partir du 1er janvier 2027. Les demandes ouvriront au second semestre 2027, a annoncé le comité présidentiel.",
+          "importance": 3,
+          "tags": [
+            "natalite",
+            "mariage",
+            "aides"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10977576",
+          "source_lang": "en",
+          "published_at": "2026-12-22T16:41:36+09:00"
+        },
+        {
+          "headline": "543 infractions présumées dans les achats immobiliers d'étrangers",
+          "original_headline": "Foreign property buyers flagged for 543 suspected violations in Korea",
+          "summary": "Le ministère du Territoire relève 543 infractions présumées dans 383 transactions : fausses déclarations de prix ou de date (249), donations déguisées ou emprunts excessifs (213), entrées illégales de fonds (58). Les ressortissants américains (150) et chinois (125) dominent.",
+          "importance": 4,
+          "tags": [
+            "immobilier",
+            "etrangers"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10977700",
+          "source_lang": "en",
+          "published_at": "2026-12-22T20:16:30+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "SpaceX récupère pour la première fois Starship et son booster ensemble",
+          "original_headline": "SpaceX recovered Starship and its booster together for the first time",
+          "summary": "Le 16e vol d'essai de Starship a ramené le booster à Starbase, puis le vaisseau, après un tour de la Terre. C'est la première récupération conjointe des deux éléments. Elon Musk dit vouloir les réutiliser.",
+          "importance": 1,
+          "tags": [
+            "spacex",
+            "starship",
+            "espace"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "source_lang": "en",
+          "published_at": "2026-12-23T05:30:12+09:00"
+        },
+        {
+          "headline": "Samsung verse la prime maximale à sa division semi-conducteurs",
+          "original_headline": "Samsung chip division employees to receive 100 pct bonus in H2",
+          "summary": "Les employés de la division semi-conducteurs de Samsung recevront pour le second semestre une prime de 100 % du salaire de base, le maximum, versée jeudi. La division Device Experience, qui supervise les smartphones, touchera 25 %.",
+          "importance": 2,
+          "tags": [
+            "samsung",
+            "semi-conducteurs",
+            "primes"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10977445",
+          "source_lang": "en",
+          "published_at": "2026-12-22T15:26:13+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Nintendo dévoile la première bande-annonce du film The Legend of Zelda",
+          "original_headline": "Nintendo reveals the first trailer from The Legend of Zelda movie",
+          "summary": "Lors d'un Nintendo Direct, Nintendo a montré la première bande-annonce du film, avec Benjamin Evan Ainsworth en Link et Bo Bragason en Zelda. Sortie le 30 avril 2027 aux États-Unis, le 28 avril en Corée du Sud.",
+          "importance": 1,
+          "tags": [
+            "zelda",
+            "nintendo",
+            "cinema"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
+          "source_lang": "en",
+          "published_at": "2026-12-22T23:11:45+09:00"
+        },
+        {
+          "headline": "La LCK préférerait vendre la place de Dplus Kia plutôt que l'exclure",
+          "original_headline": "[단독] 퇴출 대신 직접매각? LCK, 디플러스 기아 사태에 10개팀 유지 가닥",
+          "summary": "L'opérateur de Dplus Kia a manqué trois délais de la LCK pour régler des salaires impayés. La ligue renoncerait à l'exclure et viserait une vente directe de la place pour garder dix équipes. Aucune décision officielle, selon Inven.",
+          "importance": 2,
+          "tags": [
+            "lck",
+            "e-sport",
+            "dplus-kia"
+          ],
+          "source_name": "Inven",
+          "source_url": "https://www.inven.co.kr/webzine/news/?news=324857",
+          "source_lang": "ko",
+          "published_at": "2026-12-22T15:00:15+09:00"
+        },
+        {
+          "headline": "La FTC poursuit Roblox sur la sécurité des enfants",
+          "original_headline": "FTC sues Roblox over 'empty promises' about child safety",
+          "summary": "La FTC, la Pennsylvanie et l'Utah poursuivent Roblox. La plainte reproche à l'entreprise des choix de conception privilégiant l'interaction et les revenus au détriment de la sécurité des enfants, malgré des promesses de protection.",
+          "importance": 3,
+          "tags": [
+            "roblox",
+            "ftc",
+            "securite-enfants"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+          "source_lang": "en"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lee Kang-in, meilleur footballeur sud-coréen pour la deuxième année de suite",
+          "original_headline": "Lee Kang-in voted top S. Korean footballer for 2nd straight year",
+          "summary": "Lee Kang-in (Atlético Madrid) est élu meilleur joueur sud-coréen aux KFA Awards avec 41,7 points, devant Eom Ji-sung (25). Le but de Son Heung-min contre l'Ouzbékistan est sacré but de l'année.",
+          "importance": 1,
+          "tags": [
+            "football",
+            "kfa",
+            "lee-kang-in"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10977689",
+          "source_lang": "en",
+          "published_at": "2026-12-22T19:38:20+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition « From Michel Delacroix, With Love » au Lotte Museum",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "롯데뮤지엄",
+      "area": "Jamsil",
+      "start_date": "2026-12-04",
+      "end_date": "2027-03-07",
+      "summary": "Rétrospective du peintre naïf français Michel Delacroix : environ 250 œuvres et six installations multimédias, selon le musée, à la Lotte World Tower.",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20261204/french-painter-michel-delacroixs-letter-of-love-opens-at-lotte-museum",
+      "source_lang": "en"
+    },
+    {
+      "name": "CAPCOM STORE SEOUL à Yongsan",
+      "kind": "popup",
+      "theme": "gaming",
+      "venue": "아이파크몰 용산 도파민스테이션",
+      "area": "Yongsan",
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-10",
+      "summary": "Première boutique éphémère de Capcom en Corée, coorganisée avec GAMEPIA : produits dérivés, zone de figurines et espace photo.",
+      "source_name": "Inven",
+      "source_url": "https://www.inven.co.kr/webzine/news/?news=324280",
+      "source_lang": "ko",
+      "address": "서울시 용산구 한강대로23길 55"
+    },
+    {
+      "name": "Concert Taeyeon : F.L.Y. in Seoul",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "KSPO돔",
+      "area": "Songpa",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "summary": "Trois concerts de Taeyeon, des Girls' Generation, qui ouvrent sa tournée asiatique. Billets sur Melon Ticket.",
+      "source_name": "Korea JoongAng Daily",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/girls-generations-taeyeon-to-kick-off-asia-tour-with-seoul-concerts-in-january/12979157",
+      "source_lang": "en"
+    },
+    {
+      "name": "Exposition Étrangers à Paris au MMCA Deoksugung",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "국립현대미술관 덕수궁",
+      "area": "Jung-gu",
+      "start_date": "2026-12-17",
+      "end_date": "2027-05-09",
+      "summary": "Environ 170 œuvres et 100 archives de 83 artistes coréens et étrangers, autour des artistes coréens en France des années 1950 à 1970.",
+      "source_name": "The Korea Herald",
+      "source_url": "https://www.koreaherald.com/article/10969711",
+      "source_lang": "en"
+    },
+    {
+      "name": "Exposition David Jamin : Set Me Free, Free To Be",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "예술의전당 한가람미술관 제7전시실",
+      "area": "Seocho-gu",
+      "start_date": "2026-12-10",
+      "end_date": "2027-03-28",
+      "summary": "Exposition du peintre français David Jamin à la galerie 7 du musée Hangaram. Ouvert de 10 h à 19 h, fermé le lundi. Adulte : 15 000 wons.",
+      "source_name": "Seoul Arts Center",
+      "source_url": "https://www.sac.or.kr/site/eng/show/show_view?SN=78072",
+      "source_lang": "en"
+    }
+  ]
+}
