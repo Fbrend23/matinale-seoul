@@ -35,5 +35,9 @@
     "@astrojs/check": "^0.9.12",
     "pagefind": "^1.5.2",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0"
   }
 }
