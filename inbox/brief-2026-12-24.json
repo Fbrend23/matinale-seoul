@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-24",
+  "title": "Séoul dévoile le départ de 174 institutions publiques, les étudiants marchent vers l'Assemblée",
+  "standfirst": "Le plan de délocalisation des institutions publiques, dont la Banque de Corée, est publié, et des milliers d'étudiants ont marché contre la destitution du président de la Cour suprême. Fitch garde la note de la Corée. Côté tech, première livraison privée du Cybercab de Tesla ; côté jeu, Project GG de PlatinumGames est suspendu.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les membres étrangers de familles coréennes obtiennent leurs certificats familiaux en ligne",
+          "original_headline": "Foreign family members of S. Koreans allowed online access to family certificates",
+          "summary": "Les membres étrangers de la famille de Coréens obtiennent gratuitement en ligne des certificats, notamment de relation familiale, de mariage et d'adoption. Seuls les inscrits depuis le 19 décembre 2025 sont couverts ; les plus anciens suivront en 2028.",
+          "importance": 1,
+          "tags": [
+            "residents-etrangers",
+            "demarches"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10978889",
+          "source_lang": "en",
+          "published_at": "2026-12-23T17:18:46+09:00"
+        },
+        {
+          "headline": "Un parcours nocturne Harry Potter ouvre dans une forêt de Jeju",
+          "original_headline": "'Harry Potter: A Forbidden Forest Experience' turns Jeju woods into magical realm",
+          "summary": "Un parcours nocturne Harry Potter de 1 à 1,5 km a ouvert le 17 décembre au complexe Lunafall, à Jeju. Accessible chaque jour de 17 h 30 à minuit jusqu'en mars 2027. Billet adulte : 39 000 wons.",
+          "importance": 2,
+          "tags": [
+            "jeju",
+            "harry-potter"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10978899",
+          "source_lang": "en",
+          "published_at": "2026-12-23T17:30:27+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le gouvernement envoie 174 institutions publiques hors de la région de Séoul, dont la Banque de Corée",
+          "original_headline": "Government unveils relocation plan: BOK to leave Seoul as FSS stays",
+          "summary": "Le plan retient 174 institutions, dont la Banque de Corée, qui ira à Sejong. La FSS, KDB et Eximbank restent à Séoul. Les déménagements commencent au second semestre 2027, pour environ 35 000 employés.",
+          "importance": 1,
+          "tags": [
+            "decentralisation",
+            "banque-de-coree"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10978648",
+          "source_lang": "en",
+          "published_at": "2026-12-23T15:07:48+09:00"
+        },
+        {
+          "headline": "Des milliers d'étudiants marchent de Sinchon à l'Assemblée contre la destitution du chef de la Cour suprême",
+          "original_headline": "Students' rally against chief justice's impeachment ends after five hours",
+          "summary": "Des étudiants d'au moins 24 universités ont marché de Sinchon vers l'Assemblée nationale, environ 8 500 personnes selon les organisateurs. Selon le porte-parole du Parti démocrate, son chef a proposé une rencontre ; ils préfèrent une date ultérieure.",
+          "importance": 2,
+          "tags": [
+            "cour-supreme",
+            "etudiants",
+            "destitution"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10978484",
+          "source_lang": "en",
+          "published_at": "2026-12-23T13:11:06+09:00"
+        },
+        {
+          "headline": "Fitch maintient la note de la Corée à AA-",
+          "original_headline": "Fitch maintains South Korea's rating at \"AA-\"",
+          "summary": "Fitch confirme la note souveraine AA-, perspective stable, portée par les exportations liées à l'IA. Elle prévoit 3,7 % de croissance en 2027 et pointe les risques nord-coréens, le vieillissement et la durabilité du cycle de l'IA.",
+          "importance": 3,
+          "tags": [
+            "notation",
+            "economie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979022",
+          "source_lang": "en",
+          "published_at": "2026-12-23T21:52:17+09:00"
+        },
+        {
+          "headline": "Samyang ouvre en Chine sa première usine à l'étranger",
+          "original_headline": "Buldak maker Samyang opens first overseas factory in China",
+          "summary": "Le fabricant des nouilles Buldak a inauguré à Jiaxing sa première usine hors de Corée, pour 207,2 milliards de wons. La production démarre en janvier, réservée au marché chinois. La sauce restera fournie depuis la Corée.",
+          "importance": 4,
+          "tags": [
+            "samyang",
+            "buldak",
+            "chine"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10978707",
+          "source_lang": "en",
+          "published_at": "2026-12-23T15:37:45+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Tesla livre son premier Cybercab à un client privé",
+          "original_headline": "Tesla delivers its first Cybercab to a private customer",
+          "summary": "Tesla a livré à Austin son premier Cybercab, robotaxi biplace sans volant ni pédales, à un client privé. Prix annoncé : 29 990 dollars plus 299 dollars par mois. La NHTSA enquête sur sa conformité aux normes de sécurité.",
+          "importance": 1,
+          "tags": [
+            "tesla",
+            "robotaxi"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "source_lang": "en",
+          "published_at": "2026-12-24T04:27:01+09:00"
+        },
+        {
+          "headline": "Les appels de réponse aux cyberattaques bondissent de 3 000 % chez Cloudflare",
+          "original_headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "Les appels à la réponse aux incidents de Cloudflare ont augmenté de 3 000 % depuis le 1er décembre. L'entreprise y voit des attaques pilotées par l'IA, y compris d'États, visant surtout les environnements de test.",
+          "importance": 2,
+          "tags": [
+            "cybersecurite",
+            "cloudflare",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "source_lang": "en",
+          "published_at": "2026-12-24T01:43:29+09:00"
+        },
+        {
+          "headline": "Palo Alto Networks rachète Terra Security pour contrer les attaques pilotées par l'IA",
+          "original_headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "summary": "Palo Alto Networks rachète la start-up israélienne Terra Security, qui teste la résistance des réseaux avec des agents IA. Le prix n'est pas communiqué ; le média Calcalist avance 550 millions de dollars.",
+          "importance": 3,
+          "tags": [
+            "cybersecurite",
+            "rachat"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source_lang": "en",
+          "published_at": "2026-12-24T03:12:10+09:00"
+        },
+        {
+          "headline": "Le Korea Herald teste Skydive, le pilotage vocal de ChatGPT, sur des sites coréens",
+          "original_headline": "Voice-controlled ChatGPT in action. We tested Skydive in Korea",
+          "summary": "Commandé en anglais, Skydive trouve des mini chauffe-mains chez Daiso en environ 30 secondes. Avec une mauvaise connexion passagère, il reste sans réponse après près de quatre minutes pour vérifier si un étranger sans numéro coréen peut réserver.",
+          "importance": 4,
+          "tags": [
+            "chatgpt",
+            "skydive"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10978664",
+          "source_lang": "en",
+          "published_at": "2026-12-23T15:21:54+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "PlatinumGames confirme que Project GG est suspendu",
+          "original_headline": "Platinum boss has 'no regrets' over major departures, confirms Project GG 'on hold'",
+          "summary": "Le PDG Atsushi Inaba confirme que Project GG est suspendu et dit n'avoir aucun regret après le départ de plusieurs responsables avec Hideki Kamiya. Le studio prépare un jeu Tortues Ninja avec Paramount.",
+          "importance": 1,
+          "tags": [
+            "platinumgames",
+            "project-gg"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
+          "source_lang": "en",
+          "published_at": "2026-12-23T19:16:00+09:00"
+        },
+        {
+          "headline": "Team Cherry annonce Steelslayer, deuxième extension gratuite de Silksong pour 2027",
+          "original_headline": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+          "summary": "Team Cherry annonce Steelslayer, deuxième extension de Hollow Knight: Silksong, attendue l'an prochain. Elle sera gratuite pour tous les joueurs.",
+          "importance": 2,
+          "tags": [
+            "silksong",
+            "extension"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+          "source_lang": "en",
+          "published_at": "2026-12-24T03:29:09+09:00"
+        },
+        {
+          "headline": "Valve suspend les nouveaux ajouts au Workshop Steam de Brotato face à des mods malveillants facilités par l'IA",
+          "original_headline": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+          "summary": "Selon Evil Empire, Valve suspend temporairement les nouveaux ajouts au Workshop Steam de Brotato après une hausse de mods malveillants facilités par l'IA. À l'avenir, les développeurs devront approuver chaque mod avant téléchargement.",
+          "importance": 3,
+          "tags": [
+            "brotato",
+            "mods",
+            "steam"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+          "source_lang": "en",
+          "published_at": "2026-12-24T04:48:39+09:00"
+        },
+        {
+          "headline": "Smilegate reprend l'édition de Lost Ark le 17 janvier à la place d'Amazon",
+          "original_headline": "Lost Ark players, it's time to get ready for the big handover in January",
+          "summary": "Amazon cède l'édition de Lost Ark à Smilegate le 17 janvier 2027 et détaille la transition sur Steam. Personnages, inventaires et monnaies sont conservés sauf refus du transfert ; messages en jeu et récompenses non réclamées seront perdus.",
+          "importance": 4,
+          "tags": [
+            "lost-ark",
+            "smilegate"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+          "source_lang": "en",
+          "published_at": "2026-12-23T06:10:20+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Kim Ju-won signe un contrat record en valeur totale dans la KBO",
+          "original_headline": "Dinos sign shortstop Kim Ju-won to record-breaking extension",
+          "summary": "Les NC Dinos prolongent l'arrêt-court Kim Ju-won, 24 ans, pour dix ans et 31 milliards de wons (dont 5,8 en primes), record de la KBO en valeur totale. Départ possible en MLB après 2027 ou 2028.",
+          "importance": 1,
+          "tags": [
+            "kbo",
+            "nc-dinos"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10978784",
+          "source_lang": "en",
+          "published_at": "2026-12-23T16:31:42+09:00"
+        },
+        {
+          "headline": "FIFA, AFC, KFA et KSOC se réunissent sur l'élection du président de la fédération sud-coréenne de football",
+          "original_headline": "Joint task force on S. Korean football chief election holds 1st meeting",
+          "summary": "Un groupe de travail réunissant FIFA, AFC, KFA et KSOC a tenu sa première réunion. Le poste de président de la KFA est vacant depuis juillet. La FIFA s'inquiète d'une possible ingérence du gouvernement.",
+          "importance": 2,
+          "tags": [
+            "football",
+            "kfa"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10978896",
+          "source_lang": "en",
+          "published_at": "2026-12-23T17:25:41+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition de la Galerie des Offices : Botticelli et la Renaissance",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "예술의전당 한가람미술관",
+      "area": "Seocho",
+      "start_date": "2027-01-22",
+      "end_date": "2027-05-30",
+      "summary": "Exposition de réouverture du musée Hangaram après rénovation, consacrée aux œuvres de la Galerie des Offices : Botticelli et la Renaissance. Ouverte de 10 h à 19 h, fermée le lundi. Adulte : 25 000 wons.",
+      "source_name": "Seoul Arts Center",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82980",
+      "source_lang": "ko"
+    }
+  ]
+}
