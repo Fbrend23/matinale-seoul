@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-25",
+  "title": "Noël en Corée : Goldman rachète Tmap, SK perd 944 milliards de wons, la Corée veut sortir du tout-Séoul",
+  "standfirst": "Journée de fête, actualité réduite. Le divorce de Chey Tae-won se solde par un versement de 944 milliards de wons et Goldman Sachs prend le contrôle de Tmap. Le tourisme vise un partage égal entre Séoul et les régions, et la Cour d'Amsterdam interdit les lunettes de Meta.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "L'office du tourisme coréen vise la parité entre le Grand Séoul et les régions d'ici 2029",
+          "original_headline": "KTO targets even split between Seoul and regional visits by 2029",
+          "summary": "Environ 7 visites étrangères sur 10 vont au Grand Séoul. L'office vise la parité d'ici 2029. Le gouvernement cible 30 millions de visiteurs étrangers d'ici 2028, dont 10 millions en région, contre environ 5 millions aujourd'hui.",
+          "importance": 1,
+          "tags": [
+            "kto",
+            "regions"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979914",
+          "source_lang": "en",
+          "published_at": "2026-12-24T15:47:02+09:00"
+        },
+        {
+          "headline": "Un village du Père Noël et un arbre à LED au complexe Inspire, à Incheon",
+          "original_headline": "Check in to Santa village at this Incheon resort",
+          "summary": "L'Inspire Entertainment Resort, à Yeongjongdo, propose jusqu'au 31 décembre un spectacle horaire sur son arbre de 156 panneaux LED et un village du Père Noël. Concert gratuit le 31 à 22 h 30.",
+          "importance": 2,
+          "tags": [
+            "incheon",
+            "noel"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979758",
+          "source_lang": "en",
+          "published_at": "2026-12-24T13:56:44+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La Cour suprême confirme les 944 milliards de wons du divorce de Chey Tae-won",
+          "original_headline": "SK chief’s 9-year divorce battle ends with W944b payout",
+          "summary": "La Cour suprême confirme que le président de SK doit verser 944 milliards de wons à Roh Soh-yeong après neuf ans de procédure. Tout solde impayé porte intérêt à 5 % par an dès vendredi.",
+          "analysis": "Chey a déjà réuni la somme en cédant près de 1,66 million d'actions SK Inc. en novembre, ramenant sa part de 17,76 % à 15,49 %. Il reste le premier actionnaire de la société mère et conserve le contrôle du deuxième conglomérat coréen.",
+          "importance": 1,
+          "tags": [
+            "sk",
+            "justice"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979770",
+          "source_lang": "en",
+          "published_at": "2026-12-24T14:02:36+09:00"
+        },
+        {
+          "headline": "Goldman Sachs va prendre le contrôle de Tmap Mobility pour environ 600 milliards de wons",
+          "original_headline": "Goldman Sachs to take control of Tmap Mobility in W600b deal",
+          "summary": "Goldman Sachs va acquérir 81,5 % de l'opérateur de navigation Tmap Mobility auprès de SK Square pour environ 600 milliards de wons. SK Square gardera 10 % et Tmap Mobility indique rester de droit coréen.",
+          "importance": 2,
+          "tags": [
+            "tmap",
+            "rachat"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980044",
+          "source_lang": "en",
+          "published_at": "2026-12-24T17:29:11+09:00"
+        },
+        {
+          "headline": "La police enquête sur le major de l'examen de courtier en douane, soupçonné de triche à l'IA",
+          "original_headline": "Police probe suspected AI cheating by top scorer on customs broker exam",
+          "summary": "La police de Séoul enquête sur le major 2026 des courtiers en douane, soupçonné de triche à l'IA. Sur 528 examens nationaux, 8 901 cas parmi 2,84 millions de candidats sont signalés pour vérification ; conclusions attendues en janvier.",
+          "importance": 3,
+          "tags": [
+            "examens",
+            "ia"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980141",
+          "source_lang": "en",
+          "published_at": "2026-12-24T20:55:38+09:00"
+        },
+        {
+          "headline": "Les mariages progressent pour la troisième année de suite en 2025",
+          "original_headline": "Marriages in S. Korea rise for 3rd straight year: data",
+          "summary": "La Corée a compté 240 000 mariages en 2025, contre 222 000 en 2024. Les naissances atteignent 254 500, soit 6,8 % de plus, d'après les données officielles publiées jeudi.",
+          "importance": 4,
+          "tags": [
+            "demographie",
+            "mariages"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979733",
+          "source_lang": "en",
+          "published_at": "2026-12-24T13:32:12+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Un tribunal néerlandais interdit la vente des lunettes connectées de Meta",
+          "original_headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+          "summary": "Le tribunal d'Amsterdam interdit à Meta et aux commerçants de vendre ses lunettes aux Pays-Bas, et à Meta d'y entraîner son IA sur des enregistrements de résidents. Amende : 100 000 euros par jour au plus.",
+          "importance": 1,
+          "tags": [
+            "meta",
+            "vie-privee"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "source_lang": "en",
+          "published_at": "2026-12-24T22:45:26+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La FTC verse plus de 48 millions de dollars aux joueurs américains de Fortnite",
+          "original_headline": "Fortnite players get another $48 million in refunds from the US government",
+          "summary": "Les joueurs américains de Fortnite reçoivent plus de 48 millions de dollars de remboursements supplémentaires. Cette nouvelle vague vient de l'accord de 2022 entre Epic Games et la FTC sur la loi COPPA et des interfaces trompeuses.",
+          "importance": 1,
+          "tags": [
+            "fortnite",
+            "ftc"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+          "source_lang": "en",
+          "published_at": "2026-12-25T04:33:04+09:00"
+        },
+        {
+          "headline": "Le remake de Simpsons Hit & Run arrive en 2027, signé Beenox",
+          "original_headline": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
+          "summary": "Le remake, annoncé aux Game Awards pour 2027, est développé par Beenox pour Activision. Ce serait le premier jeu Simpsons sur console depuis environ vingt ans. L'original date de 2003.",
+          "importance": 2,
+          "tags": [
+            "remake",
+            "activision"
+          ],
+          "source_name": "Video Games Chronicle",
+          "source_url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+          "source_lang": "en",
+          "published_at": "2026-12-24T23:00:44+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Neuf clubs européens s'intéresseraient à Kim Min-jae",
+          "original_headline": "Nine European clubs reportedly interested in Bayern's Kim Min-jae",
+          "summary": "Neuf clubs, dont quatre de Premier League, suivraient le défenseur du Bayern, sous contrat jusqu'en juin 2028. Le club serait réticent à le céder en janvier. Aucune offre officielle n'a été faite.",
+          "importance": 1,
+          "tags": [
+            "kim-min-jae",
+            "transferts"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979796",
+          "source_lang": "en",
+          "published_at": "2026-12-24T14:24:53+09:00"
+        },
+        {
+          "headline": "Trois Coréens abordent le Boxing Day en course pour la Premier League",
+          "original_headline": "Korean trio gears up for Boxing Day in pursuit of Premier League promotion",
+          "summary": "Bae Jun-ho (Stoke, 4e), Paik Seung-ho (Birmingham, 5e) et Eom Ji-sung (Swansea, 7e) jouent le 26 décembre à 15 h, heure locale. Les barrages concernent désormais les places 3 à 8.",
+          "importance": 2,
+          "tags": [
+            "championship",
+            "footballeurs-coreens"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979741",
+          "source_lang": "en",
+          "published_at": "2026-12-24T13:38:10+09:00"
+        },
+        {
+          "headline": "Le Japon envisagerait de quitter l'AFC, selon la presse espagnole",
+          "original_headline": "Japan reportedly considering AFC withdrawal amid calls to split Asian soccer",
+          "summary": "Selon La Republica, la fédération japonaise songerait à quitter l'AFC, par désaccord avec l'influence de l'Arabie saoudite et du Qatar. L'idée d'une scission du football asiatique en deux confédérations revient.",
+          "importance": 3,
+          "tags": [
+            "afc",
+            "football"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979808",
+          "source_lang": "en",
+          "published_at": "2026-12-24T14:33:26+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "SEOUL LIGHT DDP 2026 Hiver",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "동대문디자인플라자",
+      "area": "Jung-gu",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-31",
+      "summary": "Spectacle de lumière sur la façade du DDP, avec concert et feu d'artifice pour la dernière nuit, le 31 décembre. Entrée gratuite.",
+      "source_name": "Korea Tourism Organization",
+      "source_url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=53a97d85-aab6-43f4-bff0-1b1ec4a9c42f",
+      "source_lang": "ko",
+      "address": "서울특별시 중구 을지로 281"
+    },
+    {
+      "name": "Cérémonie de la cloche de Bosingak 2026-2027",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "보신각",
+      "area": "Jongno",
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-01",
+      "summary": "Sonnerie de fin d'année à Bosingak, au programme du Festival d'hiver de Séoul 2026. La page ne donne ni horaire ni prix.",
+      "source_name": "Seoul Metropolitan Government",
+      "source_url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Festival du lever de soleil d'Achasan 2027",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "아차산 어울림광장",
+      "area": "Gwangjin",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "summary": "Célébration du premier lever de soleil de l'année : animations de 6 h à 10 h, spectacle d'avant-cérémonie à 7 h, cérémonie de 7 h 10 à 8 h. Entrée gratuite.",
+      "source_name": "Seoul Metropolitan Government",
+      "source_url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=524",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Concert SUPER JUNIOR-D&E : D&ESTIVAL",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "인스파이어 아레나",
+      "area": "Incheon",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "summary": "Deux concerts de la tournée D&ESTIVAL: The 15/15 de SUPER JUNIOR-D&E à la NAVER Arena at INSPIRE, à Yeongjongdo. Sur billet.",
+      "source_name": "NOL World",
+      "source_url": "https://world.nol.com/en/content/festas/01a1f74a-ef0b-70c7-8940-7c74ce41494b",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert Kim Jong-kook 2026-2027 à Séoul",
+      "kind": "concert",
+      "theme": "culture",
+      "venue": "블루스퀘어 우리WON뱅킹홀",
+      "area": "Yongsan",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "summary": "Concert de Kim Jong-kook au Blue Square Woori WON Banking Hall, à Séoul, les 9 et 10 janvier 2027. Sur billet.",
+      "source_name": "NOL World",
+      "source_url": "https://world.nol.com/en/ticket",
+      "source_lang": "en"
+    },
+    {
+      "name": "Patinoire en plein air de Seoul Plaza 2026-2027",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "서울광장",
+      "area": "Jung-gu",
+      "start_date": "2026-12-18",
+      "end_date": "2027-02-09",
+      "summary": "Patinoire de plein air devant l'hôtel de ville, ouverte 54 jours. 1 000 wons la séance, location de l'équipement comprise. Ouverture prolongée jusqu'à 0 h 30 les vendredis et samedis.",
+      "source_name": "Herald Corp",
+      "source_url": "https://biz.heraldcorp.com/article/10974484",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Exposition Song Su-ryeon : Contemplation — Abstraction au SeMA",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "서울시립미술관 서소문본관",
+      "area": "Jung-gu",
+      "start_date": "2026-12-17",
+      "end_date": "2027-03-21",
+      "summary": "Exposition spéciale issue de la donation de la collection Song Su-ryeon, présentée au bâtiment principal du musée d'art de Séoul (SeMA).",
+      "source_name": "Ville de Séoul",
+      "source_url": "https://sema.seoul.go.kr/kr/whatson/landing",
+      "source_lang": "ko"
+    }
+  ]
+}
