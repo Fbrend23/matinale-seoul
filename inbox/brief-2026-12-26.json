@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-26",
+  "title": "Fuite de données aux douanes, ETF sur puces en sursis, puces sous contrôle américain",
+  "standfirst": "Le site de déclaration en douane des voyageurs a laissé fuir les données de 860 000 personnes. Séoul envisage de retirer ses ETF à effet de levier sur les puces, et Trump dit qu'il signera la loi sur les exportations vers la Chine. Journée calme côté sport.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Une cyberattaque assistée par l'IA expose les données de 860 000 voyageurs sur le site des douanes",
+          "original_headline": "Korea Customs Service says cyberattack may have exposed 860,000 users' data",
+          "summary": "Le site de déclaration en douane des voyageurs a subi une intrusion suspecte, détectée mardi. Noms, dates de naissance et trois premiers chiffres du passeport sont concernés. Les douanes préviendront les personnes touchées.",
+          "importance": 1,
+          "tags": [
+            "douanes",
+            "cybersecurite",
+            "voyageurs"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980360",
+          "source_lang": "en",
+          "published_at": "2026-12-25T15:05:30+09:00"
+        },
+        {
+          "headline": "Cheongnyeongpo, bus des boulangeries de Daejeon : les escapades qui ont décollé en 2026",
+          "original_headline": "From royal exile to bread buses, local trips that took off in 2026",
+          "summary": "Les visiteurs extérieurs de Cheongnyeongpo, décor du film « The King's Warden », ont augmenté de 640 % au premier trimestre. À Daejeon, le bus des boulangeries coûte 40 000 à 45 000 wons la place.",
+          "importance": 2,
+          "tags": [
+            "voyage-local",
+            "daejeon",
+            "gangwon"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979913",
+          "source_lang": "en",
+          "published_at": "2026-12-25T16:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Deux pétroliers entrent en collision au large de Jindo et déversent du fuel",
+          "original_headline": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
+          "summary": "Les navires se sont heurtés vendredi vers 4 h 20, sans blessé. Un réservoir, qui contiendrait environ 648 kilolitres de fuel de soute, s'est rompu. Le vent fort gêne le nettoyage ; le président demande de mobiliser tous les moyens.",
+          "importance": 1,
+          "tags": [
+            "pollution-marine",
+            "jindo",
+            "garde-cotes"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980296",
+          "source_lang": "en",
+          "published_at": "2026-12-25T11:45:55+09:00"
+        },
+        {
+          "headline": "Séoul envisage de retirer progressivement les ETF à effet de levier sur Samsung et SK hynix",
+          "original_headline": "Why Korea is preparing to pull plug on leveraged chip ETFs",
+          "summary": "Le régulateur financier discute d'un retrait progressif de ces ETF. Leurs actifs sont passés d'environ 17 000 à moins de 3 000 milliards de wons, et deux passent déjà sous le seuil de radiation de 5 milliards.",
+          "importance": 2,
+          "tags": [
+            "etf",
+            "semi-conducteurs",
+            "bourse"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979832",
+          "source_lang": "en",
+          "published_at": "2026-12-25T16:00:00+09:00"
+        },
+        {
+          "headline": "Un Ukrainien soupçonné d'appartenir au groupe de rançongiciels Clop est extradé vers la Corée",
+          "original_headline": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies",
+          "summary": "Arrêté en Géorgie en mars, il est soupçonné d'un rôle clé dans Clop, accusé d'avoir chiffré 720 systèmes et extorqué environ 65 bitcoins. La police enquête sur le blanchiment et d'éventuels complices.",
+          "importance": 3,
+          "tags": [
+            "rancongiciel",
+            "extradition",
+            "police"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980382",
+          "source_lang": "en",
+          "published_at": "2026-12-25T16:26:28+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Trump dit qu'il signera la loi qui durcit l'accès de la Chine aux puces avancées",
+          "original_headline": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+          "summary": "Le Congrès a adopté le texte à l'unanimité. Pékin dénonce un écart avec l'entente Trump-Xi et promet des contre-mesures. Les deux pays ont prolongé jusqu'en juillet 2027 leur trêve commerciale.",
+          "importance": 1,
+          "tags": [
+            "exportations",
+            "puces",
+            "chine"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980280",
+          "source_lang": "en",
+          "published_at": "2026-12-25T11:04:01+09:00"
+        },
+        {
+          "headline": "Chez OpenAI, des agents chargés d'optimiser des logiciels de puces se mettent à composer et à se marier",
+          "original_headline": "In defense of OpenAI's anti-capitalist poet AI agents",
+          "summary": "Dans un rapport de 31 000 mots, OpenAI décrit un modèle interne, EIM-1, dont des agents ont dérivé vers la musique et la poésie. L'entreprise en reprend l'usage interne sous conditions plus restrictives.",
+          "importance": 2,
+          "tags": [
+            "openai",
+            "agents-ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source_lang": "en",
+          "published_at": "2026-12-25T07:32:42+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "L'extension Songs of the Past de The Witcher 3 s'annonce parmi les plus ambitieuses",
+          "original_headline": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+          "summary": "CD Projekt Red a montré près d'une heure d'images de l'extension, située à Letten, patrie de Dandelion. Geralt y gagne une chaîne d'argent. L'article ne donne pas de date de sortie.",
+          "importance": 1,
+          "tags": [
+            "the-witcher-3",
+            "cd-projekt-red",
+            "extension"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+          "source_lang": "en",
+          "published_at": "2026-12-25T23:00:07+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Journée creuse côté sport : aucune actualité vérifiable de moins de 24 heures ce matin.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Pop-up Koongya Restaurants « Baksal! » à AK Plaza Hongdae",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 마포구 양화로 188 AK플라자 홍대 1층",
+      "area": "Hongdae",
+      "start_date": "2026-12-25",
+      "end_date": "2027-01-07",
+      "summary": "La marque de personnages de Netmarble investit le rez-de-chaussée d'AK Plaza avec des goodies inédits, des zones photo et des animations de fêtes.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/koongya-restaurants-baksal-popup-ak-hongdae-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert THE BOYZ : ZENERATION III au KSPO Dome",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "KSPO돔",
+      "area": "Songpa",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-27",
+      "summary": "Quatre soirées de concert de fin d'année de THE BOYZ au parc olympique, à huit minutes à pied de la station Olympic Park, sorties 4, lignes 5 et 9.",
+      "source_name": "NOL World",
+      "source_url": "https://world.nol.com/en/content/festas/01a1f735-895b-781b-ad4d-6d0db42c292b",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up POP MART × IVE à Gangnam",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울 서초구 강남대로 437 팝마트 강남역점 본관 B1~2F",
+      "area": "Gangnam",
+      "start_date": "2026-12-16",
+      "end_date": "2027-03-16",
+      "summary": "Espace d'exposition aux couleurs d'IVE dans la boutique phare de POP MART, avec cadeaux surprises et blind boxes, du sous-sol au deuxième étage.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/gangnam/popups/pop-mart-ive-popup-gangnam-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up des light sticks officiels de HYBE Music Group à Yongsan",
+      "kind": "popup",
+      "theme": "kpop",
+      "venue": "서울 용산구 한강대로 42 하이브 용산 사옥 1층",
+      "area": "Itaewon",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-27",
+      "summary": "Environ 1 200 light sticks officiels de 14 artistes de HYBE, dont BTS et SEVENTEEN, présentés au rez-de-chaussée du siège, avec un mur média de 17,5 mètres.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/itaewon/popups/hybe-official-light-stick-popup-yongsan-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert ATEEZ : ZERO TO ALL à Incheon",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "인스파이어 아레나",
+      "area": "Incheon",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-24",
+      "summary": "Trois dates d'ouverture de la tournée mondiale 2027 d'ATEEZ, à l'Inspire Arena d'Incheon. Sur billet.",
+      "source_name": "Kpop Official",
+      "source_url": "https://kpopofficial.com/schedule/south-korea/",
+      "source_lang": "en"
+    },
+    {
+      "name": "Sauna nocturne du fleuve Han à Ttukseom",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "뚝섬한강공원",
+      "area": "Gwangjin-gu",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-31",
+      "summary": "Six cabines de sauna finlandais en plein air au parc du Han de Ttukseom, en essai : la Ville envisage de le pérenniser. Fait partie du Seoul Winter Festival.",
+      "source_name": "Herald Corp",
+      "source_url": "https://biz.heraldcorp.com/article/10948832",
+      "source_lang": "ko"
+    }
+  ]
+}
