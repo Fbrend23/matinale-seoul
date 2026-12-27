@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-28",
+  "title": "Neige sur la capitale, déménagement de la Banque de Corée et record de touristes chinois",
+  "standfirst": "La neige et le verglas attendus lundi matin sur Séoul pèsent sur les déplacements. La Banque de Corée monte une cellule contre son transfert à Sejong, et la Corée approche le deuxième anniversaire du crash de Muan. SK hynix lance la production de masse de HBM4E. Journée courte côté jeu vidéo et sport.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Neige et verglas attendus lundi matin sur Séoul, Incheon et le Gyeonggi",
+          "original_headline": "Brace for an icy Monday",
+          "summary": "La météo prévoit 2 à 7 cm de neige jusqu'à lundi matin dans la région de la capitale, localement 1 à 3 cm par heure. Séoul affichera -4 °C le matin et 2 °C en journée.",
+          "importance": 1,
+          "tags": [
+            "meteo",
+            "neige",
+            "transports"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10981001",
+          "source_lang": "en",
+          "published_at": "2026-12-27T19:42:48+09:00"
+        },
+        {
+          "headline": "Les taxis autonomes de nuit de Gangnam réservables sur trois applications dès lundi",
+          "original_headline": "Seoul brings self-driving taxis to more riders",
+          "summary": "Dès lundi, Kakao T, Shucle et Tmoney Go proposent les taxis autonomes de 22 h à 5 h en semaine à Gangnam. Depuis son lancement en 2024, la flotte est passée de 7 à 19 véhicules.",
+          "importance": 2,
+          "tags": [
+            "taxis-autonomes",
+            "gangnam",
+            "transports"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980877",
+          "source_lang": "en",
+          "published_at": "2026-12-27T13:19:07+09:00"
+        },
+        {
+          "headline": "Les touristes chinois à leur plus haut niveau depuis 2016",
+          "original_headline": "Chinese tourist numbers reach 10-year high as S. Korea gains on Japan",
+          "summary": "La Corée du Sud a reçu 6,57 millions de touristes chinois de janvier à novembre, soit environ 31,1 % des visiteurs étrangers. La capacité aérienne programmée Corée-Chine a augmenté de 30,1 % en décembre sur un an.",
+          "importance": 3,
+          "tags": [
+            "tourisme-chinois",
+            "arrivees",
+            "aerien"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980963",
+          "source_lang": "en",
+          "published_at": "2026-12-27T16:45:46+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La Banque de Corée monte une cellule contre son transfert à Sejong",
+          "original_headline": "Bank of Korea rallies task force to fend off Sejong relocation",
+          "summary": "La banque centrale a formé une équipe de cinq sous-gouverneurs et neuf employés. L'article 7 de sa loi impose un siège à Séoul. Le syndicat verra les parlementaires dès lundi et garde la grève en dernier recours.",
+          "importance": 1,
+          "tags": [
+            "banque-de-coree",
+            "sejong",
+            "assemblee-nationale"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980932",
+          "source_lang": "en",
+          "published_at": "2026-12-27T15:05:35+09:00"
+        },
+        {
+          "headline": "À Muan, les familles du crash de Jeju Air refusent la cérémonie officielle",
+          "original_headline": "Families of Jeju Air crash victims mark grim second anniversary at Muan airport",
+          "summary": "Le crash du 29 décembre 2024 a fait 179 morts. Aucune des 74 personnes visées par l'enquête n'est inculpée, et l'aéroport ne rouvrira pas avant le second semestre 2027.",
+          "importance": 2,
+          "tags": [
+            "jeju-air",
+            "muan",
+            "accident-aerien"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20261228/families-of-jeju-air-crash-victims-mark-grim-second-anniversary-at-muan-airport?utm_source=rss",
+          "source_lang": "en"
+        },
+        {
+          "headline": "Environ 2 100 collégiens et lycéens en uniforme manifestent devant l'Assemblée",
+          "original_headline": "In school uniforms, Korean teens demand to be heard",
+          "summary": "Environ 2 100 élèves, selon les organisateurs, ont protesté dimanche contre la destitution du président de la Cour suprême Jo Hee-dae, suspendu depuis le 10 décembre. Environ 200 policiers étaient présents, le rassemblement s'est terminé pacifiquement.",
+          "importance": 3,
+          "tags": [
+            "cour-supreme",
+            "manifestation",
+            "jeunesse"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980926",
+          "source_lang": "en",
+          "published_at": "2026-12-27T14:48:50+09:00"
+        },
+        {
+          "headline": "Un fonctionnaire de Gyeongju détenu au Cambodge pour trafic d'êtres humains présumé",
+          "original_headline": "Korean city official detained in Cambodia over suspected human trafficking",
+          "summary": "Ce fonctionnaire de Gyeongju et deux autres personnes, en voyage de recrutement de travailleurs saisonniers, seraient détenus à Phnom Penh. La ville a été prévenue le 23 décembre ; le maire s'exprimera mardi.",
+          "importance": 4,
+          "tags": [
+            "cambodge",
+            "gyeongju",
+            "travailleurs-saisonniers"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980977",
+          "source_lang": "en",
+          "published_at": "2026-12-27T18:00:49+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "SK hynix lance en avance la production de masse de la HBM4E",
+          "original_headline": "SK hynix starts HBM4E mass production early in race with Samsung",
+          "summary": "La production démarre par une puce à 8 couches de 32 Go, à plus de 16 Gb/s par broche selon SK hynix. Counterpoint prévoit que Samsung passe de 31 à 40 % des livraisons HBM en 2027.",
+          "importance": 1,
+          "tags": [
+            "sk-hynix",
+            "hbm4e",
+            "semi-conducteurs"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980908",
+          "source_lang": "en",
+          "published_at": "2026-12-27T14:29:04+09:00"
+        },
+        {
+          "headline": "Un message au nom de Trump alerte les républicains contre la loi sur les puces",
+          "original_headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "summary": "Selon Axios, un message envoyé au nom de Trump juge que les contrôles à l'export pourraient mener à la guerre. Il contraste avec sa déclaration de jeudi disant qu'il signerait le texte.",
+          "importance": 2,
+          "tags": [
+            "puces",
+            "controles-export",
+            "etats-unis"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "source_lang": "en",
+          "published_at": "2026-12-28T07:15:00+09:00"
+        },
+        {
+          "headline": "Samsung, LG et Hyundai misent sur les robots humanoïdes au CES 2027",
+          "original_headline": "Korean giants step up humanoid robot race at CES",
+          "summary": "Selon des sources du secteur, Samsung devrait dévoiler deux humanoïdes le 4 janvier. Le 5, LG montrera une version bipède de CLOiD et Kia exposera la stratégie logistique du groupe Hyundai pour Atlas.",
+          "importance": 3,
+          "tags": [
+            "ces-2027",
+            "robots-humanoides",
+            "samsung"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980937",
+          "source_lang": "en",
+          "published_at": "2026-12-27T15:14:16+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "VRChat bat son record de joueurs simultanés sur Steam pour les fêtes",
+          "original_headline": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+          "summary": "Selon SteamDB, VRChat atteint un record de 89 979 joueurs simultanés sur Steam, près de dix ans après sa sortie en février 2017. Ce jeu social axé sur la réalité virtuelle bat ses records chaque Nouvel An.",
+          "importance": 1,
+          "tags": [
+            "vrchat",
+            "steam",
+            "records"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+          "source_lang": "en",
+          "published_at": "2026-12-28T03:01:35+09:00"
+        },
+        {
+          "headline": "Spike Chunsoft annonce une action ferme contre les fuites de Danganronpa 2x2",
+          "original_headline": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases",
+          "summary": "Spike Chunsoft demande de ne ni regarder ni relayer les vidéos et images de Danganronpa 2x2 ayant fuité. Il annonce des demandes de retrait et, pour les cas graves ou malveillants, des poursuites judiciaires.",
+          "importance": 2,
+          "tags": [
+            "danganronpa",
+            "fuites",
+            "spike-chunsoft"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+          "source_lang": "en",
+          "published_at": "2026-12-27T03:29:55+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Andreeva bat Sabalenka et remporte l'exhibition d'Incheon",
+          "original_headline": "World No. 2 Andreeva defeats 3rd-ranked Sabalenka to win S. Korea exhibition",
+          "summary": "Mirra Andreeva s'impose 6-3, 6-1 face à Aryna Sabalenka en finale de The Six, à la Naver Arena d'Incheon, et empoche 500 000 dollars américains. Elle dit partir lundi 28 décembre pour l'Australie.",
+          "importance": 1,
+          "tags": [
+            "tennis",
+            "andreeva",
+            "incheon"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980996",
+          "source_lang": "en",
+          "published_at": "2026-12-27T19:19:59+09:00"
+        },
+        {
+          "headline": "Les Dodgers recrutent Abraham Toro, un concurrent de plus pour Kim Hye-seong",
+          "original_headline": "Dodgers sign veteran infielder Toro, intensifying competition for Kim Hye-seong",
+          "summary": "Selon la presse américaine, Toro, 30 ans, signe un contrat de ligue mineure avec invitation à l'entraînement de printemps. Kim Hye-seong, qui entre dans sa dernière année garantie, a frappé .259 en 43 matchs majeurs cette année.",
+          "importance": 2,
+          "tags": [
+            "mlb",
+            "dodgers",
+            "kim-hye-seong"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10980927",
+          "source_lang": "en",
+          "published_at": "2026-12-27T14:49:49+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Exposition MONET 100 : sur les traces de la sensibilité d'une époque",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "더 헤리티지",
+      "area": "Jung-gu",
+      "start_date": "2026-12-05",
+      "end_date": "2027-02-28",
+      "summary": "Exposition immersive pour le centenaire de la mort de Claude Monet, au 4e étage The Heritage du grand magasin Shinsegae The Main. Entrée payante, 25 000 wons l'adulte, billets sur NOL.",
+      "source_name": "VisitKorea",
+      "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=219&vcontsId=1660115",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert encore PENTAGON 10e anniversaire",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "블루스퀘어 우리WON뱅킹홀",
+      "area": "Yongsan-gu",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "summary": "Concert encore de la tournée du 10e anniversaire de PENTAGON, le 31 décembre. Places de 143 000 à 187 000 wons sur NOL.",
+      "source_name": "NOL",
+      "source_url": "https://world.nol.com/en/ticket/products/26016489",
+      "source_lang": "en",
+      "address": "서울 용산구 이태원로 294"
+    },
+    {
+      "name": "Festival des lumières Yangcheon Bichenara 2026",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "오목공원",
+      "area": "Yangcheon-gu",
+      "start_date": "2026-11-27",
+      "end_date": "2027-02-12",
+      "summary": "Festival d'illuminations hivernales sur le thème « Trois lumières, l'hiver de Yangcheon », réparti entre les parcs Omok et Garo et la place de la fontaine Haenuri.",
+      "source_name": "Seoul Metropolitan Government",
+      "source_url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=586",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Exposition Es Devlin : Come Home Again",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "푸투라 서울",
+      "area": "Jongno-gu",
+      "start_date": "2026-08-20",
+      "end_date": "2027-01-17",
+      "summary": "Première grande exposition personnelle de l'artiste britannique Es Devlin en Corée, à Bukchon, jusqu'au 17 janvier. Entrée payante, 22 000 wons l'adulte.",
+      "source_name": "Korea JoongAng Daily",
+      "source_url": "https://www.koreajoongangdaily.com/lifestyle/es-devlin-brings-her-works-on-breaching-voids-creating-connection-to-seoul/12823848",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert Lee Mu-jin : From Winter à Séoul",
+      "kind": "concert",
+      "theme": "culture",
+      "venue": "연세대학교 대강당",
+      "area": "Seodaemun-gu",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "summary": "Deux dates de la tournée d'hiver 2026-27 de Lee Mu-jin au grand auditorium de l'université Yonsei. Places à 143 000 et 154 000 wons sur NOL.",
+      "source_name": "NOL",
+      "source_url": "https://world.nol.com/en/ticket/products/26017258",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert HYUKOH [33] TOUR à Séoul",
+      "kind": "concert",
+      "theme": "culture",
+      "venue": "올림픽홀",
+      "area": "Songpa-gu",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "summary": "Deux concerts d'ouverture de la tournée mondiale « 33 » du groupe indépendant HYUKOH, à l'Olympic Hall. Billets en vente sur Melon Ticket.",
+      "source_name": "Korea JoongAng Daily",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/indie-band-hyukoh-to-launch-33-world-tour-across-asia-north-america/12959152",
+      "source_lang": "en"
+    }
+  ]
+}
