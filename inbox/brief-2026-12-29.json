@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-29",
+  "title": "Foules sous surveillance jusqu'au Nouvel An, procès de la Cour suprême en route",
+  "standfirst": "Le gouvernement prolonge la sécurité des foules jusqu'à dimanche, le procès en destitution du chef de la Cour suprême entre en phase préparatoire et le Kospi recule sur la crainte d'un durcissement des exportations de puces. Journée courte côté sport : aucune source lisible.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Sécurité des foules prolongée jusqu'à dimanche, cérémonie de la cloche comprise",
+          "original_headline": "Govt. to extend special crowd safety management period through New Year's holiday",
+          "summary": "Le gouvernement prolonge jusqu'à dimanche la période spéciale ouverte la veille de Noël. Plus de 40 000 policiers et agents seront déployés sur des centaines de sites, dont la cérémonie de la cloche à Séoul.",
+          "importance": 1,
+          "tags": [
+            "securite",
+            "nouvel-an",
+            "foules"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10981985",
+          "source_lang": "en",
+          "published_at": "2026-12-28T16:51:23+09:00"
+        },
+        {
+          "headline": "Environ 700 000 salariés étrangers doivent régler leur impôt de fin d'année en février",
+          "original_headline": "700,000 foreigners due for year-end tax settlement in February",
+          "summary": "Les salariés étrangers éligibles peuvent choisir entre le barème progressif (6 à 45 %) et un taux forfaitaire de 19 %, qui supprime déductions et crédits. Hometax permet de télécharger les justificatifs dès le 15 janvier.",
+          "importance": 2,
+          "tags": [
+            "impots",
+            "residents-etrangers",
+            "hometax"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10982107",
+          "source_lang": "en",
+          "published_at": "2026-12-28T18:20:22+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La Cour constitutionnelle maintient sa formation pour le procès en destitution du chef de la Cour suprême",
+          "original_headline": "Constitutional Court to proceed with chief justice's impeachment trial under current bench",
+          "summary": "La Cour constitutionnelle maintient pour l'instant sa composition : la défense réclamait la récusation de deux juges sans déposer de requête formelle. La première audience préparatoire est prévue mardi 29 décembre.",
+          "importance": 1,
+          "tags": [
+            "cour-constitutionnelle",
+            "destitution",
+            "justice"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10982179",
+          "source_lang": "en",
+          "published_at": "2026-12-28T20:51:19+09:00"
+        },
+        {
+          "headline": "Quatre candidats retenus pour le poste de procureur général, vacant depuis 17 mois",
+          "original_headline": "Panel shortlists 4 candidates for prosecutor general after 17-month vacancy",
+          "summary": "Le comité de recommandation a retenu quatre noms. Le ministre de la Justice en proposera un au président. Le candidat choisi pourrait être annoncé dès cette semaine.",
+          "importance": 2,
+          "tags": [
+            "parquet",
+            "nominations",
+            "justice"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10982093",
+          "source_lang": "en",
+          "published_at": "2026-12-28T18:09:26+09:00"
+        },
+        {
+          "headline": "Le Kospi recule de plus de 2 % par crainte de restrictions sur les puces",
+          "original_headline": "Seoul shares fall over 2% on chip export curb woes",
+          "summary": "L'indice cède 107,34 points, à 5 139,09. Samsung Electronics recule de 2,72 %, SK hynix de 3,74 %, par crainte de restrictions accrues sur les exportations américaines de puces vers la Chine.",
+          "importance": 3,
+          "tags": [
+            "kospi",
+            "semi-conducteurs",
+            "bourse"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10981915",
+          "source_lang": "en",
+          "published_at": "2026-12-28T16:19:02+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Singapour inculpe Megaspeed pour le transfert illégal de serveurs Nvidia",
+          "original_headline": "Megaspeed now faces criminal charges in Singapore",
+          "summary": "Singapour accuse Megaspeed d'avoir comploté pour transférer illégalement 576 serveurs à puces Nvidia, environ 162 millions de dollars. Washington a inscrit la société sur sa liste noire commerciale et poursuit son enquête.",
+          "importance": 1,
+          "tags": [
+            "nvidia",
+            "exportations",
+            "singapour"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+          "source_lang": "en"
+        },
+        {
+          "headline": "Google ajoute des garde-fous pour que Gemini n'affaiblisse pas la cryptographie",
+          "original_headline": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": "La politique d'IA générative de Google interdit désormais d'utiliser ses modèles pour réduire la sécurité de la cryptographie courante. Google dit que seules quelques requêtes très précises sont visées.",
+          "importance": 2,
+          "tags": [
+            "google",
+            "gemini",
+            "cryptographie"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "source_lang": "en"
+        },
+        {
+          "headline": "SK On repousse d'un an l'extension de ses capacités de batteries en Corée",
+          "original_headline": "SK On pushes back domestic battery plant expansion to end-2027",
+          "summary": "L'investissement de 1 500 milliards de wons à Seosan, prévu d'abord fin 2025 puis fin 2026, est repoussé à fin 2027, sur fond de marasme prolongé du marché des véhicules électriques.",
+          "importance": 3,
+          "tags": [
+            "batteries",
+            "sk-on",
+            "vehicules-electriques"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10982064",
+          "source_lang": "en",
+          "published_at": "2026-12-28T17:48:00+09:00"
+        },
+        {
+          "headline": "Séoul mise sur un service d'IA public pour réduire les inégalités d'accès",
+          "original_headline": "S. Korea vows to expand public access, narrow AI gaps through gov't-led AI service",
+          "summary": "La stratégie IA de l'an prochain repose sur croissance, sécurité et « AI Basic Society », après le lancement du service « AI for All ». La secrétaire présidentielle reconnaît un écart de qualité avec les grands concurrents mondiaux.",
+          "importance": 4,
+          "tags": [
+            "ia",
+            "politique-publique",
+            "ai-for-all"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10982138",
+          "source_lang": "en",
+          "published_at": "2026-12-28T19:23:13+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Final Fantasy 7 Revelation conclura la trilogie le 8 avril, sur toutes les plateformes",
+          "original_headline": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone's invited",
+          "summary": "Le dernier volet sort le 8 avril simultanément sur PlayStation, Xbox, Switch 2 et PC. Le monde est plus ouvert et les choix du joueur pèsent davantage, promet le réalisateur Naoki Hamaguchi.",
+          "importance": 1,
+          "tags": [
+            "final-fantasy",
+            "square-enix",
+            "sorties-2027"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
+          "source_lang": "en",
+          "published_at": "2026-12-28T23:00:30+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Aucun article sportif lisible ce matin : les sources de la veille bloquent la lecture, rien n'est retenu faute de vérification.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Festival du lever de soleil de Gaehwasan 2027",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "개화산 정상",
+      "area": "Gangseo-gu",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "summary": "Premier lever de soleil de l'année au sommet du Gaehwasan, prévu à 7 h 47, avec poésie, DJ, calligraphie de vœux et jeu de yut. Organisé par l'arrondissement de Gangseo.",
+      "source_name": "Ville de Séoul (Fun Seoul)",
+      "source_url": "https://festival.seoul.go.kr/festival/main/festivalMain.do",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Exposition Crossing Modern Art : From Rothko to Richter",
+      "kind": "exposition",
+      "theme": "culture",
+      "venue": "국립현대미술관 서울",
+      "area": "Jongno",
+      "start_date": "2027-03-26",
+      "end_date": "2027-07-11",
+      "summary": "73 œuvres du musée d'art moderne de San Francisco au MMCA Séoul, du 26 mars au 11 juillet. L'exposition se rendra ensuite au Musée d'art de Jeonnam, à Gwangyang.",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20261228/koreas-art-boom-to-continue-in-2027",
+      "source_lang": "en"
+    }
+  ]
+}
