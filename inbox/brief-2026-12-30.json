@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-30",
+  "title": "Fuite de données d'étrangers, inculpations dans l'affaire Homeplus et robots humanoïdes",
+  "standfirst": "Le ministère de la Justice craint la fuite de quelque 398 000 dossiers d'étrangers, dont des demandes K-ETA. Le parquet inculpe sept personnes dans l'affaire Homeplus. Journée calme côté sport.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Environ 398 000 dossiers d'étrangers possiblement fuités, dont 12 000 demandes K-ETA",
+          "original_headline": "Nearly 400,000 immigration records feared leaked in Korea cyberattacks",
+          "summary": "Le ministère de la Justice craint la fuite d'environ 398 000 dossiers d'étrangers : 352 000 demandes de visa, 34 000 dossiers Hi Korea, 12 000 demandes K-ETA. Attaques dès le 13 décembre ; chiffre préliminaire.",
+          "importance": 1,
+          "tags": [
+            "k-eta",
+            "cyberattaque",
+            "visa"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10983400",
+          "source_lang": "en",
+          "published_at": "2026-12-29T19:07:17+09:00"
+        },
+        {
+          "headline": "La Chine rouverte aux contenus coréens : des agences pourraient recruter des touristes dans 23 régions",
+          "original_headline": "Culture minister calls for speed and caution in reopening China to K-content",
+          "summary": "La ministre de la Culture réunit un groupe public-privé sur la réouverture de la Chine aux contenus coréens, entre vitesse et prudence. L'accord attend sa relecture juridique ; des agences pourraient recruter des touristes dans 23 régions chinoises.",
+          "importance": 2,
+          "tags": [
+            "chine",
+            "tourisme-entrant",
+            "contenus-coreens"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10983218",
+          "source_lang": "en",
+          "published_at": "2026-12-29T15:46:27+09:00"
+        },
+        {
+          "headline": "Cartons de lait et de jus : tri séparé obligatoire dès le 1er janvier dans les grandes résidences",
+          "original_headline": "How to recycle milk cartons in Korea under the new rules",
+          "summary": "Dès le 1er janvier, les résidences de 300 foyers ou plus doivent trier à part cartons de lait, de lait de soja et de jus. Rincer et aplatir suffit. Le ministère privilégie l'information aux amendes.",
+          "importance": 3,
+          "tags": [
+            "recyclage",
+            "vie-pratique"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10983485",
+          "source_lang": "en",
+          "published_at": "2026-12-29T22:38:04+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Affaire Homeplus : sept inculpés dont cinq cadres de MBK, qui conteste",
+          "original_headline": "MBK disputes charges against executives in Homeplus case",
+          "summary": "Le parquet de Séoul inculpe sept personnes, dont cinq cadres de MBK Partners, pour fraude : le risque de dégradation de note aurait été caché lors d'une vente d'obligations de 82 milliards de wons. MBK conteste.",
+          "importance": 1,
+          "tags": [
+            "homeplus",
+            "mbk-partners",
+            "justice"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10983178",
+          "source_lang": "en",
+          "published_at": "2026-12-29T15:23:57+09:00"
+        },
+        {
+          "headline": "Sous-marin nucléaire : construire d'abord, régler le combustible ensuite",
+          "original_headline": "Korea's nuclear submarine plan: Build now, fuel later",
+          "summary": "Séoul veut signer en 2027 le contrat de construction de son premier sous-marin nucléaire, alors que les pourparlers avec Washington sur le combustible sont au point mort. Le coût total est plafonné à 28,9 billions de wons.",
+          "importance": 2,
+          "tags": [
+            "defense",
+            "sous-marin-nucleaire"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10983182",
+          "source_lang": "en",
+          "published_at": "2026-12-29T15:26:02+09:00"
+        },
+        {
+          "headline": "Un étudiant étranger diplômé sur deux n'a plus de visa valide en fin d'année",
+          "original_headline": "Korea attracts more foreign students, but struggles to keep them",
+          "summary": "En 2025, 42 241 étudiants étrangers ont été diplômés en Corée, mais 50,7 % n'avaient plus de visa valide fin décembre. Seuls 17,1 % travaillent dans le pays, selon le ministère de l'Éducation.",
+          "importance": 3,
+          "tags": [
+            "etudiants-etrangers",
+            "immigration",
+            "emploi"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10983194",
+          "source_lang": "en",
+          "published_at": "2026-12-29T15:30:48+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "XPeng : les robots humanoïdes dépasseront l'automobile en profit d'ici trois à quatre ans",
+          "original_headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "summary": "Le PDG de XPeng, Xiaopeng He, dit à TechCrunch que la robotique humanoïde dépassera l'automobile en profit d'ici trois à quatre ans. La production de masse du robot IRON doit débuter en janvier 2027.",
+          "importance": 1,
+          "tags": [
+            "robots-humanoides",
+            "xpeng"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "source_lang": "en",
+          "published_at": "2026-12-30T05:15:00+09:00"
+        },
+        {
+          "headline": "La Corée fixe ses premières règles de sécurité pour les robots humanoïdes au travail",
+          "original_headline": "When robots become coworkers: Korea sets safety ground rules",
+          "summary": "Les ministères de l'Industrie et du Travail publient des lignes directrices volontaires sur la sécurité des robots humanoïdes : chutes, collisions, accidents de batterie. Sans barrières si l'employeur applique les mesures ; norme ISO attendue en 2028.",
+          "importance": 2,
+          "tags": [
+            "robots-humanoides",
+            "securite-au-travail",
+            "reglementation"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10983164",
+          "source_lang": "en",
+          "published_at": "2026-12-29T15:18:15+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Sony met à jour sa politique de confidentialité PlayStation pour développer des outils d'IA",
+          "original_headline": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+          "summary": "Sony a envoyé aux titulaires de comptes PlayStation un e-mail sur sa politique de confidentialité, qui l'autorise à utiliser leurs données personnelles pour développer des outils d'IA. Le changement est rétroactif sur plus de trois mois.",
+          "importance": 1,
+          "tags": [
+            "playstation",
+            "ia",
+            "donnees-personnelles"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+          "source_lang": "en",
+          "published_at": "2026-12-30T03:56:30+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Rien de vérifié côté sport ce matin : les pages sportives de Yonhap et de la BBC n'ont pas répondu à la lecture.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Compte à rebours 2027 First Light au DDP",
+      "kind": "festival",
+      "theme": "seoul",
+      "venue": "동대문디자인플라자",
+      "area": "Dongdaemun",
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-01",
+      "summary": "Compte à rebours du Nouvel An sur l'esplanade et la façade du DDP, de 22 h à 1 h : spectacle à 22 h 30, feu d'artifice à minuit, puis after-party. Gratuit, sans réservation.",
+      "source_name": "Seoul Metropolitan Government",
+      "source_url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160664&menuNo=200009",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Concerts encore d'IVE : SHOW WHAT I AM à Séoul",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "KSPO돔",
+      "area": "Songpa",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "summary": "Trois concerts de clôture de la tournée mondiale d'IVE, les 29, 30 et 31 janvier au KSPO Dome, à Songpa. Les trois dates sont complètes, selon Starship Entertainment.",
+      "source_name": "Korea JoongAng Daily",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/ive-sells-out-seoul-encore-concerts/13031389",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up Sugar Sugar Rune à AK Plaza Hongdae",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울 마포구 양화로 188, AK플라자 홍대점 4층 LIMITION",
+      "area": "Hongdae",
+      "start_date": "2026-12-29",
+      "end_date": "2027-01-26",
+      "summary": "Boutique éphémère Sugar Sugar Rune au 4e étage d'AK Plaza Hongdae, du 29 décembre au 26 janvier. Goodies inspirés des illustrations d'origine de la série, dont un porte-clés pendentif Chocolat.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/sugar-sugar-rune-hongdae-popup-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Salon NTE : Neverness to Everness chez animate Jamsil",
+      "kind": "salon",
+      "theme": "anime",
+      "venue": "서울 송파구 올림픽로 240 롯데월드 쇼핑몰동 지하 1층 29호 애니메이트 잠실롯데점",
+      "area": "Songpa",
+      "start_date": "2026-12-24",
+      "end_date": "2027-01-17",
+      "summary": "Opération animate autour du RPG Neverness to Everness au Lotte World de Jamsil. Une carte de personnage aléatoire (8 modèles) offerte par tranche de 15 000 wons d'achat de produits dérivés.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/neverness-to-everness-2026-fair-animate-jamsil",
+      "source_lang": "en"
+    }
+  ]
+}
