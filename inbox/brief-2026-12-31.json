@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-31",
+  "title": "Un nouveau procureur général, la fusion Naver-Dunamu bloquée, et des e-sportifs mal payés",
+  "standfirst": "Dernier jour de 2026 : Lee Jae Myung nomme le premier chef du nouveau parquet, le régulateur des médias revient sur YTN, et la FTC refuse le rachat de Dunamu par Naver. Le ministère de la Justice annonce la refonte de ses sites d'immigration après la fuite de données. Journée courte côté sport.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Immigration : trois portails fusionnés en 2027 après la fuite de données",
+          "original_headline": "Justice Ministry to overhaul immigration websites after data breach",
+          "summary": "Le Korea Visa Portal, Hi Korea et le Social Integration Network seront regroupés sur une plateforme unique. Le chantier dure trois ans et coûte 32 milliards de wons. Certains accès restent suspendus pour les non-inscrits.",
+          "analysis": "Nouveauté par rapport à la fuite déjà traitée hier : le calendrier et le budget de la réponse du ministère.",
+          "importance": 1,
+          "tags": [
+            "immigration",
+            "cyberattaque",
+            "visa"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10984632",
+          "source_lang": "en",
+          "published_at": "2026-12-30T19:32:39+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lee Jung-hyun nommé premier procureur général du nouveau parquet",
+          "original_headline": "Veteran prosecutor named to lead post-reform prosecution",
+          "summary": "Le procureur général par intérim, né en 1968 à Naju, devient le premier chef du Public Prosecution Service, lancé en octobre. Écarté après l'investiture de Yoon en 2022, il a retrouvé des postes de premier plan en 2025.",
+          "importance": 1,
+          "tags": [
+            "parquet",
+            "nominations"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10984492",
+          "source_lang": "en",
+          "published_at": "2026-12-30T16:59:04+09:00"
+        },
+        {
+          "headline": "Le régulateur annule l'approbation d'Eugene ENT comme premier actionnaire de YTN",
+          "original_headline": "Broadcasting watchdog revokes approval of change in largest shareholder of YTN TV",
+          "summary": "La commission des médias invoque des vices de procédure : l'approbation de 2024 avait été donnée avec deux membres présents sur cinq. Eugene ENT, qui détient 30,95 % de la chaîne, verra ses droits de vote restreints.",
+          "importance": 2,
+          "tags": [
+            "ytn",
+            "medias",
+            "regulation"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10984624",
+          "source_lang": "en",
+          "published_at": "2026-12-30T19:18:36+09:00"
+        },
+        {
+          "headline": "Kim Jong-un voit dans les frappes américaines sur Cuba une ligne rouge franchie",
+          "original_headline": "US strikes on Cuba harden Pyongyang's nuclear stance",
+          "summary": "Devant l'Assemblée populaire suprême, Kim Jong-un a condamné les frappes et exclu toute dénucléarisation, tout en laissant une porte ouverte à Trump. Il a cité la Chine 13 fois et la Russie 8 fois.",
+          "importance": 3,
+          "tags": [
+            "coree-du-nord",
+            "etats-unis",
+            "cuba"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10984345",
+          "source_lang": "en",
+          "published_at": "2026-12-30T15:20:04+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "La FTC bloque le rachat de Dunamu par Naver Financial",
+          "original_headline": "Naver-Dunamu merger blocked over stablecoin monopoly fears",
+          "summary": "L'autorité de la concurrence craint un contrôle de toute la chaîne des stablecoins en won. Elle a écarté la recommandation de ses équipes d'autoriser l'opération sous conditions. Les deux groupes disent regretter profondément la décision.",
+          "analysis": "Premier blocage de fusion pour intégration verticale et conglomérale par la FTC.",
+          "importance": 1,
+          "tags": [
+            "naver",
+            "dunamu",
+            "stablecoin",
+            "concurrence"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10984366",
+          "source_lang": "en",
+          "published_at": "2026-12-30T15:32:37+09:00"
+        },
+        {
+          "headline": "Les agents de centres d'appels publics pourront raccrocher au nez d'une IA abusive",
+          "original_headline": "Sorry, AI. Korea says humans can hang up",
+          "summary": "Cinq administrations publient des directives d'urgence, applicables début janvier. L'agent peut raccrocher si l'IA ne s'identifie pas ou rappelle trois fois sur le même sujet. Les enregistrements ne peuvent pas servir à surveiller les employés.",
+          "importance": 2,
+          "tags": [
+            "agents-ia",
+            "service-public",
+            "reglementation"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10984488",
+          "source_lang": "en",
+          "published_at": "2026-12-30T16:57:20+09:00"
+        },
+        {
+          "headline": "Le patron de l'IA de Meta s'excuse après des propos privés sur les humains",
+          "original_headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "summary": "Alexandr Wang, 29 ans, s'est excusé sur X pour des termes insultants envers les humains, relevés par le New York Times lors d'un événement privé. Il y décrivait une IA meilleure que les humains pour bâtir des entreprises.",
+          "importance": 3,
+          "tags": [
+            "meta",
+            "ia"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "source_lang": "en",
+          "published_at": "2026-12-30T09:02:26+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "E-sport coréen : des joueurs payés avec trois à six mois de retard",
+          "original_headline": "Behind Korea's esports glory, players struggle to get paid",
+          "summary": "L'opérateur de Dplus Kia, AD Esports, doit environ 15 milliards de wons. Trois joueurs sont partis en novembre. La ministre de la Culture a rencontré des joueurs professionnels mercredi à Séoul.",
+          "importance": 1,
+          "tags": [
+            "esport",
+            "dplus-kia",
+            "salaires"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10984269",
+          "source_lang": "en",
+          "published_at": "2026-12-30T14:43:36+09:00"
+        },
+        {
+          "headline": "Crazy Taxi World Tour : un monde ouvert et un bouton de drift dédié",
+          "original_headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
+          "summary": "Après environ trois heures de jeu, VGC relève un monde ouvert proche de Forza Horizon et un drift qui remplit une jauge de turbo. Le chronomètre arcade et la musique d'Offspring restent.",
+          "importance": 2,
+          "tags": [
+            "sega",
+            "crazy-taxi",
+            "apercu-2027"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
+          "source_lang": "en",
+          "published_at": "2026-12-31T01:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Journée creuse côté sport : les pages sportives coréennes ne se sont pas laissé lire ce matin, rien de vérifiable à retenir.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Tournoi Pokémon Team Masters 2027 à Séoul",
+      "kind": "autre",
+      "theme": "pokemon",
+      "venue": "킨텍스 제1전시장 1~2홀",
+      "area": "Goyang",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-24",
+      "summary": "Première édition du tournoi officiel de cartes Pokémon par équipes de trois, organisé par Pokémon Korea. Les quatre meilleures équipes se qualifient pour les Mondiaux 2027. Inscriptions des équipes closes.",
+      "source_name": "Inven",
+      "source_url": "https://www.inven.co.kr/webzine/news/?news=321574",
+      "source_lang": "ko"
+    },
+    {
+      "name": "Pop-up TOP TOY à Lotte World Mall",
+      "kind": "popup",
+      "theme": "personnages",
+      "venue": "서울 송파구 올림픽로 300 롯데월드몰 1층 아트리움",
+      "area": "Songpa",
+      "start_date": "2026-12-18",
+      "end_date": "2027-01-03",
+      "summary": "La marque de jouets TOP TOY installe ses personnages dans l'atrium du rez-de-chaussée de Lotte World Mall : figurines de designers, blind boxes et produits dérivés.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/songpa/popups/top-toy-popup-lotte-world-mall-jamsil-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Marché de Noël animé SOMACO X-MARKET à AK Plaza Hongdae",
+      "kind": "popup",
+      "theme": "anime",
+      "venue": "서울특별시 마포구 양화로 188 AK PLAZA 홍대 2F",
+      "area": "Hongdae",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-31",
+      "summary": "SOMACO revient au deuxième étage d'AK Plaza avec un marché de fin d'année : nouveautés Aikatsu! et Naruto, et meilleures ventes des précédents pop-ups.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/hongdae/popups/somaco-x-market-ak-plaza-hongdae-2026",
+      "source_lang": "en"
+    },
+    {
+      "name": "Pop-up K-STAR de cosmétiques coréens à Insadong",
+      "kind": "popup",
+      "theme": "mode",
+      "venue": "서울 종로구 율곡로 26 1층",
+      "area": "Jongno",
+      "start_date": "2026-12-18",
+      "end_date": "2027-01-17",
+      "summary": "Boutique multimarque près d'Insadong réunissant soins de la peau, bien-être et lifestyle coréens, ouverte jusqu'à la mi-janvier. Une étape facile entre Bukchon et Insadong.",
+      "source_name": "Inside Seoul",
+      "source_url": "https://insideseoul.app/jongno/popups/kstar-insadong-kbeauty-popup-store-2026",
+      "source_lang": "en"
+    }
+  ]
+}
