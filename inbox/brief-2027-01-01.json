@@ -1,0 +1,245 @@
+{
+  "date": "2027-01-01",
+  "title": "2027 s'ouvre sous -7,8 °C, avec des vœux contre la polarisation et une inflation à 2,7 %",
+  "standfirst": "Séoul a fêté l'année du Mouton rouge dans le froid, et le président Lee a promis de s'attaquer à la polarisation. L'Assemblée a voté ses textes de fin d'année, l'inflation annuelle atteint 2,7 % et le gouvernement songe à une agence de cybersécurité.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Environ 10 000 personnes accueillent 2027 à Bosingak par -7,8 °C",
+          "summary": "Environ 10 000 personnes ont assisté à la cérémonie de la cloche de Bosingak, par -7,8 °C vers minuit. Dix-sept personnes, dont le maire Oh Se-hoon, ont frappé la cloche 33 fois.",
+          "importance": 2,
+          "tags": [
+            "bosingak",
+            "nouvel-an",
+            "seoul"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20270101/thousands-brave-cold-to-ring-in-2027-in-seoul?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2027-01-01T02:24:03+09:00"
+        },
+        {
+          "headline": "Le premier soleil de 2027 se lève à 7 h 47 à Séoul dans le froid",
+          "summary": "Le premier lever de soleil de 2027 aura lieu à 7 h 26 à Dokdo, puis à 7 h 47 à Séoul. Les minimales prévues vendredi vont de -16 à -3 °C, environ dix degrés sous celles de jeudi.",
+          "importance": 1,
+          "tags": [
+            "lever-de-soleil",
+            "meteo",
+            "nouvel-an"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985564",
+          "source_lang": "en",
+          "published_at": "2026-12-31T15:55:41+09:00"
+        },
+        {
+          "headline": "Les boulangeries de Séoul attirent de plus en plus les touristes étrangers",
+          "summary": "Les visiteurs étrangers ont dépensé 47,4 milliards de wons dans les boulangeries de Séoul de janvier à novembre, soit 35,2 % de plus sur un an. Seongdong-gu progresse le plus, de 91,5 %.",
+          "importance": 3,
+          "tags": [
+            "boulangeries",
+            "depenses-touristes",
+            "seongsu"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985383",
+          "source_lang": "en",
+          "published_at": "2026-12-31T13:51:49+09:00"
+        },
+        {
+          "headline": "Lotte et Shinsegae rivalisent avec leurs façades géantes à Myeong-dong",
+          "summary": "Le 1er décembre, Lotte a allumé à Myeong-dong une façade médiatique de 1 614 m². À 300 m environ, le Shinsegae Square (1 292,3 m²) attire environ un million de visiteurs en fin d'année, selon le secteur.",
+          "importance": 4,
+          "tags": [
+            "myeong-dong",
+            "grands-magasins",
+            "ecrans"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985406",
+          "source_lang": "en",
+          "published_at": "2026-12-31T14:06:18+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Lee promet de lutter contre la polarisation dans ses vœux",
+          "summary": "Dans ses vœux, le président Lee promet de combattre la polarisation socio-économique en passant d'une croissance en K à une « K-growth » partagée. Priorités 2027 : logement, emploi et soutien financier aux citoyens ordinaires.",
+          "importance": 1,
+          "tags": [
+            "voeux",
+            "polarisation",
+            "lee-jae-myung"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/southkorea/20270101/lee-vows-to-tackle-polarization-in-new-year-address?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2027-01-01T05:10:04+09:00"
+        },
+        {
+          "headline": "L'Assemblée modifie deux lois fiscales locales après l'arrêt de l'obstruction",
+          "summary": "L'Assemblée a adopté jeudi deux textes modifiant la loi-cadre et la loi sur les taxes locales, qui arrivaient à expiration. Le PPP a mis fin à son obstruction, lancée mardi, vers 19 h 59.",
+          "importance": 2,
+          "tags": [
+            "assemblee-nationale",
+            "obstruction",
+            "fiscalite"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985771",
+          "source_lang": "en",
+          "published_at": "2026-12-31T21:04:02+09:00"
+        },
+        {
+          "headline": "L'inflation annuelle atteint 2,7 % en 2026, un plus haut en trois ans",
+          "summary": "L'inflation annuelle atteint 2,7 % en 2026, contre 2,1 % en 2025. Les produits pétroliers ont pris 12,6 % et les ordinateurs 24,8 %, la plus forte hausse annuelle depuis le début du suivi en 1990.",
+          "importance": 3,
+          "tags": [
+            "inflation",
+            "prix",
+            "petrole"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985303",
+          "source_lang": "en",
+          "published_at": "2026-12-31T12:56:16+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Séoul envisage une agence nationale de cybersécurité",
+          "summary": "Le gouvernement envisage une agence nationale de cybersécurité rattachée au Premier ministre, après des intrusions chez NHN Cloud, KT Cloud, Naver Cloud et Kakao Cloud. Une annonce est attendue prochainement.",
+          "importance": 1,
+          "tags": [
+            "cybersecurite",
+            "cloud",
+            "gouvernement"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985376",
+          "source_lang": "en",
+          "published_at": "2026-12-31T13:45:11+09:00"
+        },
+        {
+          "headline": "TechCrunch dresse le cimetière des projets d'IA de 2026",
+          "summary": "TechCrunch tient la liste des projets d'IA abandonnés : Character.ai a déposé le bilan en octobre, Anything et son agent Skydive ferment le 4 janvier, OpenAI retirera ChatGPT Classic le 30 janvier.",
+          "importance": 2,
+          "tags": [
+            "ia",
+            "faillites",
+            "bilan"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source_lang": "en",
+          "published_at": "2027-01-01T03:30:00+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "OtherSide Entertainment publie le code source de Thick as Thieves",
+          "summary": "OtherSide Entertainment, initialement dirigé par Warren Spector, publie sur GitHub le code source ouvert de Thick as Thieves, sans ressources tierces. Sorti en mai puis arrêté, le jeu reste jouable. Le sort du studio demeure incertain, selon PC Gamer.",
+          "importance": 1,
+          "tags": [
+            "open-source",
+            "warren-spector",
+            "thick-as-thieves",
+            "otherside-entertainment"
+          ],
+          "source_name": "PC Gamer",
+          "source_url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+          "source_lang": "en"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Busan et Incheon retenues comme sites candidats pour deux stades couverts",
+          "summary": "Le ministère de la Culture retient North Port à Busan et la zone du stade Munhak à Incheon comme sites candidats pour deux stades couverts (40 000 places minimum à Busan). Achèvement visé en 2034, sous réserve de faisabilité.",
+          "importance": 1,
+          "tags": [
+            "stades",
+            "busan",
+            "incheon"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985360",
+          "source_lang": "en",
+          "published_at": "2026-12-31T13:41:59+09:00"
+        },
+        {
+          "headline": "Shin Yu-bin, n° 1 mondiale en double mixte, vise une finale en 2027",
+          "summary": "Shin Yu-bin, 22 ans, est n° 1 mondiale en double mixte avec Lim Jong-hoon depuis février. Elle a pris le bronze en simple à la Coupe du monde de Macao en avril et vise une finale en 2027.",
+          "importance": 2,
+          "tags": [
+            "tennis-de-table",
+            "shin-yu-bin"
+          ],
+          "source_name": "Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/sports/20270101/table-tennis-star-shin-yu-bin-psyched-for-pre-olympic-season-in-2027?utm_source=rss",
+          "source_lang": "en",
+          "published_at": "2027-01-01T00:10:04+09:00"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Concert de Fujii Kaze à Séoul",
+      "kind": "concert",
+      "theme": "culture",
+      "venue": "고척스카이돔",
+      "area": "Guro-gu",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "summary": "Concert du chanteur japonais Fujii Kaze le 9 janvier au Gocheok Sky Dome, dans l'ouest de Séoul, salle qu'il avait remplie en 2024.",
+      "source_name": "Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/entertainment/music/20261230/bruno-mars-yoasobi-lead-wave-of-global-acts-bound-for-korea-in-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concerts de Kenshi Yonezu à Incheon",
+      "kind": "concert",
+      "theme": "culture",
+      "venue": "인스파이어 아레나",
+      "area": "Incheon",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-17",
+      "summary": "Trois soirées de Kenshi Yonezu à l'Inspire Arena d'Incheon, les 14, 16 et 17 janvier. Les billets de la série prolongée se sont tous vendus le jour de leur mise en vente.",
+      "source_name": "Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/entertainment/music/20261230/bruno-mars-yoasobi-lead-wave-of-global-acts-bound-for-korea-in-2027",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert de Maroon 5 à Goyang",
+      "kind": "concert",
+      "theme": "culture",
+      "venue": "킨텍스",
+      "area": "Goyang",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "summary": "Concert de Maroon 5 à 20 h au KINTEX, à Goyang, premier en Corée depuis près de trois ans. Billets de 132 000 à 425 000 wons.",
+      "source_name": "Korea JoongAng Daily",
+      "source_url": "https://www.koreajoongangdaily.com/lifestyle/maroon-5-to-return-to-korea-for-first-concert-in-the-country-in-nearly-3-years/12807503",
+      "source_lang": "en"
+    }
+  ]
+}
