@@ -1,0 +1,198 @@
+{
+  "date": "2027-01-02",
+  "title": "Exportations record, diplomatie nucléaire et première salve de concerts annoncée",
+  "standfirst": "Journée de lendemain de fête : la Corée boucle 2026 avec plus de 1 000 milliards de dollars d'exportations, le président Lee promet des pourparlers sur la péninsule et Pyongyang vante un essai antiaérien. Le sport est absent faute de source lisible ce matin.",
+  "sections": [
+    {
+      "key": "tourisme",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Le premier vol Korean Air de 2027 accueilli à Incheon",
+          "original_headline": "Korean Air Welcomes first passengers of 2027",
+          "summary": "Le KE740, parti d'Osaka, est le premier vol Korean Air arrivé à Incheon en 2027. Les passagers ont reçu des cadeaux, et une touriste japonaise a gagné deux allers-retours en classe Prestige.",
+          "importance": 1,
+          "tags": [
+            "incheon",
+            "aeroport",
+            "korean-air"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985923",
+          "source_lang": "en",
+          "published_at": "2027-01-01T10:45:39+09:00"
+        }
+      ]
+    },
+    {
+      "key": "coree",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les exportations sud-coréennes dépassent 1 000 milliards de dollars en 2026",
+          "original_headline": "Korea's monthly exports hit $141.3b in December on record chip sales",
+          "summary": "Décembre atteint un record de 141,3 milliards de dollars (+103,3 %), porté par les puces (+258 %). Sur l'année, les exportations progressent de 68 %, à environ 1 190 milliards : un quatrième pays franchit ce seuil.",
+          "importance": 1,
+          "tags": [
+            "exportations",
+            "semi-conducteurs",
+            "economie"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985947",
+          "source_lang": "en",
+          "published_at": "2027-01-01T11:46:17+09:00"
+        },
+        {
+          "headline": "Lee vise en 2027 des discussions sur une péninsule sans armes nucléaires",
+          "original_headline": "Lee eyes 2027 for talks on a nuclear-free peninsula to begin ‘in earnest’",
+          "summary": "Dans ses vœux, le président veut ouvrir les discussions sur la fin de l'armistice et un régime de paix. Il veut aussi accélérer le transfert du contrôle opérationnel en temps de guerre.",
+          "importance": 2,
+          "tags": [
+            "diplomatie",
+            "denuclearisation",
+            "defense"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985662",
+          "source_lang": "en",
+          "published_at": "2027-01-01T05:00:00+09:00"
+        },
+        {
+          "headline": "Kim Jong-un vante une percée de ses missiles antiaériens",
+          "original_headline": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
+          "summary": "En visite dans une usine d'armement, Kim a salué un essai du 16 décembre qui aurait intercepté des missiles balistiques. Selon KCNA, il dément toute aide étrangère pour ses armes. Il avait promis deux navires de surface par an.",
+          "importance": 3,
+          "tags": [
+            "coree-du-nord",
+            "armement",
+            "missiles"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985967",
+          "source_lang": "en",
+          "published_at": "2027-01-01T12:56:28+09:00"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Les fabricants de robots se tournent vers les SPAC pour entrer en bourse",
+          "original_headline": "SPACs are back, and robot makers are lining up to use them",
+          "summary": "Six start-up de robotique sont entrées en bourse par fusion avec un SPAC en 2026, un plus haut depuis 2021. Agility, cotée depuis novembre, a levé 201 millions de dollars. Plusieurs accords restent en attente.",
+          "importance": 1,
+          "tags": [
+            "robotique",
+            "bourse",
+            "spac"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "source_lang": "en",
+          "published_at": "2027-01-02T02:00:00+09:00"
+        },
+        {
+          "headline": "SK Telecom fait de l'IA une priorité pour 2027",
+          "original_headline": "SK Telecom CEO vows to accelerate AI shift in telecom business",
+          "summary": "Dans son message du Nouvel An, le PDG Jung Jae-heon fixe trois priorités : transformer les télécoms par l'IA, convertir ses capacités en succès commercial sur les marchés émergents et rebâtir la confiance des clients.",
+          "importance": 2,
+          "tags": [
+            "sk-telecom",
+            "ia",
+            "telecoms"
+          ],
+          "source_name": "Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10985949",
+          "source_lang": "en",
+          "published_at": "2027-01-01T11:52:55+09:00"
+        },
+        {
+          "headline": "Des mathématiques produites par l'IA déroutent les experts",
+          "original_headline": "AI is coming up with math that even experts find strange",
+          "summary": "Selon le New York Times cité par TechCrunch, OpenAI aurait résolu l'hypothèse de Riemann. Un chercheur d'Anthropic avait annoncé une preuve plus tôt. James Maynard juge ces mathématiques « totally strange ».",
+          "importance": 3,
+          "tags": [
+            "ia",
+            "mathematiques"
+          ],
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source_lang": "en",
+          "published_at": "2027-01-01T04:27:58+09:00"
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "empty_note": null,
+      "items": [
+        {
+          "headline": "Nagoshi rompt le silence après la fermeture de son studio",
+          "original_headline": "‘I’m doing fine’: Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots",
+          "summary": "Le créateur de Like a Dragon dit aller bien après la fermeture de son studio, financé par NetEase. Il s'excuse de ne pas avoir livré Gang of Dragon et veut travailler en indépendant.",
+          "importance": 1,
+          "tags": [
+            "studios",
+            "netease",
+            "nagoshi"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
+          "source_lang": "en",
+          "published_at": "2027-01-02T00:03:05+09:00"
+        },
+        {
+          "headline": "Clockwork Revolution, un exclusif Xbox sous pression en 2027",
+          "original_headline": "Clockwork Revolution has more riding on it than developer InXile may have hoped",
+          "summary": "Xbox a confirmé au moins deux exclusivités à ses consoles, dont Clockwork Revolution et Gears of War: E-Day. L'auteur estime que le jeu d'InXile devra être exceptionnel pour justifier cette exclusivité.",
+          "importance": 2,
+          "tags": [
+            "xbox",
+            "exclusivites",
+            "inxile"
+          ],
+          "source_name": "VGC",
+          "source_url": "https://www.videogameschronicle.com/features/clockwork-revolution-has-more-riding-on-it-than-developer-inxile-may-have-hoped/",
+          "source_lang": "en",
+          "published_at": "2027-01-01T23:00:47+09:00"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "empty_note": "Aucun article sportif n'a pu être lu ce matin : les sources disponibles ont bloqué la consultation.",
+      "items": []
+    }
+  ],
+  "events": [
+    {
+      "name": "Concert de NCT Jaehyun : NO.001 : STEREO",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "KSPO돔",
+      "area": "Songpa",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "summary": "Deux concerts à Séoul ouvrant la première tournée solo asiatique de Jaehyun (NCT). Billets sur Melon Ticket : prévente du club de fans national le 6 janvier, du club international le 7, vente générale le 8.",
+      "source_name": "Soompi",
+      "source_url": "https://www.soompi.com/article/1901763wpp/ncts-jaehyun-announces-first-solo-concert-tour-in-asia-new-album-release-date",
+      "source_lang": "en"
+    },
+    {
+      "name": "Concert de KATSEYE : The Wildworld Tour à Séoul",
+      "kind": "concert",
+      "theme": "kpop",
+      "venue": "KSPO돔",
+      "area": "Songpa",
+      "start_date": "2027-02-04",
+      "end_date": "2027-02-04",
+      "summary": "Premier concert en Corée du groupe KATSEYE, étape de sa tournée The Wildworld Tour, au KSPO Dome (15 000 places). Billets vendus via NOL Ticket.",
+      "source_name": "Korea JoongAng Daily",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/katseye-to-hold-first-korea-concert-at-seouls-kspo-dome-in-february/12945541",
+      "source_lang": "en"
+    }
+  ]
+}
